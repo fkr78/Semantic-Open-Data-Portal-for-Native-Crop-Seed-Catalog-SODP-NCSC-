@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:ncso="http://example.org/ncso#">
+    <!-- Root Class: CropSpecies -->
+    <rdf:Description rdf:about="http://example.org/ncso#CropSpecies">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Crop Species</rdfs:label>
+        <rdfs:comment>Scientifically classified crop types.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#Organism"/>
+    </rdf:Description>
+    <!-- Subclass: CerealSpecies -->
+    <rdf:Description rdf:about="http://example.org/ncso#CerealSpecies">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Cereal Species</rdfs:label>
+        <rdfs:comment>Grain species with scientific traits.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#CropSpecies"/>
+    </rdf:Description>
+    <!-- Instance: TeffSpecies -->
+    <rdf:Description rdf:about="http://example.org/ncso#TeffSpecies">
+        <rdf:type rdf:resource="http://example.org/ncso#CerealSpecies"/>
+        <ncso:scientificName>Eragrostis tef</ncso:scientificName>
+        <ncso:commonName>Teff</ncso:commonName>
+        <ncso:growthCycle>Annual</ncso:growthCycle>
+        <ncso:trait rdf:resource="http://example.org/ncso#HighNutrientDensity"/>
+        <ncso:agroecologicalZone rdf:resource="http://example.org/ncso#HighlandZone"/>
+    </rdf:Description>
+    <!-- Subclass: LegumeSpecies -->
+    <rdf:Description rdf:about="http://example.org/ncso#LegumeSpecies">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Legume Species</rdfs:label>
+        <rdfs:comment>Pulse species with nitrogen fixation.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#CropSpecies"/>
+    </rdf:Description>
+    <!-- Instance: LentilSpecies -->
+    <rdf:Description rdf:about="http://example.org/ncso#LentilSpecies">
+        <rdf:type rdf:resource="http://example.org/ncso#LegumeSpecies"/>
+        <ncso:scientificName>Lens culinaris</ncso:scientificName>
+        <ncso:commonName>Lentil</ncso:commonName>
+        <ncso:growthCycle>Annual</ncso:growthCycle>
+        <ncso:trait rdf:resource="http://example.org/ncso#NitrogenFixing"/>
+        <ncso:agroecologicalZone rdf:resource="http://example.org/ncso#LowlandZone"/>
+    </rdf:Description>
+    <!-- Class: Trait -->
+    <rdf:Description rdf:about="http://example.org/ncso#Trait">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Trait</rdfs:label>
+        <rdfs:comment>Agricultural or biological characteristic.</rdfs:comment>
+    </rdf:Description>
+    <!-- Instance: HighNutrientDensity -->
+    <rdf:Description rdf:about="http://example.org/ncso#HighNutrientDensity">
+        <rdf:type rdf:resource="http://example.org/ncso#Trait"/>
+        <ncso:name>High Nutrient Density</ncso:name>
+        <ncso:description>Rich in iron and calcium.</ncso:description>
+    </rdf:Description>
+    <!-- Class: AgroecologicalZone -->
+    <rdf:Description rdf:about="http://example.org/ncso#AgroecologicalZone">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Agroecological Zone</rdfs:label>
+        <rdfs:comment>Region defined by climate and soil.</rdfs:comment>
+    </rdf:Description>
+    <!-- Instance: HighlandZone -->
+    <rdf:Description rdf:about="http://example.org/ncso#HighlandZone">
+        <rdf:type rdf:resource="http://example.org/ncso#AgroecologicalZone"/>
+        <ncso:name>Highland Zone</ncso:name>
+        <ncso:altitudeRange>2000-3000m</ncso:altitudeRange>
+        <ncso:associatedCrop rdf:resource="http://example.org/ncso#TeffSpecies"/>
+    </rdf:Description>
+    <!-- Root Class: Organism -->
+    <rdf:Description rdf:about="http://example.org/ncso#Organism">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Organism</rdfs:label>
+        <rdfs:comment>Base class for living entities.</rdfs:comment>
+    </rdf:Description>
+</rdf:RDF>

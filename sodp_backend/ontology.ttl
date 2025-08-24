@@ -1,0 +1,478 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix ncso: <http://example.org/ncso#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://dbpedia.org/resource/Earth> ncso:ClaySoil "http://dbpedia.org/resource/London" .
+
+<http://example.org/ncso> a owl:Ontology ;
+    dc:creator "Fikirte Yifred" ;
+    dc:date "2025-08-03" ;
+    dc:title "Native Crop Seed Catalog Ontology (NCSCVocabulary)" ;
+    rdfs:comment "A standard, interoperable ontology for the Semantic Open Data Portal for Native Crop Seed Catalog (SODP-NCSC), modeling Ethiopian native crops with crop types, climate zones, known attributes, desired traits, and general keywords." .
+
+ncso:Arid a ncso:ClimateZone,
+        owl:NamedIndividual ;
+    ncso:humidityLevel "Low" ;
+    ncso:temperatureRange "25-35°C" .
+
+ncso:ClaySoil a ncso:SoilType,
+        owl:NamedIndividual ;
+    ncso:drainageCharacteristic "Poorly-drained" ;
+    ncso:pHRange "6.5-8.0" .
+
+ncso:Coffee a ncso:Crop,
+        owl:NamedIndividual ;
+    ncso:commonName "Coffee" ;
+    ncso:grownIn ncso:SouthwesternEthiopia ;
+    ncso:hasCropType ncso:BeverageCrop ;
+    ncso:hasCulturalUse ncso:CoffeeCulturalUse ;
+    ncso:hasDesiredTrait ncso:ExportPotential ;
+    ncso:hasGrowthMethod ncso:CoffeeGrowthMethod ;
+    ncso:hasKeyword ncso:ExportCrop ;
+    ncso:hasPlantingCondition ncso:CoffeePlantingCondition ;
+    ncso:prefersClimateZone ncso:TropicalHighland ;
+    ncso:requiresSoilType ncso:LoamySoil .
+
+ncso:Enset a ncso:Crop,
+        owl:NamedIndividual ;
+    ncso:commonName "Enset" ;
+    ncso:grownIn ncso:SouthernEthiopia ;
+    ncso:hasCropType ncso:RootAndTuberCrop ;
+    ncso:hasCulturalUse ncso:EnsetCulturalUse ;
+    ncso:hasDesiredTrait ncso:HighYield ;
+    ncso:hasGrowthMethod ncso:EnsetGrowthMethod ;
+    ncso:hasKeyword ncso:StapleCrop ;
+    ncso:hasPlantingCondition ncso:EnsetPlantingCondition ;
+    ncso:prefersClimateZone ncso:TropicalHighland ;
+    ncso:requiresSoilType ncso:LoamySoil .
+
+ncso:FiberCrop a owl:Class ;
+    rdfs:label "Fiber Crop" ;
+    rdfs:comment "Fiber crops like cotton." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:Fruit a owl:Class ;
+    rdfs:label "Fruit" ;
+    rdfs:comment "Edible fruits, e.g., Ximenia americana." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:Oilseed a owl:Class ;
+    rdfs:label "Oilseed" ;
+    rdfs:comment "Crops for oil extraction, e.g., noug." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:Organic a ncso:Keyword,
+        owl:NamedIndividual ;
+    ncso:keywordValue "Organic" .
+
+ncso:PestResistance a ncso:DesiredTrait,
+        owl:NamedIndividual ;
+    ncso:traitDescription "Pest resistance" .
+
+ncso:Pulse a owl:Class ;
+    rdfs:label "Pulse" ;
+    rdfs:comment "Leguminous crops like faba bean, chickpea." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:Sorghum a ncso:Crop,
+        owl:NamedIndividual ;
+    ncso:commonName "Sorghum" ;
+    ncso:grownIn ncso:LowlandsTigray ;
+    ncso:hasCropType ncso:Cereal ;
+    ncso:hasCulturalUse ncso:SorghumCulturalUse ;
+    ncso:hasDesiredTrait ncso:DroughtTolerance ;
+    ncso:hasGrowthMethod ncso:SorghumGrowthMethod ;
+    ncso:hasKeyword ncso:DroughtTolerant ;
+    ncso:hasPlantingCondition ncso:SorghumPlantingCondition ;
+    ncso:prefersClimateZone ncso:SemiArid ;
+    ncso:requiresSoilType ncso:SandySoil .
+
+ncso:Spice a owl:Class ;
+    rdfs:label "Spice" ;
+    rdfs:comment "Spices like korarima, fenugreek." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:Teff a ncso:Crop,
+        owl:NamedIndividual ;
+    ncso:ClaySoil "http://dbpedia.org/resource/London",
+        "http://example.org/ncso#ClaySoil" ;
+    ncso:commonName "Teff" ;
+    ncso:grownIn ncso:EthiopianHighlands ;
+    ncso:hasCropType ncso:Cereal ;
+    ncso:hasCulturalUse ncso:TeffCulturalUse ;
+    ncso:hasDesiredTrait ncso:HighProtein ;
+    ncso:hasGrowthMethod ncso:TeffGrowthMethod ;
+    ncso:hasKeyword ncso:StapleCrop ;
+    ncso:hasNutritionalValue ncso:TeffNutritionalValue ;
+    ncso:hasPlantingCondition ncso:TeffPlantingCondition ;
+    ncso:prefersClimateZone ncso:TropicalHighland ;
+    ncso:requiresSoilType ncso:LoamySoil .
+
+ncso:Vegetable a owl:Class ;
+    rdfs:label "Vegetable" ;
+    rdfs:comment "Leafy/fruiting plants, e.g., Ethiopian kale." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:altitudeRange a owl:DatatypeProperty ;
+    rdfs:label "altitudeRange" ;
+    rdfs:comment "Altitude range for cultivation." ;
+    rdfs:domain ncso:GeographicalLocation ;
+    rdfs:range xsd:string .
+
+ncso:averageRainfall a owl:DatatypeProperty ;
+    rdfs:label "averageRainfall" ;
+    rdfs:comment "Average rainfall of the geographical location." ;
+    rdfs:domain ncso:GeographicalLocation ;
+    rdfs:range xsd:string .
+
+ncso:averageTemperature a owl:DatatypeProperty ;
+    rdfs:label "averageTemperature" ;
+    rdfs:comment "Average temperature of the geographical location." ;
+    rdfs:domain ncso:GeographicalLocation ;
+    rdfs:range xsd:string .
+
+ncso:carbohydrateContent a owl:DatatypeProperty ;
+    rdfs:label "carbohydrateContent" ;
+    rdfs:comment "Carbohydrate content of the crop (g/100g)." ;
+    rdfs:domain ncso:NutritionalValue ;
+    rdfs:range xsd:float .
+
+ncso:commonName a owl:DatatypeProperty ;
+    rdfs:label "commonName" ;
+    rdfs:comment "Local name of the crop." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range xsd:string .
+
+ncso:culturalApplication a owl:DatatypeProperty ;
+    rdfs:label "culturalApplication" ;
+    rdfs:comment "Specific cultural application of the crop." ;
+    rdfs:domain ncso:CulturalUse ;
+    rdfs:range xsd:string .
+
+ncso:drainageCharacteristic a owl:DatatypeProperty ;
+    rdfs:label "drainageCharacteristic" ;
+    rdfs:comment "Drainage characteristics of the soil type." ;
+    rdfs:domain ncso:SoilType ;
+    rdfs:range xsd:string .
+
+ncso:fatContent a owl:DatatypeProperty ;
+    rdfs:label "fatContent" ;
+    rdfs:comment "Fat content of the crop (g/100g)." ;
+    rdfs:domain ncso:NutritionalValue ;
+    rdfs:range xsd:float .
+
+ncso:grownIn a owl:ObjectProperty ;
+    rdfs:label "grownIn" ;
+    rdfs:comment "Links a crop to its cultivation region." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:GeographicalLocation .
+
+ncso:harvestMethod a owl:DatatypeProperty ;
+    rdfs:label "harvestMethod" ;
+    rdfs:comment "Method of harvesting the crop." ;
+    rdfs:domain ncso:GrowthMethod ;
+    rdfs:range xsd:string .
+
+ncso:hasCropType a owl:ObjectProperty ;
+    rdfs:label "hasCropType" ;
+    rdfs:comment "Links a crop to its type, e.g., Cereal, BeverageCrop." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:CropType .
+
+ncso:hasCulturalUse a owl:ObjectProperty ;
+    rdfs:label "hasCulturalUse" ;
+    rdfs:comment "Links a crop to its cultural applications." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:CulturalUse .
+
+ncso:hasDesiredTrait a owl:ObjectProperty ;
+    rdfs:label "hasDesiredTrait" ;
+    rdfs:comment "Links a crop to its desired characteristics." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:DesiredTrait .
+
+ncso:hasDominantSoilType a owl:ObjectProperty ;
+    rdfs:label "hasDominantSoilType" ;
+    rdfs:comment "Links a geographical location to its dominant soil type." ;
+    rdfs:domain ncso:GeographicalLocation ;
+    rdfs:range ncso:SoilType .
+
+ncso:hasGrowthMethod a owl:ObjectProperty ;
+    rdfs:label "hasGrowthMethod" ;
+    rdfs:comment "Links a crop to its cultivation practices." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:GrowthMethod .
+
+ncso:hasKeyword a owl:ObjectProperty ;
+    rdfs:label "hasKeyword" ;
+    rdfs:comment "Links a crop to general search keywords." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:Keyword .
+
+ncso:hasNutritionalValue a owl:ObjectProperty ;
+    rdfs:label "hasNutritionalValue" ;
+    rdfs:comment "Links a crop to its nutritional profile." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:NutritionalValue .
+
+ncso:hasPlantingCondition a owl:ObjectProperty ;
+    rdfs:label "hasPlantingCondition" ;
+    rdfs:comment "Links a crop to its environmental conditions." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:PlantingCondition .
+
+ncso:humidityLevel a owl:DatatypeProperty ;
+    rdfs:label "humidityLevel" ;
+    rdfs:comment "Humidity level of the climate zone." ;
+    rdfs:domain ncso:ClimateZone ;
+    rdfs:range xsd:string .
+
+ncso:keywordValue a owl:DatatypeProperty ;
+    rdfs:label "keywordValue" ;
+    rdfs:comment "Value of the general keyword for search." ;
+    rdfs:domain ncso:Keyword ;
+    rdfs:range xsd:string .
+
+ncso:pHRange a owl:DatatypeProperty ;
+    rdfs:label "pHRange" ;
+    rdfs:comment "pH range of the soil type." ;
+    rdfs:domain ncso:SoilType ;
+    rdfs:range xsd:string .
+
+ncso:plantingSeason a owl:DatatypeProperty ;
+    rdfs:label "plantingSeason" ;
+    rdfs:comment "Season for planting." ;
+    rdfs:domain ncso:GrowthMethod ;
+    rdfs:range xsd:string .
+
+ncso:prefersClimateZone a owl:ObjectProperty ;
+    rdfs:label "prefersClimateZone" ;
+    rdfs:comment "Links a crop to its preferred climate zone." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:ClimateZone .
+
+ncso:proteinContent a owl:DatatypeProperty ;
+    rdfs:label "proteinContent" ;
+    rdfs:comment "Protein content of the crop (g/100g)." ;
+    rdfs:domain ncso:NutritionalValue ;
+    rdfs:range xsd:float .
+
+ncso:rainfallRequirement a owl:DatatypeProperty ;
+    rdfs:label "rainfallRequirement" ;
+    rdfs:comment "Rainfall conditions for growth." ;
+    rdfs:domain ncso:PlantingCondition ;
+    rdfs:range xsd:string .
+
+ncso:requiresSoilType a owl:ObjectProperty ;
+    rdfs:label "requiresSoilType" ;
+    rdfs:comment "Links a crop to its required soil type." ;
+    rdfs:domain ncso:Crop ;
+    rdfs:range ncso:SoilType .
+
+ncso:temperatureRange a owl:DatatypeProperty ;
+    rdfs:label "temperatureRange" ;
+    rdfs:comment "Temperature range of the climate zone." ;
+    rdfs:domain ncso:ClimateZone ;
+    rdfs:range xsd:string .
+
+ncso:traitDescription a owl:DatatypeProperty ;
+    rdfs:label "traitDescription" ;
+    rdfs:comment "Description of the desired trait." ;
+    rdfs:domain ncso:DesiredTrait ;
+    rdfs:range xsd:string .
+
+ncso:BeverageCrop a owl:Class ;
+    rdfs:label "Beverage Crop" ;
+    rdfs:comment "Crops for beverages, e.g., coffee." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:CoffeeCulturalUse a ncso:CulturalUse,
+        owl:NamedIndividual ;
+    ncso:culturalApplication "Coffee ceremony" .
+
+ncso:CoffeeGrowthMethod a ncso:GrowthMethod,
+        owl:NamedIndividual ;
+    ncso:harvestMethod "Traditional harvesting, sun-drying" ;
+    ncso:plantingSeason "Rainy season" ;
+    rdfs:comment "Grown under shade in agroforestry systems." .
+
+ncso:CoffeePlantingCondition a ncso:PlantingCondition,
+        owl:NamedIndividual ;
+    ncso:rainfallRequirement "High" .
+
+ncso:DroughtTolerance a ncso:DesiredTrait,
+        owl:NamedIndividual ;
+    ncso:traitDescription "Drought tolerance" .
+
+ncso:DroughtTolerant a ncso:Keyword,
+        owl:NamedIndividual ;
+    ncso:keywordValue "Drought Tolerant" .
+
+ncso:EnsetCulturalUse a ncso:CulturalUse,
+        owl:NamedIndividual ;
+    ncso:culturalApplication "Kocho and bulla preparation" .
+
+ncso:EnsetGrowthMethod a ncso:GrowthMethod,
+        owl:NamedIndividual ;
+    ncso:harvestMethod "Vegetative propagation via suckers" ;
+    ncso:plantingSeason "Year-round (perennial)" ;
+    rdfs:comment "Processed into kocho and bulla." .
+
+ncso:EnsetPlantingCondition a ncso:PlantingCondition,
+        owl:NamedIndividual ;
+    ncso:rainfallRequirement "High" .
+
+ncso:EthiopianHighlands a ncso:GeographicalLocation,
+        owl:NamedIndividual ;
+    ncso:altitudeRange "1800-2500 meters" ;
+    ncso:averageRainfall "Moderate to high" ;
+    ncso:averageTemperature "15-25°C" ;
+    ncso:hasDominantSoilType ncso:LoamySoil .
+
+ncso:ExportCrop a ncso:Keyword,
+        owl:NamedIndividual ;
+    ncso:keywordValue "Export Crop" .
+
+ncso:ExportPotential a ncso:DesiredTrait,
+        owl:NamedIndividual ;
+    ncso:traitDescription "High export potential" .
+
+ncso:HighProtein a ncso:DesiredTrait,
+        owl:NamedIndividual ;
+    ncso:traitDescription "High protein content" .
+
+ncso:HighYield a ncso:DesiredTrait,
+        owl:NamedIndividual ;
+    ncso:traitDescription "High yield" .
+
+ncso:LowlandsTigray a ncso:GeographicalLocation,
+        owl:NamedIndividual ;
+    ncso:altitudeRange "1000-2000 meters" ;
+    ncso:averageRainfall "Low to moderate" ;
+    ncso:averageTemperature "20-30°C" ;
+    ncso:hasDominantSoilType ncso:SandySoil .
+
+ncso:RootAndTuberCrop a owl:Class ;
+    rdfs:label "Root and Tuber Crop" ;
+    rdfs:comment "Crops grown for edible roots/tubers, e.g., enset." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:SemiArid a ncso:ClimateZone,
+        owl:NamedIndividual ;
+    ncso:humidityLevel "Low to Moderate" ;
+    ncso:temperatureRange "20-30°C" .
+
+ncso:SorghumCulturalUse a ncso:CulturalUse,
+        owl:NamedIndividual ;
+    ncso:culturalApplication "Porridge and bread" .
+
+ncso:SorghumGrowthMethod a ncso:GrowthMethod,
+        owl:NamedIndividual ;
+    ncso:harvestMethod "Manual harvesting" ;
+    ncso:plantingSeason "March-April or June-September" ;
+    rdfs:comment "Drought-tolerant, intercropped with maize." .
+
+ncso:SorghumPlantingCondition a ncso:PlantingCondition,
+        owl:NamedIndividual ;
+    ncso:rainfallRequirement "Low to moderate" .
+
+ncso:SouthernEthiopia a ncso:GeographicalLocation,
+        owl:NamedIndividual ;
+    ncso:altitudeRange "1500-3000 meters" ;
+    ncso:averageRainfall "High" ;
+    ncso:averageTemperature "15-25°C" ;
+    ncso:hasDominantSoilType ncso:LoamySoil .
+
+ncso:SouthwesternEthiopia a ncso:GeographicalLocation,
+        owl:NamedIndividual ;
+    ncso:altitudeRange "1000-2000 meters" ;
+    ncso:averageRainfall "High" ;
+    ncso:averageTemperature "18-24°C" ;
+    ncso:hasDominantSoilType ncso:LoamySoil .
+
+ncso:TeffCulturalUse a ncso:CulturalUse,
+        owl:NamedIndividual ;
+    ncso:culturalApplication "Injera preparation" .
+
+ncso:TeffGrowthMethod a ncso:GrowthMethod,
+        owl:NamedIndividual ;
+    ncso:harvestMethod "Manual harvesting" ;
+    ncso:plantingSeason "June-September" ;
+    rdfs:comment "Intercropped with legumes, manual weeding." .
+
+ncso:TeffNutritionalValue a ncso:NutritionalValue,
+        owl:NamedIndividual ;
+    ncso:carbohydrateContent "73.0" ;
+    ncso:fatContent "2.4" ;
+    ncso:proteinContent "11.0" .
+
+ncso:TeffPlantingCondition a ncso:PlantingCondition,
+        owl:NamedIndividual ;
+    ncso:rainfallRequirement "Moderate to high" .
+
+ncso:Cereal a owl:Class ;
+    rdfs:label "Cereal" ;
+    rdfs:comment "Grain crops like teff, barley, sorghum." ;
+    rdfs:subClassOf ncso:CropType .
+
+ncso:SandySoil a ncso:SoilType,
+        owl:NamedIndividual ;
+    ncso:drainageCharacteristic "Fast-draining" ;
+    ncso:pHRange "5.5-7.0" .
+
+ncso:StapleCrop a ncso:Keyword,
+        owl:NamedIndividual ;
+    ncso:keywordValue "Staple Crop" .
+
+ncso:TropicalHighland a ncso:ClimateZone,
+        owl:NamedIndividual ;
+    ncso:humidityLevel "Moderate to High" ;
+    ncso:temperatureRange "15-25°C" .
+
+ncso:NutritionalValue a owl:Class ;
+    rdfs:label "Nutritional Value" ;
+    rdfs:comment "Nutritional composition of a crop, e.g., protein, vitamins." .
+
+ncso:ClimateZone a owl:Class ;
+    rdfs:label "Climate Zone" ;
+    rdfs:comment "Climatic zones suitable for crop cultivation, e.g., Tropical Highland." .
+
+ncso:CulturalUse a owl:Class ;
+    rdfs:label "Cultural Use" ;
+    rdfs:comment "Cultural applications of crops, e.g., injera preparation." .
+
+ncso:Keyword a owl:Class ;
+    rdfs:label "Keyword" ;
+    rdfs:comment "General keywords for search, e.g., staple crop, organic." .
+
+ncso:LoamySoil a ncso:SoilType,
+        owl:NamedIndividual ;
+    ncso:drainageCharacteristic "Well-drained" ;
+    ncso:pHRange "6.0-7.5" .
+
+ncso:PlantingCondition a owl:Class ;
+    rdfs:label "Planting Condition" ;
+    rdfs:comment "Environmental conditions for crop growth, e.g., soil type, rainfall." .
+
+ncso:DesiredTrait a owl:Class ;
+    rdfs:label "Desired Trait" ;
+    rdfs:comment "Desired characteristics of crops, e.g., drought tolerance, high yield." .
+
+ncso:GrowthMethod a owl:Class ;
+    rdfs:label "Growth Method" ;
+    rdfs:comment "Agronomic practices, e.g., intercropping, organic farming." .
+
+ncso:SoilType a owl:Class ;
+    rdfs:label "Soil Type" ;
+    rdfs:comment "Types of soil, e.g., Loamy, Sandy, Clay." .
+
+ncso:CropType a owl:Class ;
+    rdfs:label "Crop Type" ;
+    rdfs:comment "Categories of crops, e.g., Cereal, Pulse, BeverageCrop." .
+
+ncso:Crop a owl:Class ;
+    rdfs:label "Crop" ;
+    rdfs:comment "Base class for all cultivated plants in the SODP-NCSC." .
+

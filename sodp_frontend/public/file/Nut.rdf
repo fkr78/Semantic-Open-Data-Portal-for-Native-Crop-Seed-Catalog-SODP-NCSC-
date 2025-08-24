@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Nut">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Nut</rdfs:label>
+        <rdfs:comment>Nut crops from Ethiopian forests.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Groundnut">
+        <rdf:type rdf:resource="http://example.org/ncso#Nut"/>
+        <ncso:commonName>Groundnut</ncso:commonName>
+        <ncso:scientificName>Arachis hypogaea</ncso:scientificName>
+        <ncso:originRegion>Oromia Region</ncso:originRegion>
+        <ncso:historicalUse>Food and oil in Ge'ez times.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

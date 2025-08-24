@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Cereal">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Cereal</rdfs:label>
+        <rdfs:comment>Grain crops cultivated in Ethiopia, historically vital per Ge'ez texts.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Teff">
+        <rdf:type rdf:resource="http://example.org/ncso#Cereal"/>
+        <ncso:commonName>Teff</ncso:commonName>
+        <ncso:scientificName>Eragrostis tef</ncso:scientificName>
+        <ncso:originRegion>Ethiopian Highlands</ncso:originRegion>
+        <ncso:historicalUse>Used in injera, noted in Ge'ez agricultural records.</ncso:historicalUse>
+        <ncso:cultivationMethod>Manual sowing, terraced fields.</ncso:cultivationMethod>
+    </rdf:Description>
+</rdf:RDF>

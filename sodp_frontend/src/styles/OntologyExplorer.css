@@ -1,0 +1,115 @@
+/* File: sodp_frontend/src/styles/OntologyExplorer.css */
+.ontology-explorer-container {
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+}
+
+.ontology-explorer-container h2 {
+    color: #008000;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 2rem;
+    min-height: 70vh;
+}
+
+.ontology-tree {
+    flex: 1;
+    border: 1px solid #008000;
+    padding: 1rem;
+    overflow-y: auto;
+    background-color: #f9f9f9;
+}
+
+.ontology-tree ul {
+    list-style: none;
+    padding-left: 1rem; /* Indentation for nested items */
+}
+
+.node-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.toggle-icon {
+    font-size: 0.8rem;
+    cursor: pointer;
+    margin-right: 0.5rem;
+    color: #008000;
+    width: 15px; /* Fixed width to prevent jumping */
+}
+
+.node-label {
+    padding: 0.5rem;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-bottom: 0.25rem;
+    transition: background-color 0.3s ease;
+    color: #008000;
+    font-weight: 500;
+    flex-grow: 1; /* Allows the label to fill the remaining space */
+}
+
+.node-label:hover {
+    background-color: #e6e6e6;
+}
+
+.node-label.selected {
+    background-color: #008000;
+    color: #FFFFFF;
+}
+
+.details-panel {
+    flex: 2;
+    border: 1px solid #008000;
+    padding: 2rem;
+    overflow-y: auto;
+    background-color: #FFFFFF;
+}
+
+.details-panel h3 {
+    color: #008000;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #008000;
+    padding-bottom: 0.5rem;
+}
+
+.details-list {
+    margin-bottom: 1.5rem;
+}
+
+.detail-item {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.detail-item strong {
+    color: #008000;
+}
+
+.no-selection {
+    color: #888;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+.download-button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: #008000;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.download-button:hover {
+    background-color: #FFFFFF;
+    color: #008000;
+    border: 1px solid #008000;
+}

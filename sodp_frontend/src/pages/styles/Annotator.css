@@ -1,0 +1,252 @@
+.annotator-page-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.annotator-title {
+    color: #008000;
+    text-align: center;
+    border-bottom: 2px solid #008000;
+    padding-bottom: 10px;
+}
+
+.annotator-description {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+/* Method Selector Tabs */
+.annotation-method-selector {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.method-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.method-button {
+    padding: 10px 20px;
+    border: 1px solid #008000;
+    background-color: #f0f0f0;
+    color: #008000;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.method-button.active {
+    background-color: #008000;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.method-button:hover:not(.active) {
+    background-color: #e6f7e6;
+}
+
+/* Form Styles */
+.manual-annotation-form.card,
+.file-upload-form.card {
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.manual-annotation-form.card h3,
+.file-upload-form.card h3,
+.annotation-dashboard.card h3 {
+    color: #008000;
+    margin-top: 0;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.form-description {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #008000;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 5px;
+    color: #777;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+.form-control,
+.form-control-file {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+.form-group-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group-checkbox input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.submit-annotation-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #008000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 20px;
+}
+
+.submit-annotation-button:hover:not(:disabled) {
+    background-color: #006400;
+    transform: translateY(-2px);
+}
+
+.submit-annotation-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+/* Notifications and Loading */
+.notification {
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.notification.success {
+    background-color: #e6f7e6;
+    color: #006400;
+    border: 1px solid #008000;
+}
+
+.notification.error {
+    background-color: #ffe6e6;
+    color: #cc0000;
+    border: 1px solid #cc0000;
+}
+
+.notification.info {
+    background-color: #e6f7ff;
+    color: #0056b3;
+    border: 1px solid #007bff;
+}
+
+.loading-indicator {
+    text-align: center;
+    color: #008000;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+/* --- NEW: Annotation Dashboard Styles --- */
+.annotation-dashboard.card {
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.dashboard-metrics {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.metric-box {
+    padding: 20px;
+    background-color: #e6f7e6;
+    border: 1px solid #008000;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 150px;
+}
+
+.metric-box h4 {
+    margin: 0;
+    font-size: 1em;
+    color: #006400;
+}
+
+.metric-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #008000;
+    margin: 5px 0 0;
+}
+
+.recent-annotations-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.recent-annotation-item {
+    background-color: #f0f0f0;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.recent-annotation-uri {
+    font-weight: bold;
+    color: #0056b3;
+}
+
+.recent-annotation-property {
+    font-style: italic;
+    color: #666;
+}
+
+.recent-annotation-value {
+    font-weight: bold;
+    color: #333;
+}

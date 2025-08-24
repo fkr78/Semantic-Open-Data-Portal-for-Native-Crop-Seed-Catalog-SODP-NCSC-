@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#FiberCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Fiber Crop</rdfs:label>
+        <rdfs:comment>Fiber-producing plants from Ethiopian fields.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Flax">
+        <rdf:type rdf:resource="http://example.org/ncso#FiberCrop"/>
+        <ncso:commonName>Flax</ncso:commonName>
+        <ncso:scientificName>Linum usitatissimum</ncso:scientificName>
+        <ncso:originRegion>Tigray Region</ncso:originRegion>
+        <ncso:historicalUse>Textiles in Ge'ez era.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

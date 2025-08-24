@@ -1,0 +1,99 @@
+/* sodp_frontend/src/pages/IndividualDetails.css */
+
+.individual-details-page {
+    padding: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.individual-details-page .page-title {
+    color: #008000;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.individual-uri {
+    text-align: center;
+    color: #555;
+    margin-bottom: 2rem;
+    word-break: break-all; /* Ensures long URIs don't overflow */
+}
+
+.individual-uri a {
+    color: #008000;
+    text-decoration: none;
+}
+
+.individual-uri a:hover {
+    text-decoration: underline;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid */
+    gap: 1.5rem;
+}
+
+.detail-item.card {
+    background-color: #FFFFFF;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.property-label {
+    font-weight: bold;
+    color: #006600; /* Darker green for property labels */
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.object-value {
+    color: #333;
+    font-size: 0.95rem;
+    word-break: break-word; /* Prevents long words from overflowing */
+}
+
+.object-value a {
+    color: #008000;
+    text-decoration: none;
+}
+
+.object-value a:hover {
+    text-decoration: underline;
+}
+
+/* Loading and Error states */
+.loading-spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #008000;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 2rem auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.page-content p {
+    text-align: center;
+    color: #555;
+}
+
+.error-message {
+    color: #d9534f;
+    font-weight: bold;
+    margin-top: 1rem;
+    padding: 1rem;
+    border: 1px solid #d9534f;
+    background-color: #f2dede;
+    border-radius: 4px;
+    text-align: center;
+}

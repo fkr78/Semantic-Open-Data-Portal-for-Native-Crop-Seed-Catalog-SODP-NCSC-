@@ -1,0 +1,179 @@
+/* src/components/Header.css */
+
+:root {
+  --primary-green: #008000;
+  --dark-green: #006400;
+  --light-green: #e0ffe0;
+  --white: #FFFFFF;
+  --medium-grey-text: #666666; /* For subtle text */
+  --active-link-bg: var(--dark-green); /* Darker green for active link background */
+  --active-link-text: var(--white); /* White text for active link */
+  --header-shadow-color: rgba(0, 0, 0, 0.15);
+  --nav-link-hover-shadow: rgba(0, 0, 0, 0.2);
+}
+
+/* Main Header Container */
+.header-container {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px var(--header-shadow-color);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+/* Logo/Title Styling */
+.header-logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+  margin-right: 20px;
+}
+
+/* Navigation Links List */
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a { /* General styling for all navigation links */
+  color: var(--white);
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  display: inline-block;
+}
+
+/* Styling for ACTIVE navigation link */
+.nav-links li .active-link {
+  background-color: var(--active-link-bg); /* Darker green background */
+  color: var(--active-link-text); /* White text */
+  font-weight: bold; /* Make text bolder */
+  box-shadow: 0 4px 12px var(--nav-link-hover-shadow); /* Add a subtle shadow */
+  transform: translateY(-2px); /* Slightly lift it, similar to hover */
+}
+
+/* Ensure hover still works on active link (optional, but good practice) */
+.nav-links li a:hover {
+  background-color: var(--dark-green);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--nav-link-hover-shadow);
+}
+
+/* Authentication Buttons Section */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 20px;
+}
+
+.auth-buttons .welcome-message {
+  color: var(--light-green);
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.auth-buttons button {
+  background-color: var(--white);
+  color: var(--primary-green);
+  border: 1px solid var(--white);
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95em;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.auth-buttons button:hover {
+  background-color: var(--light-green);
+  color: var(--dark-green);
+  border-color: var(--light-green);
+  transform: translateY(-1px);
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 992px) {
+  .header-container {
+    padding: 15px 20px;
+  }
+  .header-logo {
+    font-size: 1.6em;
+  }
+  .nav-links {
+    gap: 15px;
+  }
+  .nav-links li a {
+    font-size: 1em;
+    padding: 6px 12px;
+  }
+  .auth-buttons {
+    gap: 10px;
+    margin-left: 10px;
+  }
+  .auth-buttons button {
+    padding: 7px 12px;
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    padding: 15px 15px;
+    align-items: center;
+    position: relative;
+    height: auto;
+  }
+
+  .header-logo {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .nav-links li {
+    margin: 5px 0;
+  }
+
+  .nav-links li a {
+    padding: 5px 10px;
+    font-size: 0.95em;
+  }
+
+  .auth-buttons {
+    flex-direction: column;
+    margin-left: 0;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .auth-buttons button {
+    width: 80%;
+    max-width: 200px;
+  }
+}

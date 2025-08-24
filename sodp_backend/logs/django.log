@@ -1,0 +1,1378 @@
+INFO 2025-07-31 07:24:48,919 autoreload 8608 2548 Watching for file changes with StatReloader
+INFO 2025-07-31 07:25:14,890 basehttp 8608 10232 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:25:16,035 basehttp 8608 10232 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:25:33,497 autoreload 6836 5028 Watching for file changes with StatReloader
+INFO 2025-07-31 07:25:42,200 basehttp 6836 14504 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:25:42,299 basehttp 6836 13712 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:25:42,305 basehttp 6836 13208 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:25:42,354 basehttp 6836 14260 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:25:42,375 basehttp 6836 2192 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:25:42,392 basehttp 6836 14656 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:26:14,640 basehttp 6836 14504 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:17,032 basehttp 6836 14260 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:24,721 basehttp 6836 14504 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:25,624 basehttp 6836 14260 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:31,113 basehttp 6836 14504 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:32,183 basehttp 6836 14260 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:32,876 basehttp 6836 14504 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:37,958 basehttp 6836 14260 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:38,676 basehttp 6836 14504 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:44,485 basehttp 6836 14260 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:44,695 basehttp 6836 14504 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:26:44,969 basehttp 6836 14260 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:28:20,714 basehttp 6836 7336 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:28:20,715 basehttp 6836 12324 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:28:23,500 basehttp 6836 14260 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:28:23,526 basehttp 6836 14504 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:28:24,811 basehttp 6836 14504 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:28:24,812 basehttp 6836 476 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:28:24,813 basehttp 6836 10864 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:28:24,820 basehttp 6836 5640 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:28:24,820 basehttp 6836 14260 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:28:24,829 basehttp 6836 9120 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:30:29,775 basehttp 6836 2032 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:30:29,823 basehttp 6836 11076 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:30:32,189 basehttp 6836 2032 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:30:32,232 basehttp 6836 7132 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:30:32,252 basehttp 6836 11076 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:30:32,256 basehttp 6836 6968 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:30:32,259 basehttp 6836 14636 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:30:32,260 basehttp 6836 3492 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:30:34,653 basehttp 6836 1116 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:30:34,664 basehttp 6836 7504 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:30:49,140 basehttp 6836 3492 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:30:49,163 basehttp 6836 6968 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:30:49,194 basehttp 6836 2032 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:30:49,212 basehttp 6836 11076 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:30:49,241 basehttp 6836 14636 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:30:49,242 basehttp 6836 7132 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:30:51,023 basehttp 6836 7504 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:30:51,043 basehttp 6836 1116 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:30:55,822 basehttp 6836 2032 "POST /api/token/ HTTP/1.1" 200 489
+INFO 2025-07-31 07:30:55,839 basehttp 6836 3492 "GET /api/user/ HTTP/1.1" 200 105
+INFO 2025-07-31 07:30:55,975 basehttp 6836 2032 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:30:55,975 basehttp 6836 11076 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:30:55,982 basehttp 6836 7132 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:30:56,000 basehttp 6836 3492 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:30:56,013 basehttp 6836 14636 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:30:56,017 basehttp 6836 6968 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:31:23,927 basehttp 6836 2032 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:33:31,037 basehttp 6836 1468 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:33:31,041 basehttp 6836 15200 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:33:31,680 basehttp 6836 3640 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:33:31,693 basehttp 6836 8624 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:33:31,701 basehttp 6836 15200 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:33:31,717 basehttp 6836 1468 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:33:31,746 basehttp 6836 3816 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:33:31,750 basehttp 6836 14656 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:33:34,024 basehttp 6836 4200 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:33:34,102 basehttp 6836 948 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:33:38,798 basehttp 6836 3640 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:33:38,843 basehttp 6836 15200 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:33:38,864 basehttp 6836 14656 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:33:38,873 basehttp 6836 3816 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:33:38,874 basehttp 6836 1468 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:33:38,878 basehttp 6836 8624 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:33:39,931 basehttp 6836 15200 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:33:39,934 basehttp 6836 1468 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:33:55,020 basehttp 6836 15200 "POST /api/token/ HTTP/1.1" 200 489
+INFO 2025-07-31 07:33:55,028 basehttp 6836 14656 "GET /api/user/ HTTP/1.1" 200 105
+INFO 2025-07-31 07:33:55,178 basehttp 6836 3816 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:33:55,201 basehttp 6836 1468 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:33:55,202 basehttp 6836 15200 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:33:55,202 basehttp 6836 14656 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:33:55,203 basehttp 6836 3640 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:33:55,219 basehttp 6836 8624 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:34:30,274 basehttp 6836 948 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:34:30,303 basehttp 6836 4200 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:34:45,805 basehttp 6836 1468 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:34:45,817 basehttp 6836 15200 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:34:51,531 basehttp 6836 15200 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:34:51,539 basehttp 6836 14656 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:34:51,545 basehttp 6836 3816 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:34:51,565 basehttp 6836 8624 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:34:51,577 basehttp 6836 1468 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:34:51,577 basehttp 6836 3640 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:34:54,680 basehttp 6836 15200 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:34:54,680 basehttp 6836 1468 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 07:35:03,694 basehttp 6836 14656 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:35:03,696 basehttp 6836 3640 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:35:03,697 basehttp 6836 15200 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:35:03,699 basehttp 6836 1468 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:35:03,701 basehttp 6836 3816 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:35:03,705 basehttp 6836 8624 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:35:09,429 basehttp 6836 948 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:35:09,467 basehttp 6836 4200 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:35:11,038 basehttp 6836 4200 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:35:11,062 basehttp 6836 948 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:35:13,694 basehttp 6836 3640 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:35:13,726 basehttp 6836 1468 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:35:13,726 basehttp 6836 14656 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:35:13,731 basehttp 6836 8624 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:35:13,742 basehttp 6836 3816 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:35:13,743 basehttp 6836 15200 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:35:20,639 basehttp 6836 4200 "GET /api/search/semantic_search/?q=Teff HTTP/1.1" 200 110
+INFO 2025-07-31 07:35:29,129 basehttp 6836 948 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:35:29,131 basehttp 6836 4200 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:36:34,189 basehttp 6836 948 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:36:34,217 basehttp 6836 4200 "GET /api/statistics/ HTTP/1.1" 200 896
+INFO 2025-07-31 07:36:47,756 basehttp 6836 8624 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:36:47,781 basehttp 6836 15200 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 193
+INFO 2025-07-31 07:36:47,782 basehttp 6836 3640 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:36:47,790 basehttp 6836 14656 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:36:47,790 basehttp 6836 1468 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 568
+INFO 2025-07-31 07:36:47,809 basehttp 6836 3816 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 139
+INFO 2025-07-31 07:38:29,597 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:30,475 basehttp 6836 1468 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:30,897 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:31,426 basehttp 6836 1468 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:31,996 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:32,503 basehttp 6836 1468 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:32,756 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:32,942 basehttp 6836 1468 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:33,182 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:36,486 basehttp 6836 1468 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:36,935 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:37,419 basehttp 6836 1468 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:37,605 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:42,452 basehttp 6836 1468 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:43,096 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:43,382 basehttp 6836 1468 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:38:43,672 basehttp 6836 15200 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:48:36,510 basehttp 6836 5648 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:48:37,107 basehttp 6836 5648 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:48:37,522 basehttp 6836 5648 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:48:37,644 basehttp 6836 5648 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-07-31 07:54:01,933 basehttp 6836 12400 "OPTIONS /api/register/ HTTP/1.1" 200 0
+WARNING 2025-07-31 07:54:02,085 log 6836 12400 Not Found: /api/register/
+WARNING 2025-07-31 07:54:02,090 basehttp 6836 12400 "POST /api/register/ HTTP/1.1" 404 3998
+WARNING 2025-07-31 07:54:09,003 log 6836 12400 Not Found: /api/register/
+WARNING 2025-07-31 07:54:09,005 basehttp 6836 12400 "POST /api/register/ HTTP/1.1" 404 3998
+WARNING 2025-07-31 07:54:15,494 log 6836 12400 Not Found: /api/register/
+WARNING 2025-07-31 07:54:15,496 basehttp 6836 12400 "POST /api/register/ HTTP/1.1" 404 3998
+WARNING 2025-07-31 07:54:24,448 log 6836 12400 Not Found: /api/register/
+WARNING 2025-07-31 07:54:24,448 basehttp 6836 12400 "POST /api/register/ HTTP/1.1" 404 3998
+WARNING 2025-07-31 07:54:25,344 log 6836 12400 Not Found: /api/register/
+WARNING 2025-07-31 07:54:25,344 basehttp 6836 12400 "POST /api/register/ HTTP/1.1" 404 3998
+WARNING 2025-07-31 07:54:25,565 log 6836 12400 Not Found: /api/register/
+WARNING 2025-07-31 07:54:25,565 basehttp 6836 12400 "POST /api/register/ HTTP/1.1" 404 3998
+WARNING 2025-07-31 07:54:25,782 log 6836 12400 Not Found: /api/register/
+WARNING 2025-07-31 07:54:25,783 basehttp 6836 12400 "POST /api/register/ HTTP/1.1" 404 3998
+INFO 2025-07-31 07:55:29,649 autoreload 6836 5028 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\views.py changed, reloading.
+INFO 2025-07-31 07:55:32,494 autoreload 3988 10432 Watching for file changes with StatReloader
+INFO 2025-07-31 08:05:35,258 autoreload 3988 10432 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\views.py changed, reloading.
+INFO 2025-07-31 08:05:36,638 autoreload 11668 4516 Watching for file changes with StatReloader
+INFO 2025-07-31 08:06:04,378 autoreload 11668 4516 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\urls.py changed, reloading.
+INFO 2025-07-31 08:06:05,480 autoreload 3172 1268 Watching for file changes with StatReloader
+INFO 2025-07-31 08:06:26,943 autoreload 3172 1268 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\urls.py changed, reloading.
+INFO 2025-07-31 08:06:27,999 autoreload 4356 5576 Watching for file changes with StatReloader
+INFO 2025-07-31 08:11:22,780 autoreload 4356 5576 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\views.py changed, reloading.
+INFO 2025-07-31 08:11:24,098 autoreload 3192 13084 Watching for file changes with StatReloader
+INFO 2025-07-31 08:12:09,420 autoreload 3192 13084 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\urls.py changed, reloading.
+INFO 2025-07-31 08:12:10,520 autoreload 5756 864 Watching for file changes with StatReloader
+INFO 2025-07-31 08:13:35,478 autoreload 5756 864 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-07-31 08:13:36,811 autoreload 9016 10144 Watching for file changes with StatReloader
+INFO 2025-07-31 08:15:40,354 autoreload 9016 10144 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\urls.py changed, reloading.
+INFO 2025-07-31 08:15:41,320 autoreload 9276 556 Watching for file changes with StatReloader
+INFO 2025-07-31 08:17:08,044 autoreload 9276 556 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\urls.py changed, reloading.
+INFO 2025-07-31 08:17:08,986 autoreload 5460 5924 Watching for file changes with StatReloader
+INFO 2025-07-31 08:17:42,984 autoreload 12412 6896 Watching for file changes with StatReloader
+INFO 2025-07-31 08:17:53,365 basehttp 12412 14448 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 08:17:53,452 basehttp 12412 7960 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 08:18:01,048 basehttp 12412 6804 "GET /api/recommender/options/traits/ HTTP/1.1" 200 1044
+INFO 2025-07-31 08:18:01,148 basehttp 12412 3020 "GET /api/recommender/options/traits/ HTTP/1.1" 200 1044
+INFO 2025-07-31 08:18:01,192 basehttp 12412 7536 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 136
+INFO 2025-07-31 08:18:01,207 basehttp 12412 11132 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 190
+INFO 2025-07-31 08:18:01,225 basehttp 12412 6804 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 2
+INFO 2025-07-31 08:18:01,225 basehttp 12412 14448 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 2
+INFO 2025-07-31 08:18:01,227 basehttp 12412 6968 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 136
+INFO 2025-07-31 08:18:01,263 basehttp 12412 7960 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 190
+INFO 2025-07-31 08:28:16,280 autoreload 7840 1840 Watching for file changes with StatReloader
+INFO 2025-07-31 08:28:25,000 basehttp 7840 6956 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 08:28:25,001 basehttp 7840 15060 "GET /api/ontology/explore/ HTTP/1.1" 200 11427
+INFO 2025-07-31 08:28:27,169 basehttp 7840 1028 "GET /api/recommender/options/traits/ HTTP/1.1" 200 1044
+INFO 2025-07-31 08:28:27,233 basehttp 7840 6956 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 2
+INFO 2025-07-31 08:28:27,257 basehttp 7840 15060 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 190
+INFO 2025-07-31 08:28:27,259 basehttp 7840 15088 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 136
+INFO 2025-07-31 08:28:27,278 basehttp 7840 14092 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 190
+INFO 2025-07-31 08:28:27,324 basehttp 7840 1028 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 2
+INFO 2025-07-31 08:28:27,342 basehttp 7840 9592 "GET /api/recommender/options/traits/ HTTP/1.1" 200 1044
+INFO 2025-07-31 08:28:27,364 basehttp 7840 8092 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 136
+WARNING 2025-07-31 08:28:55,669 log 7840 6956 Not Found: /api/token/
+WARNING 2025-07-31 08:28:55,670 basehttp 7840 6956 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-07-31 08:28:56,444 log 7840 15060 Not Found: /api/token/
+WARNING 2025-07-31 08:28:56,445 basehttp 7840 15060 "POST /api/token/ HTTP/1.1" 404 3641
+INFO 2025-07-31 08:29:00,591 basehttp 7840 9592 "GET /api/recommender/options/traits/ HTTP/1.1" 200 1044
+INFO 2025-07-31 08:29:00,596 basehttp 7840 6956 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 2
+INFO 2025-07-31 08:29:00,613 basehttp 7840 14092 "GET /api/recommender/options/traits/ HTTP/1.1" 200 1044
+INFO 2025-07-31 08:29:00,633 basehttp 7840 1028 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 136
+INFO 2025-07-31 08:29:00,645 basehttp 7840 15060 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 190
+INFO 2025-07-31 08:29:00,689 basehttp 7840 9592 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 190
+INFO 2025-07-31 08:29:00,707 basehttp 7840 15088 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 136
+INFO 2025-07-31 08:29:00,727 basehttp 7840 6956 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 2
+INFO 2025-07-31 08:30:39,567 autoreload 1840 7840 Watching for file changes with StatReloader
+INFO 2025-07-31 08:41:55,837 autoreload 14448 11704 Watching for file changes with StatReloader
+INFO 2025-08-01 09:39:36,497 autoreload 20860 6660 Watching for file changes with StatReloader
+INFO 2025-08-01 09:57:49,909 autoreload 20860 6660 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\views.py changed, reloading.
+INFO 2025-08-01 09:57:57,026 autoreload 14660 4456 Watching for file changes with StatReloader
+INFO 2025-08-01 10:01:25,051 autoreload 14660 4456 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\urls.py changed, reloading.
+INFO 2025-08-01 10:01:26,731 autoreload 19816 3092 Watching for file changes with StatReloader
+INFO 2025-08-01 10:04:26,504 autoreload 13624 13724 Watching for file changes with StatReloader
+INFO 2025-08-01 11:32:23,959 basehttp 13624 19128 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+INFO 2025-08-01 11:32:23,996 basehttp 13624 11844 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+INFO 2025-08-01 11:32:25,607 basehttp 13624 11844 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+INFO 2025-08-01 11:32:25,616 basehttp 13624 19128 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+INFO 2025-08-01 11:32:29,335 basehttp 13624 11844 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 2
+INFO 2025-08-01 11:32:29,343 basehttp 13624 19128 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 2
+INFO 2025-08-01 11:32:29,393 basehttp 13624 11844 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 190
+INFO 2025-08-01 11:32:29,399 basehttp 13624 19128 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 190
+INFO 2025-08-01 11:32:29,450 basehttp 13624 19128 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 136
+INFO 2025-08-01 11:32:29,451 basehttp 13624 11844 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 136
+INFO 2025-08-01 11:32:29,460 basehttp 13624 19128 "GET /api/recommender/options/traits/ HTTP/1.1" 200 872
+INFO 2025-08-01 11:32:29,463 basehttp 13624 19128 "GET /api/recommender/options/traits/ HTTP/1.1" 200 872
+INFO 2025-08-01 11:33:25,665 basehttp 13624 19128 "OPTIONS /api/recommender/get_recommendations/ HTTP/1.1" 200 0
+INFO 2025-08-01 11:33:25,738 basehttp 13624 11844 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 11:33:26,826 basehttp 13624 19128 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 11:33:34,081 basehttp 13624 11844 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 11:34:47,866 basehttp 13624 19128 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 11:34:48,667 basehttp 13624 11844 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 11:46:40,655 basehttp 13624 1604 "OPTIONS /api/ontology/explore/ HTTP/1.1" 200 0
+INFO 2025-08-01 11:46:40,675 basehttp 13624 1604 "OPTIONS /api/ontology/explore/ HTTP/1.1" 200 0
+WARNING 2025-08-01 11:46:40,887 log 13624 1604 Forbidden: /api/ontology/explore/
+WARNING 2025-08-01 11:46:40,887 log 13624 19508 Forbidden: /api/ontology/explore/
+WARNING 2025-08-01 11:46:40,890 basehttp 13624 1604 "GET /api/ontology/explore/ HTTP/1.1" 403 172
+WARNING 2025-08-01 11:46:40,893 basehttp 13624 19508 "GET /api/ontology/explore/ HTTP/1.1" 403 172
+WARNING 2025-08-01 11:46:56,312 log 13624 1604 Forbidden: /api/ontology/explore/
+WARNING 2025-08-01 11:46:56,321 log 13624 19508 Forbidden: /api/ontology/explore/
+WARNING 2025-08-01 11:46:56,322 basehttp 13624 19508 "GET /api/ontology/explore/ HTTP/1.1" 403 172
+WARNING 2025-08-01 11:46:56,330 basehttp 13624 1604 "GET /api/ontology/explore/ HTTP/1.1" 403 172
+INFO 2025-08-01 11:52:45,431 basehttp 13624 6788 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+INFO 2025-08-01 11:52:46,177 basehttp 13624 6092 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+WARNING 2025-08-01 11:52:49,204 log 13624 6788 Forbidden: /api/ontology/explore/
+WARNING 2025-08-01 11:52:49,207 log 13624 6092 Forbidden: /api/ontology/explore/
+WARNING 2025-08-01 11:52:49,208 basehttp 13624 6788 "GET /api/ontology/explore/ HTTP/1.1" 403 172
+WARNING 2025-08-01 11:52:49,225 basehttp 13624 6092 "GET /api/ontology/explore/ HTTP/1.1" 403 172
+INFO 2025-08-01 11:55:29,356 autoreload 13624 13724 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\views.py changed, reloading.
+INFO 2025-08-01 11:55:31,689 autoreload 17008 9600 Watching for file changes with StatReloader
+INFO 2025-08-01 11:55:45,655 autoreload 17008 9600 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\urls.py changed, reloading.
+INFO 2025-08-01 11:55:46,819 autoreload 20532 8048 Watching for file changes with StatReloader
+INFO 2025-08-01 11:58:51,020 autoreload 20532 8048 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\views.py changed, reloading.
+INFO 2025-08-01 11:58:52,252 autoreload 3768 21164 Watching for file changes with StatReloader
+INFO 2025-08-01 11:59:22,089 autoreload 3768 21164 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\urls.py changed, reloading.
+INFO 2025-08-01 11:59:23,295 autoreload 14416 16772 Watching for file changes with StatReloader
+INFO 2025-08-01 11:59:42,134 basehttp 14416 7908 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+INFO 2025-08-01 11:59:42,134 basehttp 14416 740 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+INFO 2025-08-01 11:59:43,862 basehttp 14416 740 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 11:59:43,863 basehttp 14416 7908 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 11:59:43,901 basehttp 14416 740 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 11:59:43,901 basehttp 14416 7908 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 11:59:43,912 basehttp 14416 740 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 11:59:43,916 basehttp 14416 7908 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 11:59:43,918 basehttp 14416 740 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 11:59:43,924 basehttp 14416 7908 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 12:00:43,148 basehttp 14416 740 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:03:39,408 basehttp 14416 2084 "OPTIONS /api/token/ HTTP/1.1" 200 0
+WARNING 2025-08-01 12:03:39,578 log 14416 2084 Not Found: /api/token/
+WARNING 2025-08-01 12:03:39,579 basehttp 14416 2084 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:04:29,708 log 14416 2524 Not Found: /api/token/
+WARNING 2025-08-01 12:04:29,712 basehttp 14416 2524 "POST /api/token/ HTTP/1.1" 404 3641
+INFO 2025-08-01 12:04:42,020 basehttp 14416 2524 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+INFO 2025-08-01 12:04:42,057 basehttp 14416 5480 "GET /api/ontology/explore/ HTTP/1.1" 200 17922
+WARNING 2025-08-01 12:05:21,347 log 14416 2524 Not Found: /api/token/
+WARNING 2025-08-01 12:05:21,349 basehttp 14416 2524 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:05:31,241 log 14416 5480 Not Found: /api/token/
+WARNING 2025-08-01 12:05:31,243 basehttp 14416 5480 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:05:32,198 log 14416 2524 Not Found: /api/token/
+WARNING 2025-08-01 12:05:32,198 basehttp 14416 2524 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:05:33,025 log 14416 5480 Not Found: /api/token/
+WARNING 2025-08-01 12:05:33,026 basehttp 14416 5480 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:05:33,753 log 14416 2524 Not Found: /api/token/
+WARNING 2025-08-01 12:05:33,754 basehttp 14416 2524 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:08:02,582 log 14416 20688 Not Found: /api/token/
+WARNING 2025-08-01 12:08:02,583 basehttp 14416 20688 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:08:08,244 log 14416 20688 Not Found: /api/token/
+WARNING 2025-08-01 12:08:08,246 basehttp 14416 20688 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:08:09,738 log 14416 20688 Not Found: /api/token/
+WARNING 2025-08-01 12:08:09,739 basehttp 14416 20688 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:08:10,311 log 14416 20688 Not Found: /api/token/
+WARNING 2025-08-01 12:08:10,312 basehttp 14416 20688 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:08:10,523 log 14416 20688 Not Found: /api/token/
+WARNING 2025-08-01 12:08:10,524 basehttp 14416 20688 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:08:29,045 log 14416 20688 Not Found: /api/token/
+WARNING 2025-08-01 12:08:29,046 basehttp 14416 20688 "POST /api/token/ HTTP/1.1" 404 3641
+WARNING 2025-08-01 12:08:44,612 log 14416 20688 Not Found: /api/token/
+WARNING 2025-08-01 12:08:44,613 basehttp 14416 20688 "POST /api/token/ HTTP/1.1" 404 3641
+INFO 2025-08-01 12:08:51,306 basehttp 14416 18556 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 12:08:51,314 basehttp 14416 20688 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 12:08:51,353 basehttp 14416 20688 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 12:08:51,365 basehttp 14416 18556 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 12:08:51,372 basehttp 14416 20688 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 12:08:51,382 basehttp 14416 20688 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 12:08:51,388 basehttp 14416 20688 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 12:08:51,392 basehttp 14416 20688 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 12:10:01,591 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:10:08,234 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:10:15,527 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:10:16,508 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:10:17,209 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:10:21,308 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:10:29,315 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:10:46,593 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:11:00,840 basehttp 14416 20688 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:26:21,884 autoreload 14416 16772 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\settings.py changed, reloading.
+INFO 2025-08-01 12:26:23,402 autoreload 5736 15560 Watching for file changes with StatReloader
+INFO 2025-08-01 12:27:28,088 autoreload 5736 15560 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\settings.py changed, reloading.
+INFO 2025-08-01 12:27:29,419 autoreload 5516 17800 Watching for file changes with StatReloader
+INFO 2025-08-01 12:28:10,352 autoreload 5516 17800 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 12:28:11,617 autoreload 3044 2888 Watching for file changes with StatReloader
+INFO 2025-08-01 12:28:21,022 autoreload 3044 2888 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 12:28:22,301 autoreload 21116 3928 Watching for file changes with StatReloader
+INFO 2025-08-01 12:29:06,393 autoreload 21116 3928 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\models.py changed, reloading.
+INFO 2025-08-01 12:29:07,638 autoreload 21832 21856 Watching for file changes with StatReloader
+INFO 2025-08-01 12:29:32,038 autoreload 21832 21856 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\views.py changed, reloading.
+INFO 2025-08-01 12:29:33,261 autoreload 15844 16992 Watching for file changes with StatReloader
+INFO 2025-08-01 12:30:05,014 basehttp 15844 21780 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 12:30:05,040 basehttp 15844 16012 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 12:30:05,067 basehttp 15844 21780 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 12:30:05,094 basehttp 15844 21780 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 12:30:05,095 basehttp 15844 16012 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 12:30:05,116 basehttp 15844 21780 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 12:30:05,117 basehttp 15844 16012 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 12:30:05,132 basehttp 15844 21780 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 12:31:28,265 basehttp 15844 16012 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+INFO 2025-08-01 12:31:31,110 basehttp 15844 21780 "POST /api/recommender/get_recommendations/ HTTP/1.1" 200 2
+WARNING 2025-08-01 12:31:41,685 log 15844 16012 Not Found: /api/token/
+WARNING 2025-08-01 12:31:41,686 basehttp 15844 16012 "POST /api/token/ HTTP/1.1" 404 3793
+INFO 2025-08-01 12:32:17,855 basehttp 15844 17888 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-08-01 12:32:18,254 basehttp 15844 17888 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4177
+INFO 2025-08-01 12:32:18,813 basehttp 15844 17888 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-08-01 12:32:18,814 basehttp 15844 4648 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-01 12:32:18,852 basehttp 15844 16348 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-08-01 12:32:18,856 basehttp 15844 19496 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-08-01 12:32:18,883 basehttp 15844 20668 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-08-01 12:32:18,884 basehttp 15844 2580 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2025-08-01 12:32:18,896 basehttp 15844 17888 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+WARNING 2025-08-01 12:32:19,029 log 15844 2580 Not Found: /favicon.ico
+WARNING 2025-08-01 12:32:19,031 basehttp 15844 2580 "GET /favicon.ico HTTP/1.1" 404 3795
+WARNING 2025-08-01 12:32:41,567 log 15844 14620 Not Found: /
+WARNING 2025-08-01 12:32:41,570 basehttp 15844 14620 "GET / HTTP/1.1" 404 3744
+WARNING 2025-08-01 12:32:43,823 log 15844 14620 Not Found: /favicon.ico
+WARNING 2025-08-01 12:32:43,824 basehttp 15844 14620 "GET /favicon.ico HTTP/1.1" 404 3795
+INFO 2025-08-01 12:33:01,544 basehttp 15844 3420 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4177
+INFO 2025-08-01 12:33:01,598 basehttp 15844 3420 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-08-01 12:33:01,600 basehttp 15844 9716 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-01 12:33:01,621 basehttp 15844 3420 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-08-01 12:33:01,623 basehttp 15844 9716 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-08-01 12:33:01,629 basehttp 15844 3420 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-08-01 12:33:01,639 basehttp 15844 9716 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-08-01 12:33:01,647 basehttp 15844 9716 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-08-01 12:33:03,292 log 15844 9716 Not Found: /favicon.ico
+WARNING 2025-08-01 12:33:03,293 basehttp 15844 9716 "GET /favicon.ico HTTP/1.1" 404 3795
+INFO 2025-08-01 12:34:44,571 basehttp 15844 6868 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4346
+INFO 2025-08-01 12:35:03,615 basehttp 15844 6868 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4356
+INFO 2025-08-01 12:35:15,463 basehttp 15844 6868 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4356
+INFO 2025-08-01 12:35:45,624 basehttp 15844 15872 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4177
+INFO 2025-08-01 12:35:45,709 basehttp 15844 15872 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-08-01 12:35:45,725 basehttp 15844 8912 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-01 12:35:45,730 basehttp 15844 8912 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-08-01 12:35:45,730 basehttp 15844 15872 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-08-01 12:35:45,740 basehttp 15844 15872 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-08-01 12:35:45,741 basehttp 15844 8912 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-08-01 12:35:45,749 basehttp 15844 15872 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-08-01 12:35:45,876 log 15844 15872 Not Found: /favicon.ico
+WARNING 2025-08-01 12:35:45,878 basehttp 15844 15872 "GET /favicon.ico HTTP/1.1" 404 3795
+INFO 2025-08-01 12:35:52,318 basehttp 15844 15872 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4357
+INFO 2025-08-01 12:36:04,898 basehttp 15844 15872 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4356
+INFO 2025-08-01 12:36:17,977 basehttp 15844 15872 - Broken pipe from ('127.0.0.1', 63922)
+INFO 2025-08-01 12:36:18,679 basehttp 15844 8912 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4356
+INFO 2025-08-01 12:37:04,484 basehttp 15844 18372 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-08-01 12:37:04,555 basehttp 15844 18372 "GET /admin/ HTTP/1.1" 200 9104
+INFO 2025-08-01 12:37:04,599 basehttp 15844 18372 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-08-01 12:37:04,622 basehttp 15844 11564 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-08-01 12:37:04,624 basehttp 15844 18372 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-08-01 12:37:46,374 basehttp 15844 22216 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-08-01 12:37:46,396 basehttp 15844 15788 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4177
+INFO 2025-08-01 12:38:05,560 basehttp 15844 15788 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-08-01 12:38:05,593 basehttp 15844 15788 "GET /admin/ HTTP/1.1" 200 9104
+INFO 2025-08-01 12:38:05,649 basehttp 15844 15788 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-08-01 12:38:05,672 basehttp 15844 15788 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-08-01 12:38:05,673 basehttp 15844 22216 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+WARNING 2025-08-01 12:38:40,683 log 15844 21180 Not Found: /api/token/
+WARNING 2025-08-01 12:38:40,684 basehttp 15844 21180 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:38:41,815 log 15844 21180 Not Found: /api/token/
+WARNING 2025-08-01 12:38:41,816 basehttp 15844 21180 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:38:44,462 log 15844 21180 Not Found: /api/token/
+WARNING 2025-08-01 12:38:44,463 basehttp 15844 21180 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:38:44,676 log 15844 21180 Not Found: /api/token/
+WARNING 2025-08-01 12:38:44,677 basehttp 15844 21180 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:38:44,903 log 15844 21180 Not Found: /api/token/
+WARNING 2025-08-01 12:38:44,904 basehttp 15844 21180 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:38:52,619 log 15844 21180 Not Found: /api/token/
+WARNING 2025-08-01 12:38:52,621 basehttp 15844 21180 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:38:57,412 log 15844 21180 Not Found: /api/token/
+WARNING 2025-08-01 12:38:57,413 basehttp 15844 21180 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:38:57,661 log 15844 21180 Not Found: /api/token/
+WARNING 2025-08-01 12:38:57,662 basehttp 15844 21180 "POST /api/token/ HTTP/1.1" 404 3793
+INFO 2025-08-01 12:41:17,853 autoreload 15844 16992 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\models.py changed, reloading.
+INFO 2025-08-01 12:41:19,304 autoreload 3204 21616 Watching for file changes with StatReloader
+INFO 2025-08-01 12:41:50,945 autoreload 3204 21616 C:\Users\Kevlar\Sodp_Project\sodp_backend\recommender_app\views.py changed, reloading.
+INFO 2025-08-01 12:41:52,257 autoreload 19280 8040 Watching for file changes with StatReloader
+WARNING 2025-08-01 12:42:29,089 log 19280 21596 Not Found: /api/token/
+WARNING 2025-08-01 12:42:29,095 basehttp 19280 21596 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:43:15,922 log 19280 21596 Not Found: /api/token/
+WARNING 2025-08-01 12:43:15,923 basehttp 19280 21596 "POST /api/token/ HTTP/1.1" 404 3793
+WARNING 2025-08-01 12:43:20,749 log 19280 21596 Not Found: /api/token/
+WARNING 2025-08-01 12:43:20,752 basehttp 19280 21596 "POST /api/token/ HTTP/1.1" 404 3793
+INFO 2025-08-01 13:03:25,644 autoreload 19440 21696 Watching for file changes with StatReloader
+INFO 2025-08-01 13:04:40,629 autoreload 19440 21696 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 13:04:41,856 autoreload 18348 21120 Watching for file changes with StatReloader
+INFO 2025-08-01 13:05:18,441 autoreload 10668 7656 Watching for file changes with StatReloader
+INFO 2025-08-01 13:05:37,482 basehttp 10668 10964 "GET /admin/auth/user/ HTTP/1.1" 200 13737
+INFO 2025-08-01 13:05:37,617 basehttp 10668 984 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 13:05:37,948 basehttp 10668 10964 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-08-01 13:05:38,006 basehttp 10668 9592 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-08-01 13:05:38,012 basehttp 10668 16948 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-08-01 13:05:38,016 basehttp 10668 19416 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-08-01 13:05:38,024 basehttp 10668 10964 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-08-01 13:05:38,064 basehttp 10668 9592 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-08-01 13:05:38,065 basehttp 10668 19416 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-08-01 13:05:38,087 basehttp 10668 984 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-08-01 13:05:38,168 basehttp 10668 4440 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-08-01 13:05:38,261 basehttp 10668 16948 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-08-01 13:05:38,283 basehttp 10668 4440 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-08-01 13:05:38,284 basehttp 10668 984 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-08-01 13:05:38,284 basehttp 10668 9592 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+INFO 2025-08-01 13:05:38,352 basehttp 10668 16948 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-08-01 13:05:38,355 basehttp 10668 4440 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-08-01 13:05:38,357 basehttp 10668 9592 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2025-08-01 13:06:16,159 basehttp 10668 16948 "GET /admin/auth/user/1/change/ HTTP/1.1" 200 22920
+INFO 2025-08-01 13:06:16,273 basehttp 10668 4440 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 13:06:16,278 basehttp 10668 984 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2025-08-01 13:06:16,280 basehttp 10668 19416 "GET /static/admin/js/SelectBox.js HTTP/1.1" 200 4530
+INFO 2025-08-01 13:06:16,282 basehttp 10668 10964 "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 200 15845
+INFO 2025-08-01 13:06:16,287 basehttp 10668 9592 "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2025-08-01 13:06:16,298 basehttp 10668 16948 "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2025-08-01 13:06:16,329 basehttp 10668 4440 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-08-01 13:06:16,338 basehttp 10668 16948 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11991
+INFO 2025-08-01 13:06:16,349 basehttp 10668 984 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-08-01 13:06:16,442 basehttp 10668 4440 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2025-08-01 13:06:16,444 basehttp 10668 984 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2025-08-01 13:06:16,445 basehttp 10668 16948 "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 3291
+INFO 2025-08-01 13:06:40,222 basehttp 10668 16948 "GET /admin/auth/user/ HTTP/1.1" 200 13737
+INFO 2025-08-01 13:06:40,293 basehttp 10668 16948 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 13:06:56,152 basehttp 10668 16948 "GET /admin/auth/user/4/change/ HTTP/1.1" 200 22998
+INFO 2025-08-01 13:06:56,226 basehttp 10668 16948 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+ERROR 2025-08-01 13:07:11,366 log 10668 16948 Internal Server Error: /admin/auth/user/4/delete/
+Traceback (most recent call last):
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: recommender_app_usercroppreference
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 2204, in delete_view
+    return self._delete_view(request, object_id, extra_context)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 2234, in _delete_view
+    ) = self.get_deleted_objects([obj], request)
+        ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 2199, in get_deleted_objects
+    return get_deleted_objects(objs, request, self.admin_site)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 138, in get_deleted_objects
+    collector.collect(objs)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 205, in collect
+    return super().collect(objs, source_attr=source_attr, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\deletion.py", line 343, in collect
+    if getattr(on_delete, "lazy_sub_objs", False) or sub_objs:
+                                                     ^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\query.py", line 398, in __bool__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: recommender_app_usercroppreference
+ERROR 2025-08-01 13:07:11,397 basehttp 10668 16948 "GET /admin/auth/user/4/delete/ HTTP/1.1" 500 210296
+ERROR 2025-08-01 13:07:22,379 log 10668 16948 Internal Server Error: /admin/auth/user/4/delete/
+Traceback (most recent call last):
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: recommender_app_usercroppreference
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 2204, in delete_view
+    return self._delete_view(request, object_id, extra_context)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 2234, in _delete_view
+    ) = self.get_deleted_objects([obj], request)
+        ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\options.py", line 2199, in get_deleted_objects
+    return get_deleted_objects(objs, request, self.admin_site)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 138, in get_deleted_objects
+    collector.collect(objs)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\contrib\admin\utils.py", line 205, in collect
+    return super().collect(objs, source_attr=source_attr, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\deletion.py", line 343, in collect
+    if getattr(on_delete, "lazy_sub_objs", False) or sub_objs:
+                                                     ^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\query.py", line 398, in __bool__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Kevlar\Sodp_Project\sodp_backend\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: recommender_app_usercroppreference
+ERROR 2025-08-01 13:07:22,394 basehttp 10668 16948 "GET /admin/auth/user/4/delete/ HTTP/1.1" 500 210296
+INFO 2025-08-01 13:07:24,533 basehttp 10668 16948 "GET /admin/auth/user/4/change/ HTTP/1.1" 200 22998
+INFO 2025-08-01 13:07:32,189 basehttp 10668 16948 "POST /admin/auth/user/4/change/ HTTP/1.1" 302 0
+INFO 2025-08-01 13:07:32,265 basehttp 10668 16948 "GET /admin/auth/user/4/change/ HTTP/1.1" 200 23232
+INFO 2025-08-01 13:07:32,312 basehttp 10668 16948 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 13:07:39,702 basehttp 10668 16948 "POST /admin/auth/user/4/change/ HTTP/1.1" 302 0
+INFO 2025-08-01 13:07:39,744 basehttp 10668 16948 "GET /admin/auth/user/ HTTP/1.1" 200 13942
+INFO 2025-08-01 13:07:39,820 basehttp 10668 16948 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 13:08:52,758 autoreload 18756 14308 Watching for file changes with StatReloader
+INFO 2025-08-01 13:09:25,993 basehttp 18756 20496 "GET /admin/auth/user/5/change/ HTTP/1.1" 200 23014
+INFO 2025-08-01 13:09:26,060 basehttp 18756 20496 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 13:11:29,497 basehttp 18756 19044 "GET /admin/auth/user/5/change/ HTTP/1.1" 200 23014
+INFO 2025-08-01 13:11:29,553 basehttp 18756 19044 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 13:11:39,782 basehttp 18756 3992 "GET /admin/ HTTP/1.1" 200 9812
+INFO 2025-08-01 13:11:39,901 basehttp 18756 3992 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-08-01 13:11:39,926 basehttp 18756 16044 "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-08-01 13:11:39,932 basehttp 18756 14568 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-08-01 13:11:39,934 basehttp 18756 10588 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-08-01 13:11:40,135 basehttp 18756 8096 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-01 13:11:40,148 basehttp 18756 3992 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-08-01 13:11:40,155 basehttp 18756 5964 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-08-01 13:11:40,168 basehttp 18756 8096 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-08-01 13:11:40,168 basehttp 18756 5964 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-08-01 13:17:09,127 autoreload 16704 18952 Watching for file changes with StatReloader
+INFO 2025-08-01 13:19:00,407 autoreload 16704 18952 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\settings.py changed, reloading.
+INFO 2025-08-01 13:19:01,642 autoreload 17088 19212 Watching for file changes with StatReloader
+INFO 2025-08-01 13:36:07,322 autoreload 16264 11600 Watching for file changes with StatReloader
+INFO 2025-08-01 13:36:14,042 basehttp 16264 21548 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 13:36:14,046 basehttp 16264 4236 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 13:36:14,094 basehttp 16264 4236 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 13:36:14,099 basehttp 16264 21548 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 13:36:14,107 basehttp 16264 4236 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 13:36:14,121 basehttp 16264 21548 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 13:36:14,121 basehttp 16264 4236 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 13:36:14,134 basehttp 16264 21548 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+WARNING 2025-08-01 13:36:20,835 log 16264 19668 Not Found: /api/statistics/
+WARNING 2025-08-01 13:36:20,836 log 16264 18936 Not Found: /api/statistics/
+WARNING 2025-08-01 13:36:20,842 basehttp 16264 19668 "GET /api/statistics/ HTTP/1.1" 404 2537
+WARNING 2025-08-01 13:36:20,848 basehttp 16264 18936 "GET /api/statistics/ HTTP/1.1" 404 2537
+WARNING 2025-08-01 13:47:24,465 log 16264 21112 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 13:47:24,469 basehttp 16264 21112 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 13:47:24,490 log 16264 19176 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 13:47:24,492 basehttp 16264 19176 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+INFO 2025-08-01 13:47:27,648 basehttp 16264 17060 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 13:47:27,656 basehttp 16264 5424 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 13:47:27,683 basehttp 16264 18620 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 13:47:27,690 basehttp 16264 18236 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 13:47:27,715 basehttp 16264 11344 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 13:47:27,737 basehttp 16264 20656 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 13:47:27,762 basehttp 16264 21660 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 13:47:27,764 basehttp 16264 15860 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 13:48:05,307 basehttp 16264 15472 "POST /api/auth/login/ HTTP/1.1" 200 489
+INFO 2025-08-01 13:48:33,375 autoreload 20008 19728 Watching for file changes with StatReloader
+INFO 2025-08-01 13:48:46,851 basehttp 20008 18052 "POST /api/auth/login/ HTTP/1.1" 200 489
+INFO 2025-08-01 13:49:05,234 basehttp 20008 21120 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 13:49:05,234 basehttp 20008 10000 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 13:49:05,279 basehttp 20008 19340 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 13:49:05,314 basehttp 20008 22188 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 13:49:05,314 basehttp 20008 2924 "GET /api/recommender/options/crop_types/ HTTP/1.1" 200 1061
+INFO 2025-08-01 13:49:05,315 basehttp 20008 6220 "GET /api/recommender/options/traits/ HTTP/1.1" 200 750
+INFO 2025-08-01 13:49:05,338 basehttp 20008 20640 "GET /api/recommender/options/climate_zones/ HTTP/1.1" 200 336
+INFO 2025-08-01 13:49:05,339 basehttp 20008 18684 "GET /api/recommender/options/soil_types/ HTTP/1.1" 200 153
+INFO 2025-08-01 13:49:16,232 basehttp 20008 5048 "POST /api/auth/login/ HTTP/1.1" 200 489
+INFO 2025-08-01 14:27:55,321 autoreload 13264 776 Watching for file changes with StatReloader
+WARNING 2025-08-01 14:34:03,755 log 13264 18728 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:03,755 log 13264 13280 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:03,757 basehttp 13264 18728 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:34:03,760 basehttp 13264 13280 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:34:06,420 log 13264 16640 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:06,421 basehttp 13264 16640 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:34:06,437 log 13264 1696 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:06,437 basehttp 13264 1696 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:34:17,067 log 13264 11876 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:17,068 basehttp 13264 11876 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:34:17,084 log 13264 11932 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:17,085 basehttp 13264 11932 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:34:26,677 log 13264 4788 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:26,689 log 13264 18012 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:26,689 basehttp 13264 18012 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:34:26,690 basehttp 13264 4788 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+INFO 2025-08-01 14:34:36,977 basehttp 13264 16104 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+WARNING 2025-08-01 14:34:36,982 log 13264 16104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:34:36,983 basehttp 13264 16104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:34:38,822 log 13264 16104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:34:38,824 basehttp 13264 16104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:34:41,656 log 13264 4712 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:41,658 basehttp 13264 4712 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:34:41,675 log 13264 9116 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:34:41,675 basehttp 13264 9116 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:35:07,821 log 13264 18240 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:35:07,828 basehttp 13264 18240 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:35:07,848 log 13264 6860 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:35:07,851 basehttp 13264 6860 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:36:39,885 log 13264 19416 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:36:39,886 basehttp 13264 19416 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:36:55,825 log 13264 19416 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:36:55,826 basehttp 13264 19416 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:36:56,589 log 13264 19416 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:36:56,590 basehttp 13264 19416 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:41:29,158 log 13264 21832 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:41:29,158 basehttp 13264 21832 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:43:12,118 log 13264 16564 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:43:12,122 basehttp 13264 16564 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:43:12,147 log 13264 10772 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:43:12,147 basehttp 13264 10772 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:43:59,431 log 13264 18264 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:43:59,432 basehttp 13264 18264 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:44:01,065 log 13264 18264 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:44:01,066 basehttp 13264 18264 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:49:43,685 log 13264 17044 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:49:43,685 basehttp 13264 17044 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:49:43,700 log 13264 13204 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:49:43,701 basehttp 13264 13204 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:51:11,168 log 13264 19792 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:51:11,169 basehttp 13264 19792 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:51:11,185 log 13264 3564 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:51:11,186 basehttp 13264 3564 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:51:20,300 log 13264 13336 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:51:20,300 basehttp 13264 13336 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:51:22,041 log 13264 13336 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:51:22,042 basehttp 13264 13336 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:51:22,277 log 13264 13336 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:51:22,279 basehttp 13264 13336 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:51:22,486 log 13264 13336 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:51:22,487 basehttp 13264 13336 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 14:57:51,274 log 13264 15556 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:57:51,275 basehttp 13264 15556 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 14:57:51,291 log 13264 20164 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 14:57:51,292 basehttp 13264 20164 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+INFO 2025-08-01 14:59:06,302 basehttp 13264 13884 "GET /admin HTTP/1.1" 301 0
+INFO 2025-08-01 14:59:06,326 basehttp 13264 4448 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-08-01 14:59:06,582 basehttp 13264 4448 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4177
+INFO 2025-08-01 14:59:06,806 basehttp 13264 4448 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-08-01 14:59:06,838 basehttp 13264 19520 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-08-01 14:59:06,844 basehttp 13264 10488 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-08-01 14:59:06,846 basehttp 13264 20292 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-08-01 14:59:06,849 basehttp 13264 6576 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-08-01 14:59:06,854 basehttp 13264 19376 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-01 14:59:06,861 basehttp 13264 19376 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-08-01 14:59:06,933 log 13264 19376 Not Found: /favicon.ico
+WARNING 2025-08-01 14:59:06,934 basehttp 13264 19376 "GET /favicon.ico HTTP/1.1" 404 2525
+INFO 2025-08-01 14:59:09,721 basehttp 13264 14920 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-08-01 14:59:09,762 basehttp 13264 14920 "GET /admin/ HTTP/1.1" 200 9812
+INFO 2025-08-01 14:59:09,804 basehttp 13264 14920 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-08-01 14:59:09,827 basehttp 13264 14924 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-08-01 14:59:09,828 basehttp 13264 14920 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-08-01 14:59:24,137 basehttp 13264 14920 "GET /admin/auth/user/ HTTP/1.1" 200 14195
+INFO 2025-08-01 14:59:24,180 basehttp 13264 14920 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-08-01 14:59:24,193 basehttp 13264 14920 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-08-01 14:59:24,236 basehttp 13264 14924 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 14:59:24,238 basehttp 13264 14920 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-08-01 14:59:24,240 basehttp 13264 10144 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-08-01 14:59:24,241 basehttp 13264 13016 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-08-01 14:59:24,271 basehttp 13264 14368 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-08-01 14:59:24,276 basehttp 13264 13016 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-08-01 14:59:24,287 basehttp 13264 14924 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-08-01 14:59:24,302 basehttp 13264 10144 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-08-01 14:59:24,306 basehttp 13264 13016 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+INFO 2025-08-01 14:59:24,308 basehttp 13264 19252 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-08-01 14:59:24,351 basehttp 13264 19252 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-08-01 14:59:24,406 basehttp 13264 14920 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-08-01 14:59:24,448 basehttp 13264 14920 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-08-01 14:59:24,450 basehttp 13264 19252 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-08-01 14:59:24,455 basehttp 13264 13016 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+WARNING 2025-08-01 14:59:47,044 log 13264 6860 Bad Request: /api/auth/login/
+WARNING 2025-08-01 14:59:47,044 basehttp 13264 6860 "POST /api/auth/login/ HTTP/1.1" 400 40
+INFO 2025-08-01 15:00:00,389 basehttp 13264 15660 "GET /admin/auth/user/ HTTP/1.1" 200 14195
+INFO 2025-08-01 15:00:00,442 basehttp 13264 15660 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-08-01 15:00:00,455 basehttp 13264 15660 "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2025-08-01 15:00:00,463 basehttp 13264 15660 "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:00:00,473 basehttp 13264 15660 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:00:00,473 basehttp 13264 19984 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-08-01 15:00:00,474 basehttp 13264 13280 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+INFO 2025-08-01 15:00:00,477 basehttp 13264 15660 "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:00:00,489 basehttp 13264 15660 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:00:00,490 basehttp 13264 11952 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:00:00,495 basehttp 13264 15660 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-08-01 15:00:00,498 basehttp 13264 19984 "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:00:00,500 basehttp 13264 13280 "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:00:00,501 basehttp 13264 9312 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-08-01 15:00:00,507 basehttp 13264 16776 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 15:00:00,558 basehttp 13264 16776 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-08-01 15:00:00,565 basehttp 13264 16776 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-08-01 15:00:00,567 basehttp 13264 13280 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+WARNING 2025-08-01 15:00:34,511 log 13264 6860 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:00:34,515 basehttp 13264 6860 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:00:37,250 log 13264 6860 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:00:37,251 basehttp 13264 6860 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:01:07,108 log 13264 6860 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:01:07,109 basehttp 13264 6860 "POST /api/auth/login/ HTTP/1.1" 400 40
+INFO 2025-08-01 15:05:17,378 autoreload 22312 12676 Watching for file changes with StatReloader
+WARNING 2025-08-01 15:05:40,255 log 22312 15432 Not Found: /main.8bfa9ed1bbacb1c63847.hot-update.json
+WARNING 2025-08-01 15:05:40,256 basehttp 22312 15432 "GET /main.8bfa9ed1bbacb1c63847.hot-update.json HTTP/1.1" 404 2615
+WARNING 2025-08-01 15:05:43,136 log 22312 22048 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 15:05:43,137 basehttp 22312 22048 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 15:05:43,149 log 22312 13144 Not Found: /undefined/ontology/explore/
+WARNING 2025-08-01 15:05:43,149 basehttp 22312 13144 "GET /undefined/ontology/explore/ HTTP/1.1" 404 2573
+WARNING 2025-08-01 15:05:54,840 log 22312 20972 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:05:54,841 basehttp 22312 20972 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:05:55,901 log 22312 20972 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:05:55,902 basehttp 22312 20972 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:05:56,145 log 22312 20972 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:05:56,146 basehttp 22312 20972 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:06:23,922 log 22312 20972 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:06:23,923 basehttp 22312 20972 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:06:24,375 log 22312 20972 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:06:24,376 basehttp 22312 20972 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:06:24,598 log 22312 20972 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:06:24,601 basehttp 22312 20972 "POST /api/auth/login/ HTTP/1.1" 400 40
+INFO 2025-08-01 15:06:34,368 basehttp 22312 21004 "GET /admin/auth/user/1/change/ HTTP/1.1" 200 24424
+INFO 2025-08-01 15:06:34,432 basehttp 22312 21004 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 15:06:34,442 basehttp 22312 21004 "GET /static/admin/js/calendar.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:06:34,456 basehttp 22312 21004 "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:06:34,466 basehttp 22312 4472 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:06:34,471 basehttp 22312 11844 "GET /static/admin/js/SelectBox.js HTTP/1.1" 304 0
+INFO 2025-08-01 15:06:34,576 basehttp 22312 21692 "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2025-08-01 15:06:34,602 basehttp 22312 21692 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11991
+INFO 2025-08-01 15:06:34,613 basehttp 22312 16612 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-08-01 15:06:34,613 basehttp 22312 12220 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-08-01 15:06:34,702 basehttp 22312 12220 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2025-08-01 15:06:34,702 basehttp 22312 16612 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2025-08-01 15:06:34,702 basehttp 22312 21692 "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 3291
+INFO 2025-08-01 15:06:41,643 basehttp 22312 21004 "GET /admin/auth/user/1/delete/ HTTP/1.1" 200 8329
+INFO 2025-08-01 15:06:41,735 basehttp 22312 21692 "GET /static/admin/js/cancel.js HTTP/1.1" 200 884
+INFO 2025-08-01 15:06:45,056 basehttp 22312 21004 "POST /admin/auth/user/1/delete/ HTTP/1.1" 302 0
+INFO 2025-08-01 15:06:45,096 basehttp 22312 21004 "GET /admin/auth/user/ HTTP/1.1" 200 13896
+INFO 2025-08-01 15:06:45,140 basehttp 22312 21692 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 15:06:48,573 basehttp 22312 21004 "GET /admin/auth/user/4/change/ HTTP/1.1" 200 24502
+INFO 2025-08-01 15:06:48,609 basehttp 22312 21692 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 15:06:53,566 basehttp 22312 21004 "GET /admin/auth/user/4/delete/ HTTP/1.1" 200 8368
+INFO 2025-08-01 15:06:55,892 basehttp 22312 21004 "POST /admin/auth/user/4/delete/ HTTP/1.1" 302 0
+INFO 2025-08-01 15:06:55,916 basehttp 22312 21004 "GET /admin/auth/user/ HTTP/1.1" 200 13431
+INFO 2025-08-01 15:06:55,959 basehttp 22312 21692 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 15:07:16,311 basehttp 22312 21004 "POST /admin/auth/user/ HTTP/1.1" 302 0
+INFO 2025-08-01 15:07:16,332 basehttp 22312 21004 "GET /admin/auth/user/ HTTP/1.1" 200 13460
+INFO 2025-08-01 15:07:16,376 basehttp 22312 21692 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 15:07:16,418 basehttp 22312 21692 "GET /static/admin/img/icon-alert.svg HTTP/1.1" 200 504
+INFO 2025-08-01 15:07:23,604 basehttp 22312 21004 "GET /admin/auth/user/3/change/ HTTP/1.1" 200 24478
+INFO 2025-08-01 15:07:23,649 basehttp 22312 21692 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 15:08:13,844 basehttp 22312 21004 "POST /admin/auth/user/3/change/ HTTP/1.1" 302 0
+INFO 2025-08-01 15:08:13,868 basehttp 22312 21004 "GET /admin/auth/user/ HTTP/1.1" 200 13469
+INFO 2025-08-01 15:08:13,913 basehttp 22312 21692 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-08-01 15:08:43,823 log 22312 20588 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:08:43,824 basehttp 22312 20588 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:08:50,437 log 22312 20588 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:08:50,439 basehttp 22312 20588 "POST /api/auth/login/ HTTP/1.1" 400 40
+INFO 2025-08-01 15:19:42,249 basehttp 22312 6992 "GET /admin/auth/user/ HTTP/1.1" 200 13267
+INFO 2025-08-01 15:19:42,304 basehttp 22312 6992 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-08-01 15:21:46,668 log 22312 21144 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:21:46,669 basehttp 22312 21144 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:21:47,571 log 22312 21144 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:21:47,572 basehttp 22312 21144 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:25:43,275 log 22312 13484 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:25:43,276 basehttp 22312 13484 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:25:43,287 log 22312 11620 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:25:43,288 basehttp 22312 11620 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:25:46,584 log 22312 13484 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:25:46,593 log 22312 11620 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:25:46,593 basehttp 22312 13484 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:25:46,594 basehttp 22312 11620 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:30:17,250 log 22312 1900 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:30:17,252 basehttp 22312 1900 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:30:17,260 log 22312 16864 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:30:17,261 basehttp 22312 16864 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:31:48,938 log 22312 1900 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:31:48,950 log 22312 16864 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:31:48,951 basehttp 22312 1900 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:31:48,951 basehttp 22312 16864 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:34:15,194 log 22312 12104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:34:15,195 basehttp 22312 12104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:34:17,110 log 22312 12104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:34:17,112 basehttp 22312 12104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:34:17,361 log 22312 12104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:34:17,368 basehttp 22312 12104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:34:17,560 log 22312 12104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:34:17,562 basehttp 22312 12104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:34:31,265 log 22312 12104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:34:31,266 basehttp 22312 12104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:34:32,950 log 22312 12104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:34:32,951 basehttp 22312 12104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:34:33,171 log 22312 12104 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:34:33,174 basehttp 22312 12104 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:39:52,509 log 22312 2532 Bad Request: /api/auth/login/
+WARNING 2025-08-01 15:39:52,509 basehttp 22312 2532 "POST /api/auth/login/ HTTP/1.1" 400 40
+WARNING 2025-08-01 15:41:58,755 log 22312 13220 Not Found: /logo.png
+WARNING 2025-08-01 15:41:58,761 log 22312 22320 Not Found: /logo.png
+WARNING 2025-08-01 15:41:58,761 basehttp 22312 13220 "GET /logo.png HTTP/1.1" 404 2516
+WARNING 2025-08-01 15:41:58,764 basehttp 22312 22320 "GET /logo.png HTTP/1.1" 404 2516
+WARNING 2025-08-01 15:49:49,939 log 22312 3960 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:49:49,950 basehttp 22312 3960 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+WARNING 2025-08-01 15:49:49,951 log 22312 13748 Not Found: /api/ontology/explore/
+WARNING 2025-08-01 15:49:49,957 basehttp 22312 13748 "GET /api/ontology/explore/ HTTP/1.1" 404 2555
+INFO 2025-08-01 16:43:28,441 autoreload 20776 11196 Watching for file changes with StatReloader
+WARNING 2025-08-01 16:59:25,392 log 20776 14180 Not Found: /main.c1944f45bbe2997b06df.hot-update.json
+WARNING 2025-08-01 16:59:25,400 basehttp 20776 14180 "GET /main.c1944f45bbe2997b06df.hot-update.json HTTP/1.1" 404 2615
+WARNING 2025-08-01 17:03:21,176 log 20776 10308 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:03:21,182 log 20776 18556 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:03:21,184 basehttp 20776 10308 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:03:21,184 basehttp 20776 18556 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:03:35,782 log 20776 10308 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:03:35,790 log 20776 18556 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:03:35,790 basehttp 20776 18556 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:03:35,790 basehttp 20776 10308 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:09:24,493 log 20776 15548 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:09:24,500 log 20776 12760 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:09:24,500 basehttp 20776 15548 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:09:24,506 basehttp 20776 12760 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:09:31,175 log 20776 15548 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:09:31,186 log 20776 12760 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:09:31,189 basehttp 20776 15548 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:09:31,189 basehttp 20776 12760 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:10:03,178 log 20776 15548 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:10:03,186 log 20776 12760 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:10:03,187 basehttp 20776 15548 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:10:03,190 basehttp 20776 12760 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:10:09,988 log 20776 15548 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:10:09,999 log 20776 12760 Not Found: /api/ontology/tree/
+WARNING 2025-08-01 17:10:10,002 basehttp 20776 15548 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+WARNING 2025-08-01 17:10:10,003 basehttp 20776 12760 "GET /api/ontology/tree/ HTTP/1.1" 404 2546
+INFO 2025-08-01 17:20:39,499 autoreload 20776 11196 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 17:20:41,098 autoreload 14676 21560 Watching for file changes with StatReloader
+INFO 2025-08-01 17:26:54,162 autoreload 14384 21252 Watching for file changes with StatReloader
+INFO 2025-08-01 17:27:38,823 autoreload 17100 10372 Watching for file changes with StatReloader
+INFO 2025-08-01 17:29:38,651 autoreload 9924 10168 Watching for file changes with StatReloader
+INFO 2025-08-01 17:31:29,600 autoreload 9924 10168 C:\Users\Kevlar\Sodp_Project\sodp_backend\ontology_app\views.py changed, reloading.
+INFO 2025-08-01 17:31:30,456 autoreload 9600 14516 Watching for file changes with StatReloader
+INFO 2025-08-01 17:33:50,887 basehttp 9600 14740 "GET /admin/auth/user/ HTTP/1.1" 200 13267
+INFO 2025-08-01 17:33:58,786 basehttp 9600 8676 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:33:58,786 basehttp 9600 14052 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:34:25,403 basehttp 9600 14052 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:34:25,412 basehttp 9600 8676 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:34:27,720 basehttp 9600 14052 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:34:27,734 basehttp 9600 8676 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+WARNING 2025-08-01 17:34:38,708 log 9600 14052 Not Found: /api/token/
+WARNING 2025-08-01 17:34:38,709 basehttp 9600 14052 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 17:34:48,547 log 9600 14052 Not Found: /api/token/
+WARNING 2025-08-01 17:34:48,548 basehttp 9600 14052 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 17:34:52,016 log 9600 14052 Not Found: /api/token/
+WARNING 2025-08-01 17:34:52,017 basehttp 9600 14052 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 17:34:52,811 log 9600 14052 Not Found: /api/token/
+WARNING 2025-08-01 17:34:52,812 basehttp 9600 14052 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 17:34:54,290 log 9600 14052 Not Found: /api/token/
+WARNING 2025-08-01 17:34:54,291 basehttp 9600 14052 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 17:35:27,648 log 9600 14052 Not Found: /api/token/
+WARNING 2025-08-01 17:35:27,649 basehttp 9600 14052 "POST /api/token/ HTTP/1.1" 404 2679
+INFO 2025-08-01 17:35:32,197 basehttp 9600 14052 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:35:32,200 basehttp 9600 8676 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:35:34,849 basehttp 9600 8676 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:35:34,862 basehttp 9600 14052 "GET /api/ontology/tree/ HTTP/1.1" 200 794
+INFO 2025-08-01 17:37:02,200 basehttp 9600 14052 "OPTIONS /api/register/ HTTP/1.1" 200 0
+WARNING 2025-08-01 17:37:02,210 log 9600 14052 Not Found: /api/register/
+WARNING 2025-08-01 17:37:02,210 basehttp 9600 14052 "POST /api/register/ HTTP/1.1" 404 2688
+INFO 2025-08-01 17:45:33,293 autoreload 9600 14516 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 17:45:34,365 autoreload 8616 18764 Watching for file changes with StatReloader
+INFO 2025-08-01 17:46:01,362 autoreload 8616 18764 C:\Users\Kevlar\Sodp_Project\sodp_backend\ontology_app\urls.py changed, reloading.
+INFO 2025-08-01 17:46:02,159 autoreload 15484 19416 Watching for file changes with StatReloader
+INFO 2025-08-01 17:46:29,104 autoreload 15484 19416 C:\Users\Kevlar\Sodp_Project\sodp_backend\ontology_app\views.py changed, reloading.
+INFO 2025-08-01 17:46:29,990 autoreload 14604 992 Watching for file changes with StatReloader
+INFO 2025-08-01 17:55:04,579 autoreload 14604 992 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 17:55:05,576 autoreload 22092 16864 Watching for file changes with StatReloader
+WARNING 2025-08-01 17:57:52,573 log 22092 12860 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 17:57:52,573 log 22092 5876 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 17:57:52,575 basehttp 22092 12860 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 17:57:52,579 basehttp 22092 5876 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 17:57:58,166 log 22092 12860 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 17:57:58,168 basehttp 22092 12860 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 17:57:58,176 log 22092 5876 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 17:57:58,177 basehttp 22092 5876 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-01 22:08:02,344 autoreload 2020 10056 Watching for file changes with StatReloader
+WARNING 2025-08-01 22:08:27,248 log 2020 9272 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:08:27,248 log 2020 13152 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:08:27,249 basehttp 2020 9272 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:08:27,254 basehttp 2020 13152 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:09:35,137 log 2020 9272 Not Found: /api/register/
+WARNING 2025-08-01 22:09:35,138 basehttp 2020 9272 "POST /api/register/ HTTP/1.1" 404 2688
+WARNING 2025-08-01 22:11:56,885 log 2020 14784 Method Not Allowed: /api/auth/register/
+WARNING 2025-08-01 22:11:56,887 basehttp 2020 14784 "GET /api/auth/register/ HTTP/1.1" 405 8155
+INFO 2025-08-01 22:11:57,558 basehttp 2020 20632 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2025-08-01 22:11:57,595 basehttp 2020 14784 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2025-08-01 22:11:57,638 basehttp 2020 18612 "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2025-08-01 22:11:57,639 basehttp 2020 9448 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2025-08-01 22:11:57,729 basehttp 2020 20632 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2025-08-01 22:11:57,766 basehttp 2020 18612 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2025-08-01 22:11:57,770 basehttp 2020 14784 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2025-08-01 22:11:57,785 basehttp 2020 9448 "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2025-08-01 22:11:57,800 basehttp 2020 9548 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2025-08-01 22:11:57,826 basehttp 2020 20632 "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2025-08-01 22:11:57,848 basehttp 2020 14784 "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2025-08-01 22:11:57,900 basehttp 2020 11632 "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+WARNING 2025-08-01 22:13:09,698 log 2020 17884 Not Found: /api/token/
+WARNING 2025-08-01 22:13:09,699 basehttp 2020 17884 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:14:28,589 log 2020 17884 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:14:28,592 basehttp 2020 17884 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:14:28,600 log 2020 14500 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:14:28,602 basehttp 2020 14500 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-01 22:17:29,743 basehttp 2020 3992 "OPTIONS /api/auth/register/ HTTP/1.1" 200 9675
+INFO 2025-08-01 22:17:35,277 basehttp 2020 3992 "OPTIONS /api/auth/register/ HTTP/1.1" 200 9675
+INFO 2025-08-01 22:17:51,519 basehttp 2020 11448 "GET /admin/ HTTP/1.1" 200 10776
+INFO 2025-08-01 22:17:51,677 basehttp 2020 11448 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-08-01 22:17:51,688 basehttp 2020 11168 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-01 22:17:51,712 basehttp 2020 11448 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-08-01 22:17:51,719 basehttp 2020 11168 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-08-01 22:17:51,752 basehttp 2020 11448 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-08-01 22:17:51,773 basehttp 2020 18604 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-08-01 22:17:51,823 basehttp 2020 11168 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-08-01 22:17:51,823 basehttp 2020 18604 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-08-01 22:17:51,833 basehttp 2020 11448 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2025-08-01 22:17:51,852 basehttp 2020 11168 "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 392
+INFO 2025-08-01 22:18:11,418 basehttp 2020 11168 "GET /admin/auth/user/3/change/ HTTP/1.1" 200 24919
+INFO 2025-08-01 22:18:11,491 basehttp 2020 11168 "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2025-08-01 22:18:11,502 basehttp 2020 9724 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-08-01 22:18:11,508 basehttp 2020 16316 "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2025-08-01 22:18:11,521 basehttp 2020 13256 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2025-08-01 22:18:11,556 basehttp 2020 11448 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 22:18:11,604 basehttp 2020 9724 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11991
+INFO 2025-08-01 22:18:11,608 basehttp 2020 16316 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-08-01 22:18:11,609 basehttp 2020 11168 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-08-01 22:18:11,621 basehttp 2020 13256 "GET /static/admin/js/SelectBox.js HTTP/1.1" 200 4530
+INFO 2025-08-01 22:18:11,667 basehttp 2020 16316 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-08-01 22:18:11,670 basehttp 2020 11448 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-08-01 22:18:11,671 basehttp 2020 18604 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-08-01 22:18:11,684 basehttp 2020 9724 "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 200 15845
+INFO 2025-08-01 22:18:11,710 basehttp 2020 11168 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-08-01 22:18:11,726 basehttp 2020 16316 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-08-01 22:18:11,766 basehttp 2020 16316 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-08-01 22:18:11,935 basehttp 2020 13256 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-08-01 22:18:12,139 basehttp 2020 16316 "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 3291
+INFO 2025-08-01 22:18:12,142 basehttp 2020 11168 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2025-08-01 22:18:12,145 basehttp 2020 9724 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2025-08-01 22:18:12,145 basehttp 2020 13256 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-08-01 22:18:20,255 basehttp 2020 13256 "GET /admin/auth/user/3/delete/ HTTP/1.1" 200 12122
+INFO 2025-08-01 22:18:20,348 basehttp 2020 13256 "GET /static/admin/js/cancel.js HTTP/1.1" 200 884
+INFO 2025-08-01 22:18:27,272 basehttp 2020 13256 "POST /admin/auth/user/3/delete/ HTTP/1.1" 302 0
+INFO 2025-08-01 22:18:27,456 basehttp 2020 13256 "GET /admin/auth/user/ HTTP/1.1" 200 12959
+INFO 2025-08-01 22:18:27,506 basehttp 2020 11168 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 22:18:27,512 basehttp 2020 13256 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-08-01 22:18:27,523 basehttp 2020 9724 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-08-01 22:18:27,545 basehttp 2020 13256 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-08-01 22:18:27,580 basehttp 2020 13256 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-08-01 22:18:27,584 basehttp 2020 9724 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-08-01 22:18:27,589 basehttp 2020 11168 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2025-08-01 22:18:36,476 basehttp 2020 11168 "GET /admin/auth/user/5/change/ HTTP/1.1" 200 24518
+INFO 2025-08-01 22:18:36,513 basehttp 2020 11168 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 22:20:23,419 basehttp 2020 11168 "GET /static/admin/img/calendar-icons.svg HTTP/1.1" 200 2455
+INFO 2025-08-01 22:20:36,870 basehttp 2020 11168 "POST /admin/auth/user/5/change/ HTTP/1.1" 200 25189
+INFO 2025-08-01 22:20:36,913 basehttp 2020 11168 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 22:21:19,567 basehttp 2020 11168 "POST /admin/auth/user/5/change/ HTTP/1.1" 302 0
+INFO 2025-08-01 22:21:19,613 basehttp 2020 11168 "GET /admin/auth/user/ HTTP/1.1" 200 13002
+INFO 2025-08-01 22:21:19,685 basehttp 2020 11168 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 22:21:42,385 basehttp 2020 11168 "GET /admin/auth/user/?is_active__exact=0 HTTP/1.1" 200 10590
+INFO 2025-08-01 22:21:42,423 basehttp 2020 11168 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 22:21:45,354 basehttp 2020 11168 "GET /admin/auth/user/?is_active__exact=1 HTTP/1.1" 200 13331
+INFO 2025-08-01 22:21:45,397 basehttp 2020 11168 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-08-01 22:22:42,010 log 2020 16940 Not Found: /api/token/
+WARNING 2025-08-01 22:22:42,012 basehttp 2020 16940 "POST /api/token/ HTTP/1.1" 404 2679
+INFO 2025-08-01 22:24:00,547 autoreload 2020 10056 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 22:24:03,681 autoreload 13584 9204 Watching for file changes with StatReloader
+INFO 2025-08-01 22:25:31,144 autoreload 13584 9204 C:\Users\Kevlar\Sodp_Project\sodp_backend\auth_app\urls.py changed, reloading.
+INFO 2025-08-01 22:25:32,473 autoreload 20024 6452 Watching for file changes with StatReloader
+WARNING 2025-08-01 22:27:06,823 log 20024 3316 Not Found: /api/register/
+WARNING 2025-08-01 22:27:06,824 basehttp 20024 3316 "POST /api/register/ HTTP/1.1" 404 2688
+WARNING 2025-08-01 22:28:09,773 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:09,774 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:12,570 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:12,571 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:26,384 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:26,386 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:27,888 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:27,890 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:28,645 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:28,646 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:28,869 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:28,870 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:30,194 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:30,195 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:34,066 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:34,067 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:34,275 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:34,276 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:34,517 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:34,518 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:28:48,161 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:28:48,162 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+INFO 2025-08-01 22:29:00,782 basehttp 20024 21380 "GET /admin/auth/user/5/change/ HTTP/1.1" 200 24986
+INFO 2025-08-01 22:29:00,862 basehttp 20024 21936 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-08-01 22:29:00,863 basehttp 20024 21380 "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-08-01 22:29:00,868 basehttp 20024 21936 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-08-01 22:29:00,883 basehttp 20024 21380 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-08-01 22:29:00,896 basehttp 20024 5388 "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-08-01 22:29:00,913 basehttp 20024 728 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 22:29:00,926 basehttp 20024 6436 "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-08-01 22:29:00,986 basehttp 20024 728 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+WARNING 2025-08-01 22:29:10,171 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:10,173 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:29:11,532 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:11,533 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:29:11,898 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:11,899 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:29:12,339 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:12,341 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:29:12,691 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:12,694 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+INFO 2025-08-01 22:29:19,197 basehttp 20024 21380 "GET /admin/auth/user/ HTTP/1.1" 200 12798
+INFO 2025-08-01 22:29:19,282 basehttp 20024 728 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-08-01 22:29:37,145 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:37,148 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:29:38,834 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:38,835 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:29:49,080 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:49,082 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+WARNING 2025-08-01 22:29:50,014 log 20024 3316 Not Found: /api/token/
+WARNING 2025-08-01 22:29:50,015 basehttp 20024 3316 "POST /api/token/ HTTP/1.1" 404 2679
+INFO 2025-08-01 22:33:22,373 autoreload 20024 6452 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 22:33:24,264 autoreload 15420 4332 Watching for file changes with StatReloader
+WARNING 2025-08-01 22:36:16,237 log 15420 12300 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:36:16,239 log 15420 12692 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:36:16,245 basehttp 15420 12300 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:36:16,248 basehttp 15420 12692 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-01 22:37:48,883 autoreload 15420 4332 C:\Users\Kevlar\Sodp_Project\sodp_backend\auth_app\urls.py changed, reloading.
+INFO 2025-08-01 22:37:50,343 autoreload 12216 14728 Watching for file changes with StatReloader
+INFO 2025-08-01 22:43:56,292 autoreload 17696 3200 Watching for file changes with StatReloader
+INFO 2025-08-01 22:46:24,415 autoreload 17696 3200 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-01 22:46:25,825 autoreload 11448 8444 Watching for file changes with StatReloader
+INFO 2025-08-01 22:47:00,490 autoreload 11448 8444 C:\Users\Kevlar\Sodp_Project\sodp_backend\auth_app\urls.py changed, reloading.
+INFO 2025-08-01 22:47:01,926 autoreload 6444 6600 Watching for file changes with StatReloader
+INFO 2025-08-01 22:49:00,773 basehttp 6444 21556 "GET /admin/auth/user/ HTTP/1.1" 200 12798
+INFO 2025-08-01 22:49:00,863 basehttp 6444 21556 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-01 22:50:22,338 basehttp 6444 3392 "OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+WARNING 2025-08-01 22:50:22,468 log 6444 3964 Bad Request: /api/auth/register/
+WARNING 2025-08-01 22:50:22,469 basehttp 6444 3964 "POST /api/auth/register/ HTTP/1.1" 400 48
+WARNING 2025-08-01 22:51:07,406 log 6444 3964 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:51:07,408 log 6444 3392 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:51:07,412 basehttp 6444 3964 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:51:07,415 basehttp 6444 3392 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:51:14,940 log 6444 3964 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:51:14,949 log 6444 3392 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:51:14,952 basehttp 6444 3964 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:51:14,962 basehttp 6444 3392 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:51:37,707 log 6444 3392 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:51:37,709 log 6444 3964 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:51:37,710 basehttp 6444 3964 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:51:37,710 basehttp 6444 3392 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:51:42,654 log 6444 3964 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:51:42,657 log 6444 3392 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-01 22:51:42,659 basehttp 6444 3964 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:51:42,659 basehttp 6444 3392 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-01 22:59:33,546 log 6444 3320 Bad Request: /api/auth/register/
+WARNING 2025-08-01 22:59:33,548 basehttp 6444 3320 "POST /api/auth/register/ HTTP/1.1" 400 48
+INFO 2025-08-01 23:02:01,882 basehttp 6444 21204 "OPTIONS /api/auth/register/ HTTP/1.1" 200 9675
+INFO 2025-08-01 23:03:05,047 basehttp 6444 18644 "GET /admin/auth/user/ HTTP/1.1" 200 12798
+WARNING 2025-08-01 23:03:27,469 log 6444 21252 Method Not Allowed: /api/auth/register/
+WARNING 2025-08-01 23:03:27,484 basehttp 6444 21252 "GET /api/auth/register/ HTTP/1.1" 405 8155
+INFO 2025-08-01 23:03:36,632 basehttp 6444 2524 "OPTIONS /api/auth/register/ HTTP/1.1" 200 9675
+INFO 2025-08-01 23:03:38,430 basehttp 6444 2524 "OPTIONS /api/auth/register/ HTTP/1.1" 200 9675
+INFO 2025-08-01 23:03:39,169 basehttp 6444 2524 "OPTIONS /api/auth/register/ HTTP/1.1" 200 9675
+WARNING 2025-08-01 23:05:26,604 log 6444 15156 Bad Request: /api/auth/register/
+WARNING 2025-08-01 23:05:26,604 basehttp 6444 15156 "POST /api/auth/register/ HTTP/1.1" 400 40
+INFO 2025-08-01 23:07:35,334 autoreload 6444 6600 C:\Users\Kevlar\Sodp_Project\sodp_backend\auth_app\serializers.py changed, reloading.
+INFO 2025-08-01 23:07:37,294 autoreload 388 6452 Watching for file changes with StatReloader
+INFO 2025-08-01 23:08:28,463 autoreload 388 6452 C:\Users\Kevlar\Sodp_Project\sodp_backend\auth_app\views.py changed, reloading.
+INFO 2025-08-01 23:08:29,955 autoreload 11456 4632 Watching for file changes with StatReloader
+INFO 2025-08-01 23:10:02,045 autoreload 11456 4632 C:\Users\Kevlar\Sodp_Project\sodp_backend\auth_app\views.py changed, reloading.
+INFO 2025-08-01 23:10:03,405 autoreload 9372 22296 Watching for file changes with StatReloader
+INFO 2025-08-01 23:10:18,797 autoreload 9372 22296 C:\Users\Kevlar\Sodp_Project\sodp_backend\auth_app\serializers.py changed, reloading.
+INFO 2025-08-01 23:10:20,075 autoreload 17008 6136 Watching for file changes with StatReloader
+INFO 2025-08-01 23:11:06,067 autoreload 17456 22356 Watching for file changes with StatReloader
+WARNING 2025-08-01 23:11:20,104 log 17456 21140 Bad Request: /api/auth/register/
+WARNING 2025-08-01 23:11:20,106 basehttp 17456 21140 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2025-08-01 23:11:21,956 log 17456 21140 Bad Request: /api/auth/register/
+WARNING 2025-08-01 23:11:21,957 basehttp 17456 21140 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2025-08-01 23:12:00,573 log 17456 21140 Bad Request: /api/auth/register/
+WARNING 2025-08-01 23:12:00,574 basehttp 17456 21140 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2025-08-01 23:12:02,868 log 17456 21140 Bad Request: /api/auth/register/
+WARNING 2025-08-01 23:12:02,869 basehttp 17456 21140 "POST /api/auth/register/ HTTP/1.1" 400 41
+INFO 2025-08-02 01:59:58,311 basehttp 17456 14384 "POST /api/auth/register/ HTTP/1.1" 201 113
+INFO 2025-08-02 02:00:24,480 basehttp 17456 14384 "OPTIONS /api/auth/token/ HTTP/1.1" 200 0
+INFO 2025-08-02 02:00:25,435 basehttp 17456 14384 "POST /api/auth/token/ HTTP/1.1" 200 489
+WARNING 2025-08-02 02:02:58,303 log 17456 15288 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:02:58,305 basehttp 17456 15288 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:02:58,310 log 17456 21312 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:02:58,310 basehttp 17456 21312 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:03:04,786 log 17456 15288 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:03:04,789 log 17456 21312 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:03:04,790 basehttp 17456 15288 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:03:04,796 basehttp 17456 21312 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 02:03:08,602 basehttp 17456 15288 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2025-08-02 02:03:08,624 basehttp 17456 21312 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2025-08-02 02:03:08,633 basehttp 17456 15288 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+INFO 2025-08-02 02:03:08,638 basehttp 17456 21312 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+WARNING 2025-08-02 02:03:10,517 log 17456 15288 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:03:10,520 log 17456 21312 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:03:10,521 basehttp 17456 15288 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:03:10,521 basehttp 17456 21312 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:08:08,071 log 17456 6636 Bad Request: /api/auth/token/refresh/
+WARNING 2025-08-02 02:08:08,072 basehttp 17456 6636 "POST /api/auth/token/refresh/ HTTP/1.1" 400 39
+INFO 2025-08-02 02:15:36,442 autoreload 17456 22356 C:\Users\Kevlar\Sodp_Project\sodp_backend\sodp_backend\urls.py changed, reloading.
+INFO 2025-08-02 02:15:38,337 autoreload 18904 12900 Watching for file changes with StatReloader
+INFO 2025-08-02 02:17:54,683 autoreload 22404 13924 Watching for file changes with StatReloader
+WARNING 2025-08-02 02:18:35,894 log 22404 17108 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:18:35,895 log 22404 6092 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:18:35,906 basehttp 22404 6092 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:18:35,900 basehttp 22404 17108 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:18:43,818 log 22404 17108 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:18:43,820 log 22404 6092 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:18:43,821 basehttp 22404 17108 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:18:43,821 basehttp 22404 6092 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 02:19:07,425 basehttp 22404 17108 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:19:13,294 basehttp 22404 17108 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:19:16,884 basehttp 22404 17108 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:22:54,561 basehttp 22404 7636 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+INFO 2025-08-02 02:22:54,566 basehttp 22404 1600 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+INFO 2025-08-02 02:22:59,552 basehttp 22404 7636 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:23:26,212 basehttp 22404 7636 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:23:26,739 basehttp 22404 1600 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:23:28,608 basehttp 22404 7636 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:23:29,043 basehttp 22404 1600 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:24:04,780 basehttp 22404 7636 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:24:05,957 basehttp 22404 1600 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:24:06,437 basehttp 22404 7636 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:24:06,802 basehttp 22404 2044 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:28:06,842 basehttp 22404 16352 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+WARNING 2025-08-02 02:29:19,925 log 22404 16352 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:29:19,927 basehttp 22404 16352 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:29:19,943 log 22404 5576 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:29:19,944 basehttp 22404 5576 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 02:31:21,936 basehttp 22404 19764 "GET /admin/auth/user/ HTTP/1.1" 200 13278
+WARNING 2025-08-02 02:32:06,877 log 22404 17008 Bad Request: /api/auth/token/refresh/
+WARNING 2025-08-02 02:32:06,880 basehttp 22404 17008 "POST /api/auth/token/refresh/ HTTP/1.1" 400 39
+INFO 2025-08-02 02:39:27,534 autoreload 22404 13924 C:\Users\Kevlar\Sodp_Project\sodp_backend\ontology_app\views.py changed, reloading.
+INFO 2025-08-02 02:39:29,099 autoreload 6600 6076 Watching for file changes with StatReloader
+WARNING 2025-08-02 02:41:19,685 log 6600 5512 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:41:19,685 log 6600 9796 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:41:19,695 basehttp 6600 9796 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:41:19,686 basehttp 6600 5512 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:41:22,399 log 6600 5512 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:41:22,401 basehttp 6600 5512 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:41:22,412 log 6600 9796 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:41:22,413 basehttp 6600 9796 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:41:25,590 log 6600 5512 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:41:25,591 basehttp 6600 5512 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:41:25,595 log 6600 9796 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:41:25,596 basehttp 6600 9796 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 02:41:46,036 autoreload 21940 19556 Watching for file changes with StatReloader
+WARNING 2025-08-02 02:41:56,246 log 21940 5344 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:41:56,246 log 21940 2348 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:41:56,247 basehttp 21940 5344 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:41:56,251 basehttp 21940 2348 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 02:42:29,232 basehttp 21940 5344 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:42:30,502 basehttp 21940 5344 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:45:48,382 basehttp 21940 14044 "GET /admin/auth/user/?is_active__exact=1 HTTP/1.1" 200 13852
+INFO 2025-08-02 02:45:48,733 basehttp 21940 14044 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+INFO 2025-08-02 02:46:18,915 basehttp 21940 21620 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+INFO 2025-08-02 02:46:18,916 basehttp 21940 15676 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+INFO 2025-08-02 02:46:28,383 basehttp 21940 15676 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:46:50,119 basehttp 21940 572 "GET /admin/auth/user/?is_active__exact=1 HTTP/1.1" 200 13852
+INFO 2025-08-02 02:46:50,162 basehttp 21940 572 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-02 02:47:22,810 basehttp 21940 15676 "OPTIONS /api/users/current/ HTTP/1.1" 200 0
+INFO 2025-08-02 02:47:22,823 basehttp 21940 15676 "GET /api/users/current/ HTTP/1.1" 200 89
+INFO 2025-08-02 02:47:22,823 basehttp 21940 21620 "GET /api/users/current/ HTTP/1.1" 200 89
+WARNING 2025-08-02 02:51:17,079 log 21940 3024 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:51:17,088 log 21940 6984 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:51:17,092 basehttp 21940 3024 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:51:17,094 basehttp 21940 6984 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 02:51:22,911 basehttp 21940 3024 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+INFO 2025-08-02 02:51:22,927 basehttp 21940 3024 "GET /api/users/current/ HTTP/1.1" 200 89
+INFO 2025-08-02 02:51:27,059 basehttp 21940 3024 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:51:27,066 basehttp 21940 3024 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:51:30,547 basehttp 21940 3024 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:51:30,555 basehttp 21940 3024 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:51:37,293 basehttp 21940 3024 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:51:37,303 basehttp 21940 3024 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:51:37,541 basehttp 21940 6984 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:51:37,549 basehttp 21940 3024 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:51:37,755 basehttp 21940 9808 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:51:37,763 basehttp 21940 6984 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:55:54,248 basehttp 21940 19996 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:55:54,253 basehttp 21940 5532 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:56:11,355 basehttp 21940 19996 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:56:11,358 basehttp 21940 5532 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:56:16,510 basehttp 21940 13788 "GET /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-08-02 02:56:16,622 basehttp 21940 1696 "GET /admin/ HTTP/1.1" 200 10736
+INFO 2025-08-02 02:56:16,757 basehttp 21940 1696 "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2025-08-02 02:56:16,781 basehttp 21940 1696 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-08-02 02:56:16,781 basehttp 21940 13788 "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 392
+WARNING 2025-08-02 02:56:21,436 log 21940 19996 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:56:21,438 log 21940 5532 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:56:21,439 basehttp 21940 19996 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:56:21,442 basehttp 21940 5532 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 02:56:30,821 basehttp 21940 19996 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 02:56:30,828 basehttp 21940 19996 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:56:44,245 autoreload 17400 17120 Watching for file changes with StatReloader
+WARNING 2025-08-02 02:56:53,400 log 17400 10152 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:56:53,406 basehttp 17400 10152 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:56:53,402 log 17400 19144 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:56:53,411 basehttp 17400 19144 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 02:57:30,182 basehttp 17400 10152 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 02:57:30,186 basehttp 17400 19144 "GET /api/users/current/ HTTP/1.1" 200 113
+WARNING 2025-08-02 02:57:31,925 log 17400 10152 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:57:31,926 log 17400 19144 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 02:57:31,928 basehttp 17400 10152 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 02:57:31,928 basehttp 17400 19144 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 03:00:20,260 log 17400 13944 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 03:00:20,260 basehttp 17400 13944 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 03:00:20,266 log 17400 13044 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 03:00:20,267 basehttp 17400 13044 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+WARNING 2025-08-02 03:01:06,827 log 17400 13944 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 03:01:06,840 basehttp 17400 13944 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 03:01:06,841 basehttp 17400 13044 "GET /api/users/current/ HTTP/1.1" 200 113
+WARNING 2025-08-02 03:01:06,845 log 17400 12044 Unauthorized: /api/ontology/tree/
+WARNING 2025-08-02 03:01:06,849 basehttp 17400 12044 "GET /api/ontology/tree/ HTTP/1.1" 401 58
+INFO 2025-08-02 03:01:06,859 basehttp 17400 7448 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:15,802 basehttp 17400 13044 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:15,813 basehttp 17400 13044 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:18,184 basehttp 17400 13044 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:18,191 basehttp 17400 13044 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:19,942 basehttp 17400 13044 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:19,952 basehttp 17400 13044 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:40,155 basehttp 17400 13044 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:40,167 basehttp 17400 13044 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:40,871 basehttp 17400 7448 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:40,884 basehttp 17400 7448 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:41,330 basehttp 17400 13044 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:41,344 basehttp 17400 7448 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:43,639 basehttp 17400 13044 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:43,664 basehttp 17400 13044 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:43,966 basehttp 17400 7448 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:43,975 basehttp 17400 13044 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:44,185 basehttp 17400 13944 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:44,197 basehttp 17400 7448 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:01:44,319 basehttp 17400 12044 "POST /api/auth/token/ HTTP/1.1" 200 489
+INFO 2025-08-02 03:01:44,329 basehttp 17400 13044 "GET /api/users/current/ HTTP/1.1" 200 113
+INFO 2025-08-02 03:05:44,350 basehttp 17400 11580 "POST /api/auth/token/refresh/ HTTP/1.1" 200 244
+INFO 2025-08-02 03:05:44,366 basehttp 17400 11580 "GET /api/users/current/ HTTP/1.1" 200 113
+WARNING 2025-08-02 03:09:44,393 log 17400 1764 Bad Request: /api/auth/token/refresh/
+WARNING 2025-08-02 03:09:44,394 basehttp 17400 1764 "POST /api/auth/token/refresh/ HTTP/1.1" 400 39
+INFO 2025-08-02 04:27:10,391 autoreload 14712 4400 Watching for file changes with StatReloader
+INFO 2025-08-02 08:43:42,375 autoreload 8852 9212 Watching for file changes with StatReloader

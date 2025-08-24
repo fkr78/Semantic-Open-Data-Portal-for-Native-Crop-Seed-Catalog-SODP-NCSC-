@@ -1,0 +1,170 @@
+/* src/components/LoginModal.css */
+
+/* Modal Overlay */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* Using rgba with --primary-green's hex value. If you have --primary-green-rgb, use that */
+    background-color: rgba(0, 128, 0, 0.6); /* Green overlay with 60% opacity */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000; /* Ensure it's on top of everything */
+}
+
+/* Modal Content Box */
+.modal-content {
+    background-color: var(--white); /* White background for the modal content */
+    padding: 30px;
+    border-radius: 8px;
+    min-width: 320px;
+    max-width: 400px;
+    width: 90%; /* Responsive width */
+    position: relative;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4); /* Stronger shadow */
+    color: var(--primary-green); /* Default text color within modal */
+    box-sizing: border-box; /* Include padding in width */
+}
+
+/* Close Button */
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: transparent;
+    font-size: 1.8rem; /* Larger 'X' */
+    cursor: pointer;
+    color: var(--primary-green); /* Green 'X' */
+    font-weight: bold;
+    line-height: 1; /* Adjust line height for better centering of X */
+    padding: 5px;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.close-modal:hover {
+    color: var(--dark-green); /* Darker green on hover */
+    transform: scale(1.1);
+}
+
+/* Modal Title (h2) */
+.modal-title {
+    color: var(--primary-green); /* Green title */
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+/* Form Styling */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Increased space between form elements for better readability */
+}
+
+.modal-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--primary-green); /* Green label text */
+    font-size: 0.95em;
+}
+
+.modal-input {
+    width: 100%;
+    padding: 12px; /* Increased padding for larger input fields */
+    border: 1px solid var(--primary-green); /* Green border for inputs */
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding and border in width */
+    color: var(--dark-green); /* Input text color */
+    background-color: var(--white); /* Input background color */
+    font-size: 1em;
+}
+
+.modal-input:focus {
+    outline: none;
+    border-color: var(--dark-green); /* Darker green on focus */
+    box-shadow: 0 0 5px rgba(0, 128, 0, 0.3); /* Subtle green shadow on focus */
+}
+
+/* Submit Button */
+.modal-submit-button {
+    background-color: var(--primary-green); /* Green submit button */
+    color: var(--white); /* White text on submit button */
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    width: 100%;
+    margin-top: 20px; /* Increased space above the button */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-weight: bold;
+}
+
+.modal-submit-button:hover {
+    background-color: var(--dark-green); /* Darker green on hover */
+    transform: translateY(-2px); /* Subtle lift effect */
+}
+
+/* Switch Mode Button (Login/Register toggle) */
+.modal-switch-button {
+    background-color: var(--white); /* White background for switch button */
+    color: var(--primary-green); /* Green text on switch button */
+    border: 1px solid var(--primary-green); /* Green border for switch button */
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px; /* Space above */
+    width: 100%;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    font-weight: bold;
+}
+
+.modal-switch-button:hover {
+    background-color: var(--light-green); /* Light green on hover */
+    color: var(--dark-green); /* Darker green text on hover */
+    border-color: var(--dark-green); /* Darker green border */
+}
+
+/* Message Styling (Success/Error) */
+.modal-message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.modal-message.success {
+    color: var(--primary-green); /* Green for success messages */
+    background-color: var(--light-green); /* Light green background for success */
+    border: 1px solid var(--primary-green);
+}
+
+.modal-message.error {
+    color: #cc0000; /* Red for error messages */
+    background-color: #ffe0e0; /* Light red background for error */
+    border: 1px solid #cc0000;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 480px) {
+    .modal-content {
+        padding: 20px;
+        min-width: unset;
+        width: 95%;
+    }
+    .modal-title {
+        font-size: 1.5em;
+    }
+    .modal-submit-button,
+    .modal-switch-button {
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+}

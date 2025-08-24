@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Vegetable">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Vegetable</rdfs:label>
+        <rdfs:comment>Edible plants from Ethiopian highlands, documented in historic texts.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Kale">
+        <rdf:type rdf:resource="http://example.org/ncso#Vegetable"/>
+        <ncso:commonName>Kale</ncso:commonName>
+        <ncso:scientificName>Brassica oleracea</ncso:scientificName>
+        <ncso:originRegion>Amhara Region</ncso:originRegion>
+        <ncso:historicalUse>Used in stews, noted in Ge'ez manuscripts.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

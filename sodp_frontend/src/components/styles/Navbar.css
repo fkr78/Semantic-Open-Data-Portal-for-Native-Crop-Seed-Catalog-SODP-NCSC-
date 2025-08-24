@@ -1,0 +1,67 @@
+/* src/styles/Navbar.css */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #008000; /* Green background */
+    color: #FFFFFF; /* White text */
+}
+
+.nav-logo {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    list-style: none; /* Removes bullet points */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+}
+
+.nav-link {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 0.5rem 0; /* Adjust padding for better spacing */
+}
+
+.nav-link:hover,
+.nav-link.nav-button:hover {
+    color: #d4edda; /* Lighter green on hover */
+}
+
+.nav-username {
+    font-weight: 500;
+    margin-right: 0.5rem;
+}
+
+.nav-auth-button {
+    background-color: #FFFFFF;
+    color: #008000;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-auth-button:hover {
+    background-color: #f0f0f0;
+}

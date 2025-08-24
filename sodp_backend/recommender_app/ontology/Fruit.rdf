@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Fruit">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Fruit</rdfs:label>
+        <rdfs:comment>Fruit crops from Ethiopian landscapes, noted in Ge'ez chronicles.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Mango">
+        <rdf:type rdf:resource="http://example.org/ncso#Fruit"/>
+        <ncso:commonName>Mango</ncso:commonName>
+        <ncso:scientificName>Mangifera indica</ncso:scientificName>
+        <ncso:originRegion>Rift Valley</ncso:originRegion>
+        <ncso:historicalUse>Traded in Ge'ez markets.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

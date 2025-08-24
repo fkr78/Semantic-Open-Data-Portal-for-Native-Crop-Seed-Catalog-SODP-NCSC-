@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Oilseed">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Oilseed</rdfs:label>
+        <rdfs:comment>Oil-producing crops from Ethiopia, per Ge'ez agricultural texts.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#NigerSeed">
+        <rdf:type rdf:resource="http://example.org/ncso#Oilseed"/>
+        <ncso:commonName>Niger Seed</ncso:commonName>
+        <ncso:scientificName>Guizotia abyssinica</ncso:scientificName>
+        <ncso:originRegion>Amhara Region</ncso:originRegion>
+        <ncso:historicalUse>Oil for lamps in Ge'ez era.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

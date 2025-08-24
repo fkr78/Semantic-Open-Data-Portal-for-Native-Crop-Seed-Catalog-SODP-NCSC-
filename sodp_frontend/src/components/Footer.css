@@ -1,0 +1,133 @@
+/* sodp_frontend/src/components/Footer.css */
+
+.footer {
+    background-color: #FFFFFF; /* Changed to white background */
+    color: #333333; /* Dark text for readability */
+    padding: 3rem 2rem;
+    font-size: 0.9rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto 2rem auto;
+    gap: 2rem;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 1.5rem;
+}
+
+.footer-section h3 {
+    color: #008000; /* Dark green for headings */
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-section p {
+    color: #666666; /* Dark gray for paragraph text */
+    line-height: 1.6;
+}
+
+.footer-section .contact-info span {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #666666; /* Dark gray for contact info text */
+}
+
+.footer-section .contact-info .svg-inline--fa {
+    margin-right: 0.5rem;
+    color: #008000; /* Dark green for contact icons */
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.7rem;
+}
+
+.footer-section ul li a {
+    color: #666666; /* Dark gray for links */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #000000; /* Black on hover */
+    text-decoration: underline;
+}
+
+/* Social media icons should now be visible against the white background */
+.social-links a .svg-inline--fa {
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    transition: color 0.3s ease;
+}
+
+.footer-section.social .social-links a.facebook-icon .svg-inline--fa {
+    color: #1877F2 !important; /* Facebook Blue */
+}
+
+.footer-section.social .social-links a.twitter-icon .svg-inline--fa {
+    color: #1DA1F2 !important; /* Twitter Blue */
+}
+
+.footer-section.social .social-links a.linkedin-icon .svg-inline--fa {
+    color: #0A66C2 !important; /* LinkedIn Blue */
+}
+
+.footer-section.social .social-links a.instagram-icon .svg-inline--fa {
+    color: #E1306C !important;
+    background: linear-gradient(45deg, #833AB4, #FCAF45);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+}
+
+
+/* Hover effects */
+.footer-section.social .social-links a:hover .svg-inline--fa {
+    opacity: 0.8;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 1.5rem;
+    margin-top: 1.5rem;
+    color: #444444; /* Dark gray for copyright text */
+    font-size: 0.85rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-section {
+        min-width: unset;
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+
+    .social-links {
+        margin-top: 1rem;
+    }
+}

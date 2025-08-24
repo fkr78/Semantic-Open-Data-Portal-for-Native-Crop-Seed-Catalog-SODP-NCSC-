@@ -1,0 +1,185 @@
+/* C:\Users\Kevlar\Sodp_Project\sodp_frontend\src\styles\Statistics.css */
+
+/* Variables (re-defined or imported from a global CSS if available) */
+:root {
+    --primary-green: #008000;
+    --dark-green: #006400;
+    --light-grey-bg: #f8f9fa;
+    --white: #FFFFFF;
+    --dark-text: #343a40;
+    --medium-text: #6c757d;
+    --light-border: #e9ecef;
+    --shadow-light: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --shadow-medium: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    --navbar-height: 70px; /* Ensure this matches your Navbar's actual height */
+    --error-color: #dc3545;
+}
+
+.statistics-page-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: calc(var(--navbar-height) + 20px); /* Space below fixed navbar */
+    background-color: var(--light-grey-bg);
+    min-height: calc(100vh - var(--navbar-height)); /* Ensure it takes at least full height minus navbar */
+    box-sizing: border-box;
+}
+
+.statistics-title {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2.8em;
+}
+
+.statistics-description {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--dark-text);
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.loading-indicator,
+.error-message,
+.no-data-message {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--medium-text);
+    border-radius: 8px;
+    background-color: var(--white);
+    box-shadow: var(--shadow-light);
+    margin-top: 30px;
+}
+
+.error-message {
+    color: var(--error-color);
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Flexible columns */
+    gap: 25px;
+}
+
+.statistic-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.statistic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.statistic-card.large-card {
+    grid-column: span 2; /* Make these cards span two columns on wider screens */
+    text-align: left; /* Adjust text alignment for lists */
+}
+
+.statistic-card-title {
+    color: var(--dark-green);
+    font-size: 1.4em;
+    margin-bottom: 15px;
+}
+
+.statistic-card-value {
+    color: var(--primary-green);
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    display: block; /* Ensures it takes its own line */
+}
+
+.statistic-card-description {
+    color: var(--medium-text);
+    font-size: 0.9em;
+    line-height: 1.4;
+}
+
+.common-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.common-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--light-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1em;
+    color: var(--dark-text);
+}
+
+.common-list li:last-child {
+    border-bottom: none;
+}
+
+.list-item-name {
+    font-weight: bold;
+    color: var(--primary-green);
+    flex-grow: 1; /* Allows name to take available space */
+}
+
+.list-item-count {
+    font-style: italic;
+    color: var(--medium-text);
+    margin-left: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .statistics-page-container {
+        padding: 15px;
+        padding-top: calc(var(--navbar-height) + 15px);
+    }
+
+    .statistics-title {
+        font-size: 2.2em;
+    }
+
+    .statistics-grid {
+        grid-template-columns: 1fr; /* Single column on smaller screens */
+    }
+
+    .statistic-card.large-card {
+        grid-column: span 1; /* No longer spans two columns */
+        text-align: center; /* Re-center text for single column */
+    }
+
+    .common-list li {
+        flex-direction: column; /* Stack name and count vertically */
+        align-items: flex-start; /* Align text to the left within the card */
+        padding: 10px 0;
+    }
+
+    .list-item-name, .list-item-count {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .statistics-title {
+        font-size: 1.8em;
+    }
+
+    .statistic-card-title {
+        font-size: 1.2em;
+    }
+
+    .statistic-card-value {
+        font-size: 2em;
+    }
+}

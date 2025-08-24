@@ -1,0 +1,99 @@
+/* File: sodp_frontend/src/styles/LoginRegister.css */
+.login-register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background-color: #FFFFFF; /* White background */
+}
+
+.form-card {
+  background-color: #FFFFFF; /* White form card */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  border: 2px solid #008000; /* Green border for the form */
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #008000; /* Green heading */
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #008000; /* Green label */
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #008000; /* Green border */
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.form-button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #008000; /* Green button */
+  color: #FFFFFF; /* White text */
+  border: 1px solid #008000;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-button:hover {
+  background-color: #FFFFFF;
+  color: #008000;
+}
+
+.toggle-view {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.toggle-view p {
+  color: #008000; /* Green text */
+}
+
+.toggle-view button {
+  background: none;
+  border: none;
+  color: #008000;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  font-size: 1rem;
+}
+
+.message-box {
+  text-align: center;
+  margin-bottom: 1rem;
+  padding: 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.message-box.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.message-box.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}

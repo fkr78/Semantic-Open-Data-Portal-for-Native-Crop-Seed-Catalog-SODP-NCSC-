@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Forage">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Forage</rdfs:label>
+        <rdfs:comment>Feed crops for livestock, documented in Ethiopian history.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Alfalfa">
+        <rdf:type rdf:resource="http://example.org/ncso#Forage"/>
+        <ncso:commonName>Alfalfa</ncso:commonName>
+        <ncso:scientificName>Medicago sativa</ncso:scientificName>
+        <ncso:originRegion>Oromia Region</ncso:originRegion>
+        <ncso:historicalUse>Used for cattle in Ge'ez times.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

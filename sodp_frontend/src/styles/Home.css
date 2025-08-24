@@ -1,0 +1,252 @@
+/* Sodp_Project/sodp_frontend/src/styles/Home.css */
+:root {
+  --primary-green: #008000;
+  --white: #FFFFFF;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--white);
+}
+
+.home-page-container {
+  color: var(--primary-green);
+  width: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 80px 20px 40px; /* Adjusted padding to make it shorter */
+  min-height: 50vh;
+}
+
+.hero-title {
+  font-size: 3em;
+  margin-bottom: 0.5em;
+}
+
+.hero-subtitle {
+  font-size: 1.2em;
+  max-width: 700px;
+  margin: 0 auto 2em;
+}
+
+.hero-actions .hero-button {
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 12px 25px;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.hero-button.primary-button {
+  background-color: var(--white);
+  color: var(--primary-green);
+}
+
+.hero-button.primary-button:hover {
+  background-color: #f0f0f0;
+}
+
+.hero-button.secondary-button {
+  border: 2px solid var(--white);
+  color: var(--white);
+}
+
+.hero-button.secondary-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Common Section Styling */
+.card {
+  background-color: var(--white);
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 2em;
+  margin: 2em auto;
+  max-width: 900px;
+}
+
+/* Overview Section */
+.overview-section h2 {
+  font-size: 2em;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+.overview-section p {
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Features Section (Slider) */
+.features-section {
+  max-width: 900px;
+  margin: 2em auto;
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 3em; /* Space for the dots */
+}
+
+.slider-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.feature-item {
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  padding: 2em;
+  margin: 0;
+}
+
+.feature-item h3 {
+  font-size: 1.5em;
+  margin-bottom: 0.5em;
+  color: var(--primary-green);
+}
+
+.feature-item p {
+  color: #555;
+  margin-bottom: 1em;
+}
+
+.feature-link {
+  color: var(--primary-green);
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 2px solid var(--primary-green);
+  padding-bottom: 2px;
+}
+
+.feature-link:hover {
+  opacity: 0.8;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 0.5em;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: var(--primary-green);
+}
+
+/* Quick Stats Section */
+.quick-stats-section h2 {
+  font-size: 2em;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+.quick-stats-section p {
+  color: #555;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  text-align: center;
+  margin-top: 2em;
+}
+
+.stat-box {
+  flex-basis: 200px;
+  padding: 1em;
+}
+
+.stat-number {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: var(--primary-green);
+}
+
+.stat-label {
+  display: block;
+  font-size: 1em;
+  margin-top: 0.5em;
+}
+
+/* CTA Section */
+.cta-section {
+  text-align: center;
+}
+
+.cta-section h2 {
+  font-size: 2em;
+  margin-bottom: 0.5em;
+  color: var(--primary-green);
+}
+
+.cta-section p {
+  color: #555;
+  margin-bottom: 1.5em;
+}
+
+.cta-button {
+  background-color: var(--primary-green);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 30px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #006400;
+}
+
+.link-text {
+  color: var(--primary-green);
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.link-text:hover {
+  color: #006400;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2em;
+  }
+  .hero-subtitle {
+    font-size: 1em;
+  }
+  .hero-actions {
+    flex-direction: column;
+    gap: 1em;
+  }
+}

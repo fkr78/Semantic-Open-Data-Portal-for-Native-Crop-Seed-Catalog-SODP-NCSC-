@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#BeverageCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Beverage Crop</rdfs:label>
+        <rdfs:comment>Crops for beverages, noted in Ethiopian culture.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Coffee">
+        <rdf:type rdf:resource="http://example.org/ncso#BeverageCrop"/>
+        <ncso:commonName>Coffee</ncso:commonName>
+        <ncso:scientificName>Coffea arabica</ncso:scientificName>
+        <ncso:originRegion>Kaffa Region</ncso:originRegion>
+        <ncso:historicalUse>Ceremonial drink in Ge'ez texts.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

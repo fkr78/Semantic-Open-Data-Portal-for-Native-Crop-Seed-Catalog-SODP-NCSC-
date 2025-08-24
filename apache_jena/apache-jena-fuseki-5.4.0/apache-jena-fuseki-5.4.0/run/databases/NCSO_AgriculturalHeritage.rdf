@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:ncso="http://example.org/ncso#">
+    <!-- Root Class: CulturalCrop -->
+    <rdf:Description rdf:about="http://example.org/ncso#CulturalCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Cultural Crop</rdfs:label>
+        <rdfs:comment>Crops with deep cultural significance in Ethiopian heritage.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#Plant"/>
+    </rdf:Description>
+    <!-- Subclass: CerealCrop -->
+    <rdf:Description rdf:about="http://example.org/ncso#CerealCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Cereal Crop</rdfs:label>
+        <rdfs:comment>Grains central to Ethiopian diets, per Ge'ez texts.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#CulturalCrop"/>
+    </rdf:Description>
+    <!-- Instance: Teff -->
+    <rdf:Description rdf:about="http://example.org/ncso#Teff">
+        <rdf:type rdf:resource="http://example.org/ncso#CerealCrop"/>
+        <ncso:commonName>Teff</ncso:commonName>
+        <ncso:scientificName>Eragrostis tef</ncso:scientificName>
+        <ncso:originRegion>Ethiopian Highlands</ncso:originRegion>
+        <ncso:historicalUse>Used for injera, a Ge'ez staple.</ncso:historicalUse>
+        <ncso:traditionalPractice>Hand-harvested in terraces.</ncso:traditionalPractice>
+    </rdf:Description>
+    <!-- Subclass: RootCrop -->
+    <rdf:Description rdf:about="http://example.org/ncso#RootCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Root Crop</rdfs:label>
+        <rdfs:comment>Underground crops from Ethiopian soils.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#CulturalCrop"/>
+    </rdf:Description>
+    <!-- Instance: Enset -->
+    <rdf:Description rdf:about="http://example.org/ncso#Enset">
+        <rdf:type rdf:resource="http://example.org/ncso#RootCrop"/>
+        <ncso:commonName>Enset</ncso:commonName>
+        <ncso:scientificName>Ensete ventricosum</ncso:scientificName>
+        <ncso:originRegion>Southern Ethiopia</ncso:originRegion>
+        <ncso:historicalUse>Cultural staple, "false banana" in Ge'ez records.</ncso:historicalUse>
+        <ncso:traditionalPractice>Fermented for kocho.</ncso:traditionalPractice>
+    </rdf:Description>
+    <!-- Class: TraditionalPractice -->
+    <rdf:Description rdf:about="http://example.org/ncso#TraditionalPractice">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Traditional Practice</rdfs:label>
+        <rdfs:comment>Historical agricultural methods from Ge'ez texts.</rdfs:comment>
+    </rdf:Description>
+    <!-- Instance: Terracing -->
+    <rdf:Description rdf:about="http://example.org/ncso#Terracing">
+        <rdf:type rdf:resource="http://example.org/ncso#TraditionalPractice"/>
+        <ncso:name>Terracing</ncso:name>
+        <ncso:description>Soil conservation technique in Ethiopian highlands.</ncso:description>
+        <ncso:associatedCrop rdf:resource="http://example.org/ncso#Teff"/>
+    </rdf:Description>
+    <!-- Class: HistoricalRegion -->
+    <rdf:Description rdf:about="http://example.org/ncso#HistoricalRegion">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Historical Region</rdfs:label>
+        <rdfs:comment>Regions noted in Ge'ez agricultural history.</rdfs:comment>
+    </rdf:Description>
+    <!-- Instance: AxumRegion -->
+    <rdf:Description rdf:about="http://example.org/ncso#AxumRegion">
+        <rdf:type rdf:resource="http://example.org/ncso#HistoricalRegion"/>
+        <ncso:name>Axum Region</ncso:name>
+        <ncso:description>Ancient agricultural hub in Tigray.</ncso:description>
+        <ncso:associatedCrop rdf:resource="http://example.org/ncso#Teff"/>
+    </rdf:Description>
+    <!-- Root Class: Plant -->
+    <rdf:Description rdf:about="http://example.org/ncso#Plant">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Plant</rdfs:label>
+        <rdfs:comment>Base class for all cultivated plants.</rdfs:comment>
+    </rdf:Description>
+</rdf:RDF>

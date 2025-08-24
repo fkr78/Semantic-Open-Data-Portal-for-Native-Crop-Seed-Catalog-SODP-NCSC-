@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:ncso="http://example.org/ncso#">
+
+<owl:Ontology rdf:about="http://example.org/ncso">
+   <rdfs:comment>A comprehensive, interoperable ontology for the Semantic Open Data Portal for Native Crop Seed Catalog (SODP-NCSC), modeling Ethiopian native crops, their cultivation, cultural, and scientific attributes.</rdfs:comment>
+   <dc:title>Native Crop Seed Catalog Ontology (NCSCVocabulary)</dc:title>
+   <dc:creator>Fikirte Yifred</dc:creator>
+   <dc:date>2025-07-25</dc:date>
+</owl:Ontology>
+
+<!-- Classes -->
+<owl:Class rdf:about="http://example.org/ncso#Crop">
+   <rdfs:label>Crop</rdfs:label>
+   <rdfs:comment>Base class for all cultivated plants in the SODP-NCSC.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#Cereal">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Cereal</rdfs:label>
+   <rdfs:comment>Grain crops like teff, barley, sorghum.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#Pulse">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Pulse</rdfs:label>
+   <rdfs:comment>Leguminous crops like faba bean, chickpea.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#RootAndTuberCrop">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Root and Tuber Crop</rdfs:label>
+   <rdfs:comment>Crops grown for edible roots/tubers, e.g., enset.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#Oilseed">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Oilseed</rdfs:label>
+   <rdfs:comment>Crops for oil extraction, e.g., noug.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#Fruit">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Fruit</rdfs:label>
+   <rdfs:comment>Edible fruits, e.g., Ximenia americana.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#Vegetable">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Vegetable</rdfs:label>
+   <rdfs:comment>Leafy/fruiting plants, e.g., Ethiopian kale.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#BeverageCrop">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Beverage Crop</rdfs:label>
+   <rdfs:comment>Crops for beverages, e.g., coffee.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#Spice">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Spice</rdfs:label>
+   <rdfs:comment>Spices like korarima, fenugreek.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#FiberCrop">
+   <rdfs:subClassOf rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:label>Fiber Crop</rdfs:label>
+   <rdfs:comment>Fiber crops like cotton.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#GeographicalLocation">
+   <rdfs:label>Geographical Location</rdfs:label>
+   <rdfs:comment>Regions where crops are cultivated, e.g., Amhara.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#GrowthMethod">
+   <rdfs:label>Growth Method</rdfs:label>
+   <rdfs:comment>Agronomic practices, e.g., intercropping.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#PlantingCondition">
+   <rdfs:label>Planting Condition</rdfs:label>
+   <rdfs:comment>Environmental conditions, e.g., soil type.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#CulturalReference">
+   <rdfs:label>Cultural Reference</rdfs:label>
+   <rdfs:comment>Historical/cultural documentation, e.g., Ge’ez texts.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#ScientificReference">
+   <rdfs:label>Scientific Reference</rdfs:label>
+   <rdfs:comment>Scientific studies, e.g., Tewolde’s works.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#GeneticInformation">
+   <rdfs:label>Genetic Information</rdfs:label>
+   <rdfs:comment>Genetic attributes, e.g., diversity.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#TraditionalKnowledge">
+   <rdfs:label>Traditional Knowledge</rdfs:label>
+   <rdfs:comment>Indigenous practices, e.g., organic manure.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="http://example.org/ncso#AgroforestrySystem">
+   <rdfs:label>Agroforestry System</rdfs:label>
+   <rdfs:comment>Systems integrating crops with trees, e.g., coffee shade.</rdfs:comment>
+</owl:Class>
+
+<!-- Object Properties -->
+<owl:ObjectProperty rdf:about="http://example.org/ncso#hasGrowthMethod">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://example.org/ncso#GrowthMethod"/>
+   <rdfs:label>hasGrowthMethod</rdfs:label>
+   <rdfs:comment>Links a crop to its cultivation practices.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://example.org/ncso#hasPlantingCondition">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://example.org/ncso#PlantingCondition"/>
+   <rdfs:label>hasPlantingCondition</rdfs:label>
+   <rdfs:comment>Links a crop to its environmental conditions.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://example.org/ncso#grownIn">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://example.org/ncso#GeographicalLocation"/>
+   <rdfs:label>grownIn</rdfs:label>
+   <rdfs:comment>Links a crop to its cultivation region.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://example.org/ncso#hasCulturalReference">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://example.org/ncso#CulturalReference"/>
+   <rdfs:label>hasCulturalReference</rdfs:label>
+   <rdfs:comment>Links a crop to cultural documentation.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://example.org/ncso#hasScientificReference">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://example.org/ncso#ScientificReference"/>
+   <rdfs:label>hasScientificReference</rdfs:label>
+   <rdfs:comment>Links a crop to scientific studies.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://example.org/ncso#hasGeneticInformation">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://example.org/ncso#GeneticInformation"/>
+   <rdfs:label>hasGeneticInformation</rdfs:label>
+   <rdfs:comment>Links a crop to its genetic attributes.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://example.org/ncso#usesTraditionalKnowledge">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://example.org/ncso#TraditionalKnowledge"/>
+   <rdfs:label>usesTraditionalKnowledge</rdfs:label>
+   <rdfs:comment>Links a crop to indigenous practices.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="http://example.org/ncso#partOfAgroforestrySystem">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://example.org/ncso#AgroforestrySystem"/>
+   <rdfs:label>partOfAgroforestrySystem</rdfs:label>
+   <rdfs:comment>Links a crop to an agroforestry system.</rdfs:comment>
+</owl:ObjectProperty>
+
+<!-- Data Properties -->
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#scientificName">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>scientificName</rdfs:label>
+   <rdfs:comment>Taxonomic name of the crop.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#commonName">
+   <rdfs:domain rdf:resource="http://example.org/ncso#Crop"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>commonName</rdfs:label>
+   <rdfs:comment>Local name of the crop.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#altitudeRange">
+   <rdfs:domain rdf:resource="http://example.org/ncso#GeographicalLocation"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>altitudeRange</rdfs:label>
+   <rdfs:comment>Altitude range for cultivation.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#plantingSeason">
+   <rdfs:domain rdf:resource="http://example.org/ncso#GrowthMethod"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>plantingSeason</rdfs:label>
+   <rdfs:comment>Season for planting.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#soilPreference">
+   <rdfs:domain rdf:resource="http://example.org/ncso#PlantingCondition"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>soilPreference</rdfs:label>
+   <rdfs:comment>Preferred soil type.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#rainfallRequirement">
+   <rdfs:domain rdf:resource="http://example.org/ncso#PlantingCondition"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>rainfallRequirement</rdfs:label>
+   <rdfs:comment>Rainfall conditions for growth.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#culturalText">
+   <rdfs:domain rdf:resource="http://example.org/ncso#CulturalReference"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>culturalText</rdfs:label>
+   <rdfs:comment>Text of cultural documentation.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#culturalUse">
+   <rdfs:domain rdf:resource="http://example.org/ncso#CulturalReference"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>culturalUse</rdfs:label>
+   <rdfs:comment>Specific cultural use of the crop.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#publicationTitle">
+   <rdfs:domain rdf:resource="http://example.org/ncso#ScientificReference"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>publicationTitle</rdfs:label>
+   <rdfs:comment>Title of scientific publication.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#publicationYear">
+   <rdfs:domain rdf:resource="http://example.org/ncso#ScientificReference"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+   <rdfs:label>publicationYear</rdfs:label>
+   <rdfs:comment>Year of publication.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#geneticDiversity">
+   <rdfs:domain rdf:resource="http://example.org/ncso#GeneticInformation"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>geneticDiversity</rdfs:label>
+   <rdfs:comment>Description of genetic diversity.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#traditionalPractice">
+   <rdfs:domain rdf:resource="http://example.org/ncso#TraditionalKnowledge"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>traditionalPractice</rdfs:label>
+   <rdfs:comment>Indigenous cultivation practices.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="http://example.org/ncso#harvestMethod">
+   <rdfs:domain rdf:resource="http://example.org/ncso#GrowthMethod"/>
+   <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+   <rdfs:label>harvestMethod</rdfs:label>
+   <rdfs:comment>Method of harvesting the crop.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<!-- Example Individuals -->
+<owl:NamedIndividual rdf:about="http://example.org/ncso#Teff">
+   <rdf:type rdf:resource="http://example.org/ncso#Cereal"/>
+   <ncso:scientificName>Eragrostis tef</ncso:scientificName>
+   <ncso:commonName>Teff</ncso:commonName>
+   <ncso:grownIn rdf:resource="http://example.org/ncso#EthiopianHighlands"/>
+   <ncso:hasGrowthMethod rdf:resource="http://example.org/ncso#TeffGrowthMethod"/>
+   <ncso:hasPlantingCondition rdf:resource="http://example.org/ncso#TeffPlantingCondition"/>
+   <ncso:hasCulturalReference rdf:resource="http://example.org/ncso#SerataGebrTeff"/>
+   <ncso:hasScientificReference rdf:resource="http://example.org/ncso#Tewolde1991"/>
+   <ncso:usesTraditionalKnowledge rdf:resource="http://example.org/ncso#TeffTraditionalKnowledge"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#EthiopianHighlands">
+   <rdf:type rdf:resource="http://example.org/ncso#GeographicalLocation"/>
+   <ncso:altitudeRange>1800-2500 meters</ncso:altitudeRange>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#TeffGrowthMethod">
+   <rdf:type rdf:resource="http://example.org/ncso#GrowthMethod"/>
+   <ncso:plantingSeason>June-September</ncso:plantingSeason>
+   <ncso:harvestMethod>Manual harvesting</ncso:harvestMethod>
+   <rdfs:comment>Intercropped with legumes, manual weeding.</rdfs:comment>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#TeffPlantingCondition">
+   <rdf:type rdf:resource="http://example.org/ncso#PlantingCondition"/>
+   <ncso:soilPreference>Well-drained, fertile soils</ncso:soilPreference>
+   <ncso:rainfallRequirement>Moderate to high rainfall</ncso:rainfallRequirement>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#SerataGebrTeff">
+   <rdf:type rdf:resource="http://example.org/ncso#CulturalReference"/>
+   <ncso:culturalText>Serata Gebr mentions teff as a staple for injera</ncso:culturalText>
+   <ncso:culturalUse>Used in injera preparation</ncso:culturalUse>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#Tewolde1991">
+   <rdf:type rdf:resource="http://example.org/ncso#ScientificReference"/>
+   <ncso:publicationTitle>Plant Genetic Resources of Ethiopia</ncso:publicationTitle>
+   <ncso:publicationYear>1991</ncso:publicationYear>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#TeffTraditionalKnowledge">
+   <rdf:type rdf:resource="http://example.org/ncso#TraditionalKnowledge"/>
+   <ncso:traditionalPractice>Manual weeding, organic manure use</ncso:traditionalPractice>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#Sorghum">
+   <rdf:type rdf:resource="http://example.org/ncso#Cereal"/>
+   <ncso:scientificName>Sorghum bicolor</ncso:scientificName>
+   <ncso:commonName>Sorghum</ncso:commonName>
+   <ncso:grownIn rdf:resource="http://example.org/ncso#LowlandsTigray"/>
+   <ncso:hasGrowthMethod rdf:resource="http://example.org/ncso#SorghumGrowthMethod"/>
+   <ncso:hasPlantingCondition rdf:resource="http://example.org/ncso#SorghumPlantingCondition"/>
+   <ncso:hasCulturalReference rdf:resource="http://example.org/ncso#SerataGebrSorghum"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#LowlandsTigray">
+   <rdf:type rdf:resource="http://example.org/ncso#GeographicalLocation"/>
+   <ncso:altitudeRange>1000-2000 meters</ncso:altitudeRange>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#SorghumGrowthMethod">
+   <rdf:type rdf:resource="http://example.org/ncso#GrowthMethod"/>
+   <ncso:plantingSeason>March-April or June-September</ncso:plantingSeason>
+   <ncso:harvestMethod>Manual harvesting</ncso:harvestMethod>
+   <rdfs:comment>Drought-tolerant, intercropped with maize or pulses.</rdfs:comment>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#SorghumPlantingCondition">
+   <rdf:type rdf:resource="http://example.org/ncso#PlantingCondition"/>
+   <ncso:soilPreference>Moderately fertile soils</ncso:soilPreference>
+   <ncso:rainfallRequirement>Low to moderate rainfall</ncso:rainfallRequirement>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#SerataGebrSorghum">
+   <rdf:type rdf:resource="http://example.org/ncso#CulturalReference"/>
+   <ncso:culturalText>Implied in grain storage references in Serata Gebr</ncso:culturalText>
+   <ncso:culturalUse>Used in porridge and bread</ncso:culturalUse>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#Enset">
+   <rdf:type rdf:resource="http://example.org/ncso#RootAndTuberCrop"/>
+   <ncso:scientificName>Ensete ventricosum</ncso:scientificName>
+   <ncso:commonName>Enset</ncso:commonName>
+   <ncso:grownIn rdf:resource="http://example.org/ncso#SouthernEthiopia"/>
+   <ncso:hasGrowthMethod rdf:resource="http://example.org/ncso#EnsetGrowthMethod"/>
+   <ncso:hasPlantingCondition rdf:resource="http://example.org/ncso#EnsetPlantingCondition"/>
+   <ncso:usesTraditionalKnowledge rdf:resource="http://example.org/ncso#EnsetTraditionalKnowledge"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#SouthernEthiopia">
+   <rdf:type rdf:resource="http://example.org/ncso#GeographicalLocation"/>
+   <ncso:altitudeRange>1500-3000 meters</ncso:altitudeRange>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#EnsetGrowthMethod">
+   <rdf:type rdf:resource="http://example.org/ncso#GrowthMethod"/>
+   <ncso:plantingSeason>Year-round (perennial)</ncso:plantingSeason>
+   <ncso:harvestMethod>Vegetative propagation via suckers</ncso:harvestMethod>
+   <rdfs:comment>Processed into kocho and bulla.</rdfs:comment>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#EnsetPlantingCondition">
+   <rdf:type rdf:resource="http://example.org/ncso#PlantingCondition"/>
+   <ncso:soilPreference>Fertile soils</ncso:soilPreference>
+   <ncso:rainfallRequirement>High rainfall</ncso:rainfallRequirement>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#EnsetTraditionalKnowledge">
+   <rdf:type rdf:resource="http://example.org/ncso#TraditionalKnowledge"/>
+   <ncso:traditionalPractice>Vegetative propagation, processing into kocho</ncso:traditionalPractice>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#Coffee">
+   <rdf:type rdf:resource="http://example.org/ncso#BeverageCrop"/>
+   <ncso:scientificName>Coffea arabica</ncso:scientificName>
+   <ncso:commonName>Coffee</ncso:commonName>
+   <ncso:grownIn rdf:resource="http://example.org/ncso#SouthwesternEthiopia"/>
+   <ncso:hasGrowthMethod rdf:resource="http://example.org/ncso#CoffeeGrowthMethod"/>
+   <ncso:hasPlantingCondition rdf:resource="http://example.org/ncso#CoffeePlantingCondition"/>
+   <ncso:partOfAgroforestrySystem rdf:resource="http://example.org/ncso#CoffeeAgroforestry"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#SouthwesternEthiopia">
+   <rdf:type rdf:resource="http://example.org/ncso#GeographicalLocation"/>
+   <ncso:altitudeRange>1000-2000 meters</ncso:altitudeRange>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#CoffeeGrowthMethod">
+   <rdf:type rdf:resource="http://example.org/ncso#GrowthMethod"/>
+   <ncso:plantingSeason>Rainy season</ncso:plantingSeason>
+   <ncso:harvestMethod>Traditional harvesting, sun-drying</ncso:harvestMethod>
+   <rdfs:comment>Grown under shade in agroforestry systems.</rdfs:comment>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#CoffeePlantingCondition">
+   <rdf:type rdf:resource="http://example.org/ncso#PlantingCondition"/>
+   <ncso:soilPreference>Fertile, well-drained soils</ncso:soilPreference>
+   <ncso:rainfallRequirement>High rainfall</ncso:rainfallRequirement>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="http://example.org/ncso#CoffeeAgroforestry">
+   <rdf:type rdf:resource="http://example.org/ncso#AgroforestrySystem"/>
+   <rdfs:comment>Coffee grown under shade trees.</rdfs:comment>
+</owl:NamedIndividual>
+
+</rdf:RDF>

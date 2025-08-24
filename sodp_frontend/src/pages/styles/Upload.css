@@ -1,0 +1,232 @@
+/* Sodp_Project/sodp_frontend/src/styles/Upload.css */
+
+/* Variables (consistent with App.css, Recommender.css, Annotator.css) */
+:root {
+    --primary-color: #28a745; /* Green */
+    --secondary-color: #007bff; /* Blue */
+    --tertiary-color: #6c757d; /* Grey */
+    --background-light: #f8f9fa;
+    --card-background: #ffffff;
+    --text-color: #343a40;
+    --light-text-color: #6c757d;
+    --border-color: #e9ecef;
+    --shadow-light: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --shadow-medium: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+
+    --navbar-height: 70px;
+    --footer-height: 60px;
+}
+
+.upload-page-container {
+    max-width: 800px; /* Slightly narrower for focus */
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: calc(var(--navbar-height) + 20px);
+    padding-bottom: calc(var(--footer-height) + 20px);
+    box-sizing: border-box;
+    min-height: calc(100vh - var(--navbar-height) - var(--footer-height));
+    background-color: var(--background-light);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+}
+
+.upload-page-title {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.upload-description {
+    text-align: center;
+    font-size: 1.1em;
+    color: var(--light-text-color);
+    margin-bottom: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Card General Style (consistent with other components) */
+.card {
+    background-color: var(--card-background);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+    padding: 30px;
+    margin-bottom: 30px; /* Space below the form */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+/* Access Denied Card */
+.no-access-card {
+    text-align: center;
+    padding: 50px 30px;
+}
+
+.no-access-title {
+    color: #dc3545; /* Red for error/denial */
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.no-access-text {
+    font-size: 1.1em;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.no-access-action .login-link {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.no-access-action .login-link:hover {
+    color: darken(var(--secondary-color), 10%); /* #0056b3 */
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+
+/* Upload Form Specific Styles */
+.upload-form h3 {
+    text-align: center;
+    color: var(--secondary-color);
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--text-color);
+    font-size: 1em;
+}
+
+.form-select,
+.form-input-file {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box; /* Ensures padding doesn't increase width */
+}
+
+.form-select:focus,
+.form-input-file:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25); /* Blue glow */
+}
+
+/* Specific styling for file input */
+.form-input-file {
+    background-color: var(--background-light);
+    cursor: pointer;
+    /* Optional: make it look more like a typical file input */
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.form-help-text {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.85em;
+    color: var(--tertiary-color);
+}
+
+.button-primary {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.button-primary:hover:not(:disabled) {
+    background-color: darken(var(--primary-color), 10%); /* #218838 */
+    background-color: #218838;
+}
+
+.button-primary:disabled {
+    background-color: var(--tertiary-color);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Notification Messages */
+.notification {
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px; /* Space above message */
+    font-weight: bold;
+    text-align: center;
+}
+
+.notification.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.notification.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.notification.info { /* For progress messages */
+    background-color: #e0f7fa;
+    color: #007bb6;
+    border: 1px solid #b3e5fc;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .upload-page-title {
+        font-size: 2em;
+    }
+    .upload-description {
+        font-size: 1em;
+    }
+    .card {
+        padding: 20px;
+    }
+    .upload-page-container {
+        padding: 15px;
+        padding-top: calc(var(--navbar-height) + 15px);
+        padding-bottom: calc(var(--footer-height) + 15px);
+    }
+}
+
+@media (max-width: 576px) {
+    .upload-page-title {
+        font-size: 1.8em;
+    }
+    .upload-form h3 {
+        font-size: 1.5em;
+    }
+    .form-select, .form-input-file, .button-primary {
+        padding: 10px 12px;
+    }
+}

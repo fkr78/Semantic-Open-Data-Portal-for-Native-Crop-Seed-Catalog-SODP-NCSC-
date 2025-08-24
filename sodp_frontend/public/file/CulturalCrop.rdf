@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#CulturalCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Cultural Crop</rdfs:label>
+        <rdfs:comment>Crops with cultural significance in Ethiopia.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#FalseBanana">
+        <rdf:type rdf:resource="http://example.org/ncso#CulturalCrop"/>
+        <ncso:commonName>False Banana</ncso:commonName>
+        <ncso:scientificName>Ensete ventricosum</ncso:scientificName>
+        <ncso:originRegion>Southern Nations</ncso:originRegion>
+        <ncso:historicalUse>Cultural staple in Ge'ez society.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

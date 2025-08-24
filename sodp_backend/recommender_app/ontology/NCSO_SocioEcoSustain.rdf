@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:ncso="http://example.org/ncso#">
+    <!-- Root Class: EconomicCrop -->
+    <rdf:Description rdf:about="http://example.org/ncso#EconomicCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Economic Crop</rdfs:label>
+        <rdfs:comment>Crops with significant economic value in Ethiopian trade.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#PlantResource"/>
+    </rdf:Description>
+    <!-- Subclass: CashCrop -->
+    <rdf:Description rdf:about="http://example.org/ncso#CashCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Cash Crop</rdfs:label>
+        <rdfs:comment>Crops grown for market and export.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#EconomicCrop"/>
+    </rdf:Description>
+    <!-- Instance: Coffee -->
+    <rdf:Description rdf:about="http://example.org/ncso#Coffee">
+        <rdf:type rdf:resource="http://example.org/ncso#CashCrop"/>
+        <ncso:commonName>Coffee</ncso:commonName>
+        <ncso:scientificName>Coffea arabica</ncso:scientificName>
+        <ncso:economicValue>High export revenue</ncso:economicValue>
+        <ncso:tradeRoute rdf:resource="http://example.org/ncso#AksumRoute"/>
+        <ncso:sustainablePractice rdf:resource="http://example.org/ncso#ShadeGrown"/>
+    </rdf:Description>
+    <!-- Subclass: SubsistenceCrop -->
+    <rdf:Description rdf:about="http://example.org/ncso#SubsistenceCrop">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Subsistence Crop</rdfs:label>
+        <rdfs:comment>Crops for local food security.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://example.org/ncso#EconomicCrop"/>
+    </rdf:Description>
+    <!-- Instance: Enset -->
+    <rdf:Description rdf:about="http://example.org/ncso#Enset">
+        <rdf:type rdf:resource="http://example.org/ncso#SubsistenceCrop"/>
+        <ncso:commonName>Enset</ncso:commonName>
+        <ncso:scientificName>Ensete ventricosum</ncso:scientificName>
+        <ncso:economicValue>Local sustenance value</ncso:economicValue>
+        <ncso:tradeRoute rdf:resource="http://example.org/ncso#SouthernRoute"/>
+        <ncso:sustainablePractice rdf:resource="http://example.org/ncso#OrganicFermentation"/>
+    </rdf:Description>
+    <!-- Class: TradeRoute -->
+    <rdf:Description rdf:about="http://example.org/ncso#TradeRoute">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Trade Route</rdfs:label>
+        <rdfs:comment>Historical trade paths in Ethiopia.</rdfs:comment>
+    </rdf:Description>
+    <!-- Instance: AksumRoute -->
+    <rdf:Description rdf:about="http://example.org/ncso#AksumRoute">
+        <rdf:type rdf:resource="http://example.org/ncso#TradeRoute"/>
+        <ncso:name>Aksum Trade Route</ncso:name>
+        <ncso:description>Connected Aksum to Red Sea ports.</ncso:description>
+        <ncso:associatedCrop rdf:resource="http://example.org/ncso#Coffee"/>
+    </rdf:Description>
+    <!-- Class: SustainablePractice -->
+    <rdf:Description rdf:about="http://example.org/ncso#SustainablePractice">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Sustainable Practice</rdfs:label>
+        <rdfs:comment>Eco-friendly farming methods.</rdfs:comment>
+    </rdf:Description>
+    <!-- Instance: ShadeGrown -->
+    <rdf:Description rdf:about="http://example.org/ncso#ShadeGrown">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <ncso:name>Shade Grown</ncso:name>
+        <ncso:description>Grown under tree cover to preserve soil.</ncso:description>
+        <ncso:associatedCrop rdf:resource="http://example.org/ncso#Coffee"/>
+    </rdf:Description>
+    <!-- Root Class: PlantResource -->
+    <rdf:Description rdf:about="http://example.org/ncso#PlantResource">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Plant Resource</rdfs:label>
+        <rdfs:comment>Base class for economically valuable plants.</rdfs:comment>
+    </rdf:Description>
+</rdf:RDF>

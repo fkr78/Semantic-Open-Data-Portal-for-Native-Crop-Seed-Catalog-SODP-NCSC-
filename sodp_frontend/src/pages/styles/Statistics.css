@@ -1,0 +1,174 @@
+/* Variables (consistent with other pages) */
+:root {
+    --primary-color: #28a745; /* Green */
+    --secondary-color: #007bff; /* Blue */
+    --tertiary-color: #6c757d; /* Grey */
+    --background-light: #f8f9fa;
+    --card-background: #ffffff;
+    --text-color: #343a40;
+    --light-text-color: #6c757d;
+    --border-color: #e9ecef;
+    --shadow-light: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --shadow-medium: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+
+    --navbar-height: 70px;
+    --footer-height: 60px;
+}
+
+.statistics-page-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: calc(var(--navbar-height) + 20px);
+    padding-bottom: calc(var(--footer-height) + 20px);
+    box-sizing: border-box;
+    min-height: calc(100vh - var(--navbar-height) - var(--footer-height));
+    background-color: var(--background-light);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+}
+
+.statistics-title {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2.8em;
+    margin-bottom: 15px;
+}
+
+.statistics-description {
+    text-align: center;
+    font-size: 1.1em;
+    color: var(--light-text-color);
+    margin-bottom: 50px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Loading, Error, No Data Messages */
+.loading-indicator,
+.error-message,
+.no-data-message {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.error-message {
+    color: #dc3545; /* Red */
+}
+
+/* Statistics Grid Layout */
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid */
+    gap: 25px;
+}
+
+.statistic-card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+    padding: 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.statistic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.statistic-card.large-card {
+    grid-column: span 2; /* Make some cards span two columns on larger screens */
+    text-align: left; /* Align content left for lists */
+    padding: 30px;
+}
+
+.statistic-card-title {
+    color: var(--primary-color);
+    font-size: 1.6em;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.statistic-card-value {
+    font-size: 3em;
+    font-weight: bold;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.statistic-card-description {
+    font-size: 0.9em;
+    color: var(--light-text-color);
+    line-height: 1.4;
+}
+
+/* List styles for common properties/individuals by type */
+.common-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.common-list li {
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.common-list li:last-child {
+    border-bottom: none;
+}
+
+.list-item-name {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.list-item-count {
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+    .statistics-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .statistic-card.large-card {
+        grid-column: span 1; /* On smaller screens, make large cards single column */
+    }
+}
+
+@media (max-width: 600px) {
+    .statistics-page-title {
+        font-size: 2em;
+    }
+    .statistics-description {
+        font-size: 0.95em;
+    }
+    .statistic-card-title {
+        font-size: 1.4em;
+    }
+    .statistic-card-value {
+        font-size: 2.5em;
+    }
+    .statistic-card {
+        padding: 20px;
+    }
+    .statistics-page-container {
+        padding: 15px;
+        padding-top: calc(var(--navbar-height) + 15px);
+        padding-bottom: calc(var(--footer-height) + 15px);
+    }
+}

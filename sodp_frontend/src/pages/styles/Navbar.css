@@ -1,0 +1,96 @@
+/* File: sodp_frontend/src/styles/Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #f8f8f8;
+  border-bottom: 2px solid #008000;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-logo a {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #008000;
+  text-decoration: none;
+  transition: transform 0.2s ease-in-out;
+}
+
+.navbar-logo a:hover {
+  transform: scale(1.05);
+}
+
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #008000;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+  position: relative;
+}
+
+.nav-link.active {
+  background-color: #008000;
+  color: #FFFFFF;
+}
+
+.nav-link:hover {
+  transform: scale(1.1);
+  background-color: #008000;
+  color: #FFFFFF;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-link:active {
+  transform: scale(0.95);
+}
+
+.navbar-auth {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.welcome-message {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #008000;
+}
+
+.logout-button {
+  padding: 0.5rem 1rem;
+  background-color: #FFFFFF;
+  color: #008000;
+  border: 2px solid #008000;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.logout-button:hover {
+  background-color: #008000;
+  color: #FFFFFF;
+  transform: scale(1.05);
+}
+
+.login-link {
+  background-color: #008000;
+  color: #FFFFFF;
+  border: none;
+}
+
+.login-link:hover {
+  background-color: #006400;
+  transform: scale(1.05);
+}

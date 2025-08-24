@@ -1,0 +1,24 @@
+/*
+ * This is a partial stylesheet for WebVOWL. You should include the full
+ * stylesheet from the downloaded WebVOWL package to ensure all styling works.
+ * This is just a placeholder to resolve the file not found error.
+ */
+
+/* WebVOWL specific styles */
+.webvowl {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+}
+
+.webvowl text {
+  pointer-events: none;
+}
+
+.webvowl .link {
+  stroke-width: 1.5px;
+  stroke: #444;
+}
+
+.webvowl .link .path {
+  fill: none;
+}

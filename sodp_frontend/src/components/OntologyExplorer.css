@@ -1,0 +1,54 @@
+/* src/styles/OntologyExplorer.css */
+.ontology-explorer-page {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+
+.page-title {
+    color: #4CAF50;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.ontology-tree-container {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.ontology-tree-node {
+    margin-left: 20px;
+    border-left: 1px solid #ccc;
+    padding-left: 10px;
+    cursor: pointer;
+}
+
+.node-header {
+    display: flex;
+    align-items: center;
+    padding: 5px 0;
+    transition: background-color 0.2s ease;
+}
+
+.node-header:hover {
+    background-color: #e9e9e9;
+}
+
+.toggle-icon {
+    width: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.node-label {
+    font-weight: bold;
+    color: #333;
+}
+
+.node-children {
+    margin-top: 5px;
+}

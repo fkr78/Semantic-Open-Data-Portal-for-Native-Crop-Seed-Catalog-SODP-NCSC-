@@ -1,0 +1,245 @@
+# sodp_frontend/src/styles/Browse.css
+/* Variables (should be consistent with App.css) */
+:root {
+    --primary-green: #008000;
+    --white: #FFFFFF;
+    --light-grey-bg: #f8f9fa;
+    --dark-text: #343a40;
+    --medium-text: #6c757d;
+    --light-border: #e9ecef;
+    --hover-green: #006400;
+
+    --card-bg: var(--white);
+    --shadow-light: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --shadow-medium: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+
+    --navbar-height: 70px;
+    --footer-height: 60px;
+}
+
+/* Base styles for the Browse Page Container */
+.browse-page-container {
+    max-width: 1200px; /* Wider content area for browse */
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: calc(var(--navbar-height) + 20px);
+    padding-bottom: calc(var(--footer-height) + 20px);
+    box-sizing: border-box;
+    min-height: calc(100vh - var(--navbar-height) - var(--footer-height));
+    background-color: var(--light-grey-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+}
+
+/* Card General Style (consistent with Home/Search) */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+    padding: 25px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+h2 {
+    text-align: center;
+    color: var(--primary-green);
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+/* Loading, Error, No Results Messages */
+.loading-indicator,
+.error-message,
+.no-results-message {
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.loading-indicator {
+    background-color: #e0f7fa; /* Light blue */
+    color: #007bb6; /* Dark blue */
+}
+
+.error-message {
+    background-color: #ffe0e0; /* Light red */
+    color: #dc3545; /* Dark red */
+    border: 1px solid #dc3545;
+}
+
+.no-results-message {
+    background-color: #fff3cd; /* Light yellow */
+    color: #856404; /* Dark yellow */
+    border: 1px solid #ffc107;
+}
+
+/* Back Button Style */
+.back-button {
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.95em;
+    margin-bottom: 20px;
+    display: inline-flex; /* For icon alignment */
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: var(--hover-green);
+}
+
+/* Class List View */
+.classes-list-view, .individuals-list-view {
+    text-align: center; /* Center heading */
+}
+
+.classes-grid, .individuals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid */
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.class-card, .individual-card {
+    text-decoration: none;
+    color: var(--dark-text);
+    height: 100%; /* Ensure cards in grid have same height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.class-card h3, .individual-card h3 {
+    color: var(--primary-green);
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.class-card p, .individual-card p {
+    font-size: 0.9em;
+    color: var(--medium-text);
+    flex-grow: 1; /* Allow description to take space */
+}
+
+/* Individual Details View */
+.individual-details-view {
+    /* Inherits .card styling */
+    text-align: left; /* Align details content left */
+}
+
+.individual-details-view h2 {
+    text-align: left; /* Align heading left for details */
+    margin-bottom: 25px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Default to single column */
+    gap: 15px;
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .details-grid {
+        grid-template-columns: repeat(2, 1fr); /* Two columns on larger screens */
+    }
+    .detail-item.full-width {
+        grid-column: 1 / -1; /* Make full width if needed */
+    }
+}
+
+
+.detail-item {
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--light-border);
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-item strong {
+    color: var(--primary-green);
+    margin-right: 5px;
+}
+
+.detail-item ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 5px;
+}
+
+.detail-item ul li {
+    margin-bottom: 3px;
+}
+
+.detail-item ul li a {
+    color: var(--primary-green);
+    text-decoration: none;
+}
+.detail-item ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .browse-page-container {
+        max-width: 90%;
+    }
+    .classes-grid, .individuals-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .browse-page-container {
+        padding: 15px;
+        padding-top: calc(var(--navbar-height) + 15px);
+        padding-bottom: calc(var(--footer-height) + 15px);
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+    .class-card h3, .individual-card h3 {
+        font-size: 1.3em;
+    }
+    .individual-details-view h2 {
+        font-size: 1.8em;
+    }
+}
+
+@media (max-width: 576px) {
+    .browse-page-container {
+        padding: 10px;
+        padding-top: calc(var(--navbar-height) + 10px);
+        padding-bottom: calc(var(--footer-height) + 10px);
+    }
+    .classes-grid, .individuals-grid, .details-grid {
+        grid-template-columns: 1fr; /* Single column on smallest screens */
+        gap: 15px;
+    }
+    .card {
+        padding: 20px;
+    }
+    .class-card h3, .individual-card h3 {
+        font-size: 1.2em;
+    }
+    .individual-details-view h2 {
+        font-size: 1.6em;
+    }
+    .detail-item {
+        font-size: 0.9em;
+    }
+}

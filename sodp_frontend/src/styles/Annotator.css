@@ -1,0 +1,323 @@
+/* C:\Users\Kevlar\Sodp_Project\sodp_frontend\src\styles\Annotator.css */
+
+/* Variables (re-defined or imported from a global CSS if available) */
+:root {
+    --primary-green: #008000;
+    --dark-green: #006400;
+    --light-grey-bg: #f8f9fa;
+    --white: #FFFFFF;
+    --dark-text: #343a40;
+    --medium-text: #6c757d;
+    --light-border: #e9ecef;
+    --shadow-light: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --navbar-height: 70px; /* Ensure this matches your Navbar's actual height */
+    --success-color: #28a745;
+    --error-color: #dc3545;
+    --info-color: #17a2b8;
+}
+
+.annotator-page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: calc(var(--navbar-height) + 20px); /* Space below fixed navbar */
+    background-color: var(--light-grey-bg);
+    min-height: calc(100vh - var(--navbar-height)); /* Ensure it takes at least full height minus navbar */
+    box-sizing: border-box;
+}
+
+.annotator-title {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+.annotator-description {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--dark-text);
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.annotator-description a {
+    color: var(--primary-green);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.annotator-description a:hover {
+    text-decoration: underline;
+}
+
+/* Card Styling */
+.card {
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+/* Method Selector */
+.annotation-method-selector h3 {
+    text-align: center;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+}
+
+.method-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap; /* Allow buttons to wrap */
+}
+
+.method-button {
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: 2px solid var(--primary-green);
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    min-width: 200px; /* Ensure buttons have a minimum width */
+}
+
+.method-button.active {
+    background-color: var(--white);
+    color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.method-button:hover:not(.active) {
+    background-color: var(--dark-green);
+    border-color: var(--dark-green);
+}
+
+/* Notification Messages */
+.notification {
+    padding: 15px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+    opacity: 0; /* Start hidden */
+    animation: fadeIn 0.5s forwards; /* Fade in animation */
+}
+
+.notification.success {
+    background-color: #d4edda;
+    color: var(--success-color);
+    border: 1px solid #c3e6cb;
+}
+
+.notification.error {
+    background-color: #f8d7da;
+    color: var(--error-color);
+    border: 1px solid #f5c6cb;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Loading Indicator */
+.loading-indicator {
+    text-align: center;
+    padding: 15px;
+    font-size: 1.2em;
+    color: var(--primary-green);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+/* Form Styles (Manual and File Upload) */
+.manual-annotation-form,
+.file-upload-form {
+    padding-top: 10px; /* Less padding if a title is within the card */
+}
+
+.manual-annotation-form h3,
+.file-upload-form h3 {
+    text-align: center;
+    color: var(--primary-green);
+    margin-bottom: 25px;
+}
+
+.form-description {
+    text-align: center;
+    color: var(--medium-text);
+    margin-bottom: 30px;
+    line-height: 1.5;
+    font-size: 0.95em;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--dark-text);
+    font-size: 1em;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--light-border);
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box; /* Include padding in width */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 0.2rem rgba(0, 128, 0, 0.25);
+    outline: none;
+}
+
+.form-control-file {
+    width: 100%;
+    padding: 12px 0; /* Adjust padding for file input */
+    border: 1px solid var(--light-border);
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--white); /* Ensure background is white */
+}
+
+.form-control-file::-webkit-file-upload-button {
+    visibility: hidden;
+}
+.form-control-file::before {
+    content: 'Select File';
+    display: inline-block;
+    background: var(--primary-green);
+    color: var(--white);
+    border: 1px solid var(--primary-green);
+    border-radius: 3px;
+    padding: 8px 12px;
+    outline: none;
+    white-space: nowrap;
+    -webkit-user-select: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+.form-control-file:hover::before {
+    background-color: var(--dark-green);
+    border-color: var(--dark-green);
+}
+.form-control-file:active::before {
+    background: var(--dark-green);
+}
+
+
+.form-group small {
+    display: block;
+    margin-top: 5px;
+    color: var(--medium-text);
+    font-size: 0.85em;
+}
+
+.form-group-checkbox {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.form-group-checkbox input[type="checkbox"] {
+    margin-right: 10px;
+    width: 20px; /* Make checkbox larger */
+    height: 20px;
+    cursor: pointer;
+}
+
+.form-group-checkbox label {
+    margin-bottom: 0; /* Remove bottom margin for inline label */
+    font-weight: normal; /* Less bold for checkbox label */
+    cursor: pointer;
+}
+
+.submit-annotation-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-annotation-button:hover:not(:disabled) {
+    background-color: var(--dark-green);
+}
+
+.submit-annotation-button:disabled {
+    background-color: #a0d8a0; /* Lighter green when disabled */
+    cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .annotator-page-container {
+        padding: 15px;
+        padding-top: calc(var(--navbar-height) + 15px);
+    }
+
+    .annotator-title {
+        font-size: 2em;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .method-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .method-button {
+        width: 100%;
+        max-width: 300px; /* Constrain width on small screens */
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 576px) {
+    .annotator-title {
+        font-size: 1.8em;
+    }
+
+    .submit-annotation-button {
+        font-size: 1.1em;
+        padding: 12px;
+    }
+}

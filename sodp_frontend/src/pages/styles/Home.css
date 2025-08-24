@@ -1,0 +1,350 @@
+/* C:\Users\Kevlar\Sodp_Project\sodp_frontend\src\pages\styles\Home.css */
+/* Variables for consistency */
+:root {
+    /* Core Colors */
+    --primary-green: #008000; /* Green */
+    --white: #FFFFFF;
+    --light-grey-bg: #f8f9fa; /* A very light grey for overall background */
+    --dark-text: #343a40;
+    --medium-text: #6c757d;
+    --light-border: #e9ecef;
+
+    /* Semantic Colors based on your preference */
+    --hero-overlay: rgba(0, 128, 0, 0.7); /* Slightly transparent green overlay for hero */
+    --card-bg: var(--white);
+    --button-primary-bg: var(--primary-green);
+    --button-primary-text: var(--white);
+    --button-secondary-bg: transparent;
+    --button-secondary-text: var(--white);
+    --feature-icon-color: var(--primary-green);
+    --stat-box-bg: var(--primary-green);
+    --stat-box-text: var(--white);
+
+    /* Shadow values */
+    --shadow-light: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --shadow-medium: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+
+    /* Global layout values (should match App.css) */
+    --navbar-height: 70px; /* Adjust if your Navbar height is different */
+    --footer-height: 60px; /* Adjust if your Footer height is different */
+}
+
+/* Base styles for the Home Page Container */
+.home-page-container {
+    max-width: 1200px;
+    margin: 0 auto; /* Center the content */
+    padding: 20px; /* Basic padding around the content */
+    padding-top: calc(var(--navbar-height) + 20px); /* Space below fixed navbar */
+    padding-bottom: calc(var(--footer-height) + 20px); /* Space above fixed footer */
+    box-sizing: border-box; /* Include padding in element's total width and height */
+    min-height: calc(100vh - var(--navbar-height) - var(--footer-height)); /* Ensures content pushes footer down */
+    background-color: var(--light-grey-bg); /* Background for the main content area */
+}
+
+/* Card General Style (used for overview, features, stats, cta) */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+    padding: 30px;
+    margin-bottom: 40px; /* Space between sections */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    text-align: center; /* Default for sections like Overview, CTA */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+h1, h2, h3 {
+    color: var(--primary-green);
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.6;
+    color: var(--dark-text);
+}
+
+/* Hero Section */
+.hero-section {
+    /* REMOVED IMAGE, replaced with solid color and gradient */
+    background: linear-gradient(var(--hero-overlay), var(--hero-overlay)), var(--primary-green);
+    color: var(--white);
+    text-align: center;
+    padding: 100px 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-title {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    color: var(--white); /* Override primary green for hero title */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Adds readability */
+}
+
+.hero-subtitle {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Allow buttons to wrap on smaller screens */
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    min-width: 200px; /* Ensure consistent button size */
+}
+
+.hero-button.primary-button {
+    background-color: var(--button-primary-bg);
+    color: var(--button-primary-text);
+    border: 2px solid var(--button-primary-bg);
+}
+
+.hero-button.primary-button:hover {
+    background-color: #006400; /* Darker green for hover */
+    border-color: #006400;
+}
+
+.hero-button.secondary-button {
+    background-color: var(--button-secondary-bg);
+    color: var(--button-secondary-text);
+    border: 2px solid var(--white);
+}
+
+.hero-button.secondary-button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Overview Section */
+.overview-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Features Section */
+.features-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Adjusted min-width for larger cards */
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.feature-item {
+    /* Inherits .card styling */
+    text-align: center;
+}
+
+.feature-item h3 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    color: var(--primary-green);
+}
+
+.feature-item h3 i { /* Font Awesome icon styling */
+    margin-right: 10px;
+    color: var(--feature-icon-color);
+}
+
+.feature-item p {
+    font-size: 1em;
+    margin-bottom: 20px;
+    color: var(--medium-text);
+}
+
+.feature-link {
+    display: inline-block;
+    background-color: var(--primary-green); /* Green links */
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.feature-link:hover {
+    background-color: #006400; /* Darker green for hover */
+}
+
+/* Quick Stats Section */
+.quick-stats-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px; /* Increased gap for better spacing */
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    background-color: var(--stat-box-bg);
+    color: var(--stat-box-text);
+    padding: 25px 30px; /* Added horizontal padding */
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+    min-width: 220px; /* Ensure boxes are large enough */
+    max-width: 48%; /* For two columns on larger screens */
+    box-shadow: var(--shadow-light);
+}
+
+.stat-number {
+    font-size: 3.5em; /* Larger number */
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.link-text {
+    color: var(--primary-green); /* Green links */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-text:hover {
+    text-decoration: underline;
+    color: #006400;
+}
+
+/* Call to Action Section */
+.cta-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+.cta-button {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    background-color: var(--primary-green); /* Green CTA button */
+    color: var(--white);
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #006400; /* Darker green for hover */
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 2.8em;
+    }
+    .hero-subtitle {
+        font-size: 1.3em;
+    }
+    .features-section {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .stat-box {
+        max-width: none; /* Allow more flexible sizing */
+    }
+}
+
+@media (max-width: 768px) {
+    .home-page-container {
+        padding: 15px;
+        padding-top: calc(var(--navbar-height) + 15px);
+        padding-bottom: calc(var(--footer-height) + 15px);
+    }
+    .hero-title {
+        font-size: 2.2em;
+    }
+    .hero-subtitle {
+        font-size: 1.1em;
+    }
+    .hero-actions {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero-button {
+        width: 80%;
+        max-width: 300px;
+    }
+    .card {
+        padding: 25px;
+    }
+    .features-section {
+        grid-template-columns: 1fr; /* Single column on tablets */
+    }
+    .stat-box {
+        min-width: 180px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 60px 15px;
+        min-height: 300px;
+    }
+    .hero-title {
+        font-size: 1.8em;
+    }
+    .hero-subtitle {
+        font-size: 1em;
+    }
+    .card {
+        padding: 20px;
+    }
+    .feature-item h3 {
+        font-size: 1.6em;
+    }
+    .stat-number {
+        font-size: 2.8em;
+    }
+    .stat-label {
+        font-size: 1em;
+    }
+    .cta-button {
+        padding: 12px 30px;
+        font-size: 1.1em;
+    }
+}

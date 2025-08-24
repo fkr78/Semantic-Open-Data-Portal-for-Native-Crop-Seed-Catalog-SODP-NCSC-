@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Grain">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Grain</rdfs:label>
+        <rdfs:comment>Small-seed grains from Ethiopian agriculture.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Barley">
+        <rdf:type rdf:resource="http://example.org/ncso#Grain"/>
+        <ncso:commonName>Barley</ncso:commonName>
+        <ncso:scientificName>Hordeum vulgare</ncso:scientificName>
+        <ncso:originRegion>Highlands</ncso:originRegion>
+        <ncso:historicalUse>Brewing in Ge'ez monasteries.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

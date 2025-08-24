@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Legume">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Legume</rdfs:label>
+        <rdfs:comment>Pulse crops with nitrogen-fixing properties, per Ethiopian tradition.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Lentil">
+        <rdf:type rdf:resource="http://example.org/ncso#Legume"/>
+        <ncso:commonName>Lentil</ncso:commonName>
+        <ncso:scientificName>Lens culinaris</ncso:scientificName>
+        <ncso:originRegion>Tigray Region</ncso:originRegion>
+        <ncso:historicalUse>Staple in Ge'ez-era diets, traded widely.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

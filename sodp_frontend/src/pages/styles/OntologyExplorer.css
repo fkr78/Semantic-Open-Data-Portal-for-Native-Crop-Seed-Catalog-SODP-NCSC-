@@ -1,0 +1,185 @@
+/* Sodp_Project/sodp_frontend/src/styles/OntologyExplorer.css */
+:root {
+  --primary-green: #008000;
+  --white: #FFFFFF;
+}
+
+body {
+  background-color: var(--white);
+  color: var(--primary-green);
+}
+
+.ontology-explorer-container {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background-color: var(--white);
+}
+
+.ontology-explorer-container h2 {
+  color: var(--primary-green);
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+}
+
+.search-panel {
+  flex: 0 0 300px;
+  background-color: var(--white);
+  border: 2px solid var(--primary-green);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  border-radius: 8px;
+  /* This creates the floating effect */
+  position: sticky;
+  top: 1rem;
+  height: fit-content;
+  max-height: calc(100vh - 4rem);
+  overflow-y: auto;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--primary-green);
+  border-radius: 4px;
+  font-size: 1rem;
+  color: var(--primary-green);
+  background-color: var(--white);
+  box-sizing: border-box;
+}
+
+.search-input::placeholder {
+  color: #00800099;
+}
+
+.ontology-tree ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ontology-tree li {
+  margin-left: 1rem;
+}
+
+.node-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 0.2rem 0;
+}
+
+.toggle-icon {
+  cursor: pointer;
+  margin-right: 0.5rem;
+  color: var(--primary-green);
+  font-size: 0.8rem;
+}
+
+.node-label {
+  cursor: pointer;
+  font-weight: 400;
+  color: var(--primary-green);
+  transition: all 0.2s ease-in-out;
+}
+
+.node-label:hover {
+  text-decoration: underline;
+}
+
+.node-label.selected {
+  font-weight: 600;
+  color: var(--primary-green);
+  background-color: rgba(0, 128, 0, 0.1);
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.details-panel {
+  flex: 1;
+  background-color: var(--white);
+  padding: 1.5rem 2rem;
+  border: 2px solid var(--primary-green);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.details-panel h3 {
+  color: var(--primary-green);
+  font-size: 2rem;
+  border-bottom: 1px solid var(--primary-green);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 300;
+}
+
+.details-list .detail-item {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 0;
+}
+
+.details-list .detail-item strong {
+  color: var(--primary-green);
+  font-weight: 600;
+}
+
+.details-list .detail-item span {
+  margin-top: 0.2rem;
+  color: var(--primary-green);
+  font-weight: 300;
+}
+
+.no-selection {
+  color: #00800099;
+  font-style: italic;
+  text-align: center;
+  padding-top: 2rem;
+}
+
+.download-button {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1.5rem;
+  background-color: var(--primary-green);
+  color: var(--white);
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.download-button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.loading-message, .error-message {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: var(--primary-green);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+  .search-panel {
+    flex: 1;
+    position: static;
+    max-height: none;
+  }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:ncso="http://example.org/ncso#">
+    <rdf:Description rdf:about="http://example.org/ncso#Tuber">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <rdfs:label xml:lang="en">Tuber</rdfs:label>
+        <rdfs:comment>Tubers as food sources in Ethiopia.</rdfs:comment>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/ncso#Potato">
+        <rdf:type rdf:resource="http://example.org/ncso#Tuber"/>
+        <ncso:commonName>Potato</ncso:commonName>
+        <ncso:scientificName>Solanum tuberosum</ncso:scientificName>
+        <ncso:originRegion>Arsi Zone</ncso:originRegion>
+        <ncso:historicalUse>Adopted in Ge'ez-era agriculture.</ncso:historicalUse>
+    </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,3077 @@
+DEBUG 2025-07-31 07:25:14,776 views 8608 10232 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#BeverageCrop> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#SandySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "0.13" || CONTAINS(LCASE(STR(?traitValue)), LCASE("0.13")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("proten")) || CONTAINS(LCASE(STR(?cName)), LCASE("proten")) || CONTAINS(LCASE(STR(?sName)), LCASE("proten")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("proten")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("proten")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:25:15,948 views 8608 10232 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#BeverageCrop> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#SandySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "0.13" || CONTAINS(LCASE(STR(?traitValue)), LCASE("0.13")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("proten")) || CONTAINS(LCASE(STR(?cName)), LCASE("proten")) || CONTAINS(LCASE(STR(?sName)), LCASE("proten")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("proten")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("proten")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:14,566 views 6836 14504 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#BeverageCrop> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:16,972 views 6836 14260 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#BeverageCrop> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:24,605 views 6836 14504 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:25,476 views 6836 14260 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:31,057 views 6836 14504 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:32,135 views 6836 14260 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:32,825 views 6836 14504 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:37,883 views 6836 14260 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#SandySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:38,626 views 6836 14504 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#SandySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:44,417 views 6836 14260 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#SandySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:44,646 views 6836 14504 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#SandySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:26:44,874 views 6836 14260 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#SandySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "500" || CONTAINS(LCASE(STR(?traitValue)), LCASE("500")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:31:23,863 views 6836 2032 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "Teff" || CONTAINS(LCASE(STR(?traitValue)), LCASE("Teff")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:29,555 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:30,440 views 6836 1468 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:30,843 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:31,385 views 6836 1468 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:31,947 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:32,463 views 6836 1468 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:32,699 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:32,907 views 6836 1468 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:33,127 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:36,453 views 6836 1468 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:36,886 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:37,370 views 6836 1468 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:37,561 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalHighlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:42,382 views 6836 1468 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:43,032 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:43,345 views 6836 1468 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:38:43,610 views 6836 15200 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:48:36,443 views 6836 5648 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:48:37,068 views 6836 5648 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:48:37,424 views 6836 5648 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 07:48:37,605 views 6836 5648 Generated SPARQL Query for Recommender:
+PREFIX ncso: <http://example.org/ncso#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+            SELECT DISTINCT ?individual ?commonName ?scientificName ?description ?typeLabel ?grownInLabel ?climatePreferenceLabel ?soilPreferenceLabel
+            WHERE {
+                ?individual rdf:type owl:NamedIndividual .
+
+                # Filter by crop_type_uri directly (expected from dropdowns as a full URI)
+                OPTIONAL { ?individual rdf:type <http://example.org/ncso#Cereal> . }
+
+                # Climate Zone filtering
+                OPTIONAL { 
+                    ?individual ncso:prefersClimate ?climateIRI . 
+                    OPTIONAL { ?climateIRI rdfs:label ?climatePreferenceLabel . } 
+                    FILTER(?climateIRI = <http://example.org/ncso#TropicalLowlandClimate>)
+                }
+
+                # Soil Type filtering
+                OPTIONAL { 
+                    ?individual ncso:hasSoilPreference ?soilIRI .
+                    OPTIONAL { ?soilIRI rdfs:label ?soilPreferenceLabel . }
+                    FILTER(?soilIRI = <http://example.org/ncso#LoamySoil>)
+                }
+
+                # Optional: Desired Trait and Value (if provided)
+
+?individual ncso:proteinContent ?traitValue .
+FILTER (STR(?traitValue) = "120" || CONTAINS(LCASE(STR(?traitValue)), LCASE("120")))
+
+
+                # Optional: General Keyword search - gather relevant properties
+                OPTIONAL { ?individual ncso:description ?desc . }
+                OPTIONAL { ?individual ncso:commonName ?cName . }
+                OPTIONAL { ?individual ncso:scientificName ?sName . }
+                OPTIONAL { ?individual rdf:type ?typeIRI . OPTIONAL { ?typeIRI rdfs:label ?typeLabel . } } 
+                OPTIONAL { ?individual ncso:grownIn ?grownInIRI . OPTIONAL { ?grownInIRI rdfs:label ?grownInLabel . } }
+
+                # Apply general keyword filter across relevant properties
+                FILTER (CONTAINS(LCASE(STR(?desc)), LCASE("staple")) || CONTAINS(LCASE(STR(?cName)), LCASE("staple")) || CONTAINS(LCASE(STR(?sName)), LCASE("staple")) || CONTAINS(LCASE(STR(?typeLabel)), LCASE("staple")) || CONTAINS(LCASE(STR(?grownInLabel)), LCASE("staple")))
+            }
+            LIMIT 50
+DEBUG 2025-07-31 08:18:01,032 views 12412 14448 Fetching crop_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#Crop> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:18:01,039 views 12412 7960 Fetching climate_zones options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#ClimateZone> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:18:01,061 views 12412 6804 Fetching crop_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#Crop> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:18:01,064 views 12412 7536 Fetching soil_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#SoilType> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:18:01,097 views 12412 11132 Fetching climate_zones options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#ClimateZone> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:18:01,124 views 12412 6968 Fetching soil_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#SoilType> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:28:27,147 views 7840 6956 Fetching crop_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#Crop> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:28:27,150 views 7840 15060 Fetching climate_zones options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#ClimateZone> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:28:27,155 views 7840 15088 Fetching soil_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#SoilType> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:28:27,185 views 7840 1028 Fetching crop_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#Crop> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:28:27,250 views 7840 14092 Fetching climate_zones options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#ClimateZone> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:28:27,294 views 7840 8092 Fetching soil_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#SoilType> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:29:00,576 views 7840 6956 Fetching crop_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#Crop> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:29:00,584 views 7840 15060 Fetching climate_zones options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#ClimateZone> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:29:00,587 views 7840 1028 Fetching soil_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#SoilType> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:29:00,611 views 7840 9592 Fetching climate_zones options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#ClimateZone> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:29:00,612 views 7840 15088 Fetching soil_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#SoilType> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-07-31 08:29:00,641 views 7840 6956 Fetching crop_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#Crop> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-08-01 11:32:29,229 views 13624 11844 Fetching crop_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#Crop> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-08-01 11:32:29,243 views 13624 19128 Fetching crop_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#Crop> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-08-01 11:32:29,352 views 13624 11844 Fetching climate_zones options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#ClimateZone> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-08-01 11:32:29,356 views 13624 19128 Fetching climate_zones options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#ClimateZone> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-08-01 11:32:29,411 views 13624 11844 Fetching soil_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#SoilType> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+DEBUG 2025-08-01 11:32:29,413 views 13624 19128 Fetching soil_types options with query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?uri ?label
+    WHERE {
+        ?uri rdf:type <http://example.org/ncso#SoilType> .
+        OPTIONAL { ?uri rdfs:label ?label . }
+        FILTER (!isBlank(?uri))
+    }
+    ORDER BY ?label
+    
+INFO 2025-08-01 11:33:25,669 views 13624 11844 Received recommendation request: {'crop_type_uri': None, 'climate_zone_uri': 'http://example.org/ncso#TropicalLowlandClimate', 'soil_type_uri': 'http://example.org/ncso#LoamySoil', 'desired_trait': 'http://example.org/ncso#proteinContent', 'desired_value': '100', 'general_keyword': 'drought'}
+DEBUG 2025-08-01 11:33:25,670 views 13624 11844 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?description ?grownInLabel ?climatePreference ?soilPreference ?proteinContent ?carbohydrateContent ?fatContent ?vitaminContent ?mineralContent ?stapleCrop ?hasPopularityScore ?adaptabilityRange
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        # General information
+        OPTIONAL { ?individual ncso:commonName ?commonName . }
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual ncso:description ?description . }
+        OPTIONAL { ?individual ncso:stapleCrop ?stapleCrop . }
+        OPTIONAL { ?individual ncso:hasPopularityScore ?hasPopularityScore . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:prefersClimateZone ?climateUri . ?climateUri rdfs:label ?climatePreference . }
+        OPTIONAL { ?individual ncso:requiresSoilType ?soilUri . ?soilUri rdfs:label ?soilPreference . }
+        
+        # Nutritional Information (always fetch if available)
+        OPTIONAL {
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            OPTIONAL { ?nutritionalInfo ncso:proteinContent ?proteinContent . }
+            OPTIONAL { ?nutritionalInfo ncso:carbohydrateContent ?carbohydrateContent . }
+            OPTIONAL { ?nutritionalInfo ncso:fatContent ?fatContent . }
+            OPTIONAL { ?nutritionalInfo ncso:vitaminContent ?vitaminContent . }
+            OPTIONAL { ?nutritionalInfo ncso:mineralContent ?mineralContent . }
+        }
+
+        # --- Apply dynamic filters ---
+        ?individual ncso:prefersClimateZone <http://example.org/ncso#TropicalLowlandClimate> .
+?individual ncso:requiresSoilType <http://example.org/ncso#LoamySoil> .
+
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            ?nutritionalInfo <http://example.org/ncso#proteinContent> ?traitValue_proteinContent .
+        FILTER (?traitValue_proteinContent >= 100.0)
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:stapleCrop ?isStaple . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("drought")) ||
+            (STR(?isStaple) = "true"^^xsd:boolean && ("drought" = "staple" || "drought" = "staple crop")) ||
+            CONTAINS(LCASE(STR(?adaptabilityRange)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("drought"))
+        )
+    
+    }
+    
+INFO 2025-08-01 11:33:25,736 views 13624 11844 Found 0 recommendations.
+INFO 2025-08-01 11:33:26,769 views 13624 19128 Received recommendation request: {'crop_type_uri': None, 'climate_zone_uri': 'http://example.org/ncso#TropicalLowlandClimate', 'soil_type_uri': 'http://example.org/ncso#LoamySoil', 'desired_trait': 'http://example.org/ncso#proteinContent', 'desired_value': '100', 'general_keyword': 'drought'}
+DEBUG 2025-08-01 11:33:26,770 views 13624 19128 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?description ?grownInLabel ?climatePreference ?soilPreference ?proteinContent ?carbohydrateContent ?fatContent ?vitaminContent ?mineralContent ?stapleCrop ?hasPopularityScore ?adaptabilityRange
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        # General information
+        OPTIONAL { ?individual ncso:commonName ?commonName . }
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual ncso:description ?description . }
+        OPTIONAL { ?individual ncso:stapleCrop ?stapleCrop . }
+        OPTIONAL { ?individual ncso:hasPopularityScore ?hasPopularityScore . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:prefersClimateZone ?climateUri . ?climateUri rdfs:label ?climatePreference . }
+        OPTIONAL { ?individual ncso:requiresSoilType ?soilUri . ?soilUri rdfs:label ?soilPreference . }
+        
+        # Nutritional Information (always fetch if available)
+        OPTIONAL {
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            OPTIONAL { ?nutritionalInfo ncso:proteinContent ?proteinContent . }
+            OPTIONAL { ?nutritionalInfo ncso:carbohydrateContent ?carbohydrateContent . }
+            OPTIONAL { ?nutritionalInfo ncso:fatContent ?fatContent . }
+            OPTIONAL { ?nutritionalInfo ncso:vitaminContent ?vitaminContent . }
+            OPTIONAL { ?nutritionalInfo ncso:mineralContent ?mineralContent . }
+        }
+
+        # --- Apply dynamic filters ---
+        ?individual ncso:prefersClimateZone <http://example.org/ncso#TropicalLowlandClimate> .
+?individual ncso:requiresSoilType <http://example.org/ncso#LoamySoil> .
+
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            ?nutritionalInfo <http://example.org/ncso#proteinContent> ?traitValue_proteinContent .
+        FILTER (?traitValue_proteinContent >= 100.0)
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:stapleCrop ?isStaple . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("drought")) ||
+            (STR(?isStaple) = "true"^^xsd:boolean && ("drought" = "staple" || "drought" = "staple crop")) ||
+            CONTAINS(LCASE(STR(?adaptabilityRange)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("drought"))
+        )
+    
+    }
+    
+INFO 2025-08-01 11:33:26,823 views 13624 19128 Found 0 recommendations.
+INFO 2025-08-01 11:33:34,030 views 13624 11844 Received recommendation request: {'crop_type_uri': None, 'climate_zone_uri': 'http://example.org/ncso#TropicalLowlandClimate', 'soil_type_uri': 'http://example.org/ncso#LoamySoil', 'desired_trait': 'http://example.org/ncso#proteinContent', 'desired_value': '100', 'general_keyword': 'drought'}
+DEBUG 2025-08-01 11:33:34,031 views 13624 11844 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?description ?grownInLabel ?climatePreference ?soilPreference ?proteinContent ?carbohydrateContent ?fatContent ?vitaminContent ?mineralContent ?stapleCrop ?hasPopularityScore ?adaptabilityRange
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        # General information
+        OPTIONAL { ?individual ncso:commonName ?commonName . }
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual ncso:description ?description . }
+        OPTIONAL { ?individual ncso:stapleCrop ?stapleCrop . }
+        OPTIONAL { ?individual ncso:hasPopularityScore ?hasPopularityScore . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:prefersClimateZone ?climateUri . ?climateUri rdfs:label ?climatePreference . }
+        OPTIONAL { ?individual ncso:requiresSoilType ?soilUri . ?soilUri rdfs:label ?soilPreference . }
+        
+        # Nutritional Information (always fetch if available)
+        OPTIONAL {
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            OPTIONAL { ?nutritionalInfo ncso:proteinContent ?proteinContent . }
+            OPTIONAL { ?nutritionalInfo ncso:carbohydrateContent ?carbohydrateContent . }
+            OPTIONAL { ?nutritionalInfo ncso:fatContent ?fatContent . }
+            OPTIONAL { ?nutritionalInfo ncso:vitaminContent ?vitaminContent . }
+            OPTIONAL { ?nutritionalInfo ncso:mineralContent ?mineralContent . }
+        }
+
+        # --- Apply dynamic filters ---
+        ?individual ncso:prefersClimateZone <http://example.org/ncso#TropicalLowlandClimate> .
+?individual ncso:requiresSoilType <http://example.org/ncso#LoamySoil> .
+
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            ?nutritionalInfo <http://example.org/ncso#proteinContent> ?traitValue_proteinContent .
+        FILTER (?traitValue_proteinContent >= 100.0)
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:stapleCrop ?isStaple . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("drought")) ||
+            (STR(?isStaple) = "true"^^xsd:boolean && ("drought" = "staple" || "drought" = "staple crop")) ||
+            CONTAINS(LCASE(STR(?adaptabilityRange)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("drought"))
+        )
+    
+    }
+    
+INFO 2025-08-01 11:33:34,079 views 13624 11844 Found 0 recommendations.
+INFO 2025-08-01 11:34:47,811 views 13624 19128 Received recommendation request: {'crop_type_uri': None, 'climate_zone_uri': 'http://example.org/ncso#TropicalLowlandClimate', 'soil_type_uri': 'http://example.org/ncso#LoamySoil', 'desired_trait': 'http://example.org/ncso#proteinContent', 'desired_value': '100', 'general_keyword': 'drought'}
+DEBUG 2025-08-01 11:34:47,812 views 13624 19128 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?description ?grownInLabel ?climatePreference ?soilPreference ?proteinContent ?carbohydrateContent ?fatContent ?vitaminContent ?mineralContent ?stapleCrop ?hasPopularityScore ?adaptabilityRange
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        # General information
+        OPTIONAL { ?individual ncso:commonName ?commonName . }
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual ncso:description ?description . }
+        OPTIONAL { ?individual ncso:stapleCrop ?stapleCrop . }
+        OPTIONAL { ?individual ncso:hasPopularityScore ?hasPopularityScore . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:prefersClimateZone ?climateUri . ?climateUri rdfs:label ?climatePreference . }
+        OPTIONAL { ?individual ncso:requiresSoilType ?soilUri . ?soilUri rdfs:label ?soilPreference . }
+        
+        # Nutritional Information (always fetch if available)
+        OPTIONAL {
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            OPTIONAL { ?nutritionalInfo ncso:proteinContent ?proteinContent . }
+            OPTIONAL { ?nutritionalInfo ncso:carbohydrateContent ?carbohydrateContent . }
+            OPTIONAL { ?nutritionalInfo ncso:fatContent ?fatContent . }
+            OPTIONAL { ?nutritionalInfo ncso:vitaminContent ?vitaminContent . }
+            OPTIONAL { ?nutritionalInfo ncso:mineralContent ?mineralContent . }
+        }
+
+        # --- Apply dynamic filters ---
+        ?individual ncso:prefersClimateZone <http://example.org/ncso#TropicalLowlandClimate> .
+?individual ncso:requiresSoilType <http://example.org/ncso#LoamySoil> .
+
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            ?nutritionalInfo <http://example.org/ncso#proteinContent> ?traitValue_proteinContent .
+        FILTER (?traitValue_proteinContent >= 100.0)
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:stapleCrop ?isStaple . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("drought")) ||
+            (STR(?isStaple) = "true"^^xsd:boolean && ("drought" = "staple" || "drought" = "staple crop")) ||
+            CONTAINS(LCASE(STR(?adaptabilityRange)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("drought"))
+        )
+    
+    }
+    
+INFO 2025-08-01 11:34:47,865 views 13624 19128 Found 0 recommendations.
+INFO 2025-08-01 11:34:48,614 views 13624 11844 Received recommendation request: {'crop_type_uri': None, 'climate_zone_uri': 'http://example.org/ncso#TropicalLowlandClimate', 'soil_type_uri': 'http://example.org/ncso#LoamySoil', 'desired_trait': 'http://example.org/ncso#proteinContent', 'desired_value': '100', 'general_keyword': 'drought'}
+DEBUG 2025-08-01 11:34:48,615 views 13624 11844 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?description ?grownInLabel ?climatePreference ?soilPreference ?proteinContent ?carbohydrateContent ?fatContent ?vitaminContent ?mineralContent ?stapleCrop ?hasPopularityScore ?adaptabilityRange
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        # General information
+        OPTIONAL { ?individual ncso:commonName ?commonName . }
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual ncso:description ?description . }
+        OPTIONAL { ?individual ncso:stapleCrop ?stapleCrop . }
+        OPTIONAL { ?individual ncso:hasPopularityScore ?hasPopularityScore . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:prefersClimateZone ?climateUri . ?climateUri rdfs:label ?climatePreference . }
+        OPTIONAL { ?individual ncso:requiresSoilType ?soilUri . ?soilUri rdfs:label ?soilPreference . }
+        
+        # Nutritional Information (always fetch if available)
+        OPTIONAL {
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            OPTIONAL { ?nutritionalInfo ncso:proteinContent ?proteinContent . }
+            OPTIONAL { ?nutritionalInfo ncso:carbohydrateContent ?carbohydrateContent . }
+            OPTIONAL { ?nutritionalInfo ncso:fatContent ?fatContent . }
+            OPTIONAL { ?nutritionalInfo ncso:vitaminContent ?vitaminContent . }
+            OPTIONAL { ?nutritionalInfo ncso:mineralContent ?mineralContent . }
+        }
+
+        # --- Apply dynamic filters ---
+        ?individual ncso:prefersClimateZone <http://example.org/ncso#TropicalLowlandClimate> .
+?individual ncso:requiresSoilType <http://example.org/ncso#LoamySoil> .
+
+            ?individual ncso:hasNutritionalValue ?nutritionalInfo .
+            ?nutritionalInfo <http://example.org/ncso#proteinContent> ?traitValue_proteinContent .
+        FILTER (?traitValue_proteinContent >= 100.0)
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:stapleCrop ?isStaple . }
+        OPTIONAL { ?individual ncso:adaptabilityRange ?adaptabilityRange . }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("drought")) ||
+            (STR(?isStaple) = "true"^^xsd:boolean && ("drought" = "staple" || "drought" = "staple crop")) ||
+            CONTAINS(LCASE(STR(?adaptabilityRange)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("drought")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("drought"))
+        )
+    
+    }
+    
+INFO 2025-08-01 11:34:48,665 views 13624 11844 Found 0 recommendations.
+DEBUG 2025-08-01 11:59:43,816 views 14416 7908 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 11:59:43,817 views 14416 740 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 11:59:43,870 views 14416 740 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 11:59:43,879 views 14416 7908 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+INFO 2025-08-01 12:00:43,080 views 14416 740 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'winter', 'general_keyword': 'farming'}
+DEBUG 2025-08-01 12:00:43,082 views 14416 740 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('winter')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("farming")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("farming")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("farming")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("farming")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("farming")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("farming")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("farming")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("farming"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:00:43,146 views 14416 740 Found 0 recommendations.
+DEBUG 2025-08-01 12:08:51,259 views 14416 20688 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 12:08:51,267 views 14416 18556 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 12:08:51,320 views 14416 20688 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 12:08:51,324 views 14416 18556 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+INFO 2025-08-01 12:10:01,531 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:10:01,533 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:10:01,588 views 14416 20688 Found 0 recommendations.
+INFO 2025-08-01 12:10:08,135 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:10:08,137 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:10:08,232 views 14416 20688 Found 0 recommendations.
+INFO 2025-08-01 12:10:15,480 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:10:15,481 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:10:15,525 views 14416 20688 Found 0 recommendations.
+INFO 2025-08-01 12:10:16,469 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:10:16,469 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:10:16,506 views 14416 20688 Found 0 recommendations.
+INFO 2025-08-01 12:10:17,139 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:10:17,141 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:10:17,208 views 14416 20688 Found 0 recommendations.
+INFO 2025-08-01 12:10:21,264 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:10:21,265 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:10:21,305 views 14416 20688 Found 0 recommendations.
+INFO 2025-08-01 12:10:29,264 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:10:29,266 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:10:29,312 views 14416 20688 Found 0 recommendations.
+INFO 2025-08-01 12:10:46,541 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:10:46,543 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:10:46,588 views 14416 20688 Found 0 recommendations.
+INFO 2025-08-01 12:11:00,753 views 14416 20688 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:11:00,755 views 14416 20688 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:11:00,833 views 14416 20688 Found 0 recommendations.
+DEBUG 2025-08-01 12:30:04,968 views 15844 16012 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 12:30:04,968 views 15844 21780 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 12:30:05,036 views 15844 21780 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 12:30:05,050 views 15844 16012 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+INFO 2025-08-01 12:31:28,225 views 15844 16012 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:31:28,227 views 15844 16012 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:31:28,261 views 15844 16012 Found 0 recommendations.
+INFO 2025-08-01 12:31:31,062 views 15844 21780 Received recommendation request: {'crop_type_uri': 'http://example.org/ncso#Cereal', 'climate_zone_uri': 'http://example.org/ncso#EthiopianHighlands', 'soil_type_uri': 'well-drained_fertile_soils', 'desired_trait': 'http://example.org/ncso#plantingSeason', 'desired_value': 'June-September', 'general_keyword': 'teff'}
+DEBUG 2025-08-01 12:31:31,064 views 15844 21780 Generated SPARQL query: 
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX ncso: <http://example.org/ncso#>
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+    SELECT DISTINCT ?individual ?commonName ?scientificName ?type ?grownInLabel ?plantingSeason ?soilPreference ?rainfallRequirement ?altitudeRange ?culturalUse ?publicationTitle ?publicationYear ?traditionalPractice ?geneticDiversity
+    WHERE {
+        ?individual rdf:type ncso:Crop .
+        
+        OPTIONAL { ?individual rdfs:label ?commonName . } # Use rdfs:label for common name
+        OPTIONAL { ?individual ncso:scientificName ?scientificName . }
+        OPTIONAL { ?individual rdf:type ?typeUri . ?typeUri rdfs:label ?type . }
+        OPTIONAL { ?individual ncso:grownIn ?grownInUri . ?grownInUri rdfs:label ?grownInLabel . }
+        OPTIONAL { ?individual ncso:hasGrowthMethod ?growthMethod . OPTIONAL { ?growthMethod ncso:plantingSeason ?plantingSeason . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPreference . } OPTIONAL { ?pc ncso:rainfallRequirement ?rainfallRequirement . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location ncso:altitudeRange ?altitudeRange . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRef . OPTIONAL { ?cultRef ncso:culturalUse ?culturalUse . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRef . OPTIONAL { ?sciRef ncso:publicationTitle ?publicationTitle . OPTIONAL { ?sciRef ncso:publicationYear ?publicationYear . } } }
+        OPTIONAL { ?individual ncso:usesTraditionalKnowledge ?tradKnow . OPTIONAL { ?tradKnow ncso:traditionalPractice ?traditionalPractice . } }
+        OPTIONAL { ?individual ncso:hasGeneticInformation ?genInfo . OPTIONAL { ?genInfo ncso:geneticDiversity ?geneticDiversity . } }
+
+        ?individual rdf:type <http://example.org/ncso#Cereal> .
+?individual ncso:grownIn <http://example.org/ncso#EthiopianHighlands> .
+
+            ?individual ncso:hasPlantingCondition ?pc .
+            ?pc ncso:soilPreference <well-drained_fertile_soils> .
+        
+
+                ?individual ncso:hasGrowthMethod ?growthMethod .
+                ?growthMethod <http://example.org/ncso#plantingSeason> ?traitValue_plantingSeason .
+                FILTER (CONTAINS(LCASE(STR(?traitValue_plantingSeason)), LCASE('June-September')))
+            
+
+        OPTIONAL { ?individual ncso:commonName ?cName . }
+        OPTIONAL { ?individual ncso:scientificName ?sName . }
+        OPTIONAL { ?individual ncso:description ?desc . }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc . OPTIONAL { ?pc ncso:soilPreference ?soilPref . } }
+        OPTIONAL { ?individual ncso:hasPlantingCondition ?pc2 . OPTIONAL { ?pc2 ncso:rainfallRequirement ?rainReq . } }
+        OPTIONAL { ?individual ncso:grownIn ?location . OPTIONAL { ?location rdfs:label ?grownInLabel . } }
+        OPTIONAL { ?individual ncso:hasCulturalReference ?cultRefUri . OPTIONAL { ?cultRefUri ncso:culturalText ?cultText . } }
+        OPTIONAL { ?individual ncso:hasScientificReference ?sciRefUri . OPTIONAL { ?sciRefUri ncso:publicationTitle ?pubTitle . } }
+        FILTER (
+            CONTAINS(LCASE(STR(?cName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?sName)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?desc)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?soilPref)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?rainReq)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?grownInLabel)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?cultText)), LCASE("teff")) ||
+            CONTAINS(LCASE(STR(?pubTitle)), LCASE("teff"))
+        )
+    
+    }
+    
+INFO 2025-08-01 12:31:31,103 views 15844 21780 Found 0 recommendations.
+DEBUG 2025-08-01 13:36:13,086 views 16264 4236 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:36:13,088 views 16264 21548 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:36:14,056 views 16264 21548 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:36:14,059 views 16264 4236 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:47:27,632 views 16264 11344 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:47:27,641 views 16264 20656 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:47:27,715 views 16264 21660 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:47:27,726 views 16264 15860 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:49:05,202 views 20008 22188 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:49:05,213 views 20008 19340 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:49:05,260 views 20008 2924 Fetching crop types with query: 
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdfs:subClassOf <http://example.org/ncso#Crop> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+        }
+        ORDER BY ?label
+        
+DEBUG 2025-08-01 13:49:05,275 views 20008 20640 Fetching climate_zones options with query: 
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        SELECT DISTINCT ?uri ?label
+        WHERE {
+            ?uri rdf:type <http://example.org/ncso#GeographicalLocation> .
+            OPTIONAL { ?uri rdfs:label ?label . }
+            FILTER (!isBlank(?uri))
+        }
+        ORDER BY ?label
+        
