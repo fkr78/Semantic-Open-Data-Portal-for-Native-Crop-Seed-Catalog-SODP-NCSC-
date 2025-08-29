@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "semantic-open-data-portal"
+version = "1.0.0"
+authors = [
+  { name="Fikirte Yifred", email="fikireyt@gmail.com" },
+]
+description = "A semantic open data portal for native crop seed catalogs."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/fkr78/Semantic-Open-Data-Portal-for-Native-Crop-Seed-Catalog-SODP-NCSC-"
+"Bug Tracker" = "https://github.com/fkr78/Semantic-Open-Data-Portal-for-Native-Crop-Seed-Catalog-SODP-NCSC-/issues"
